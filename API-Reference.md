@@ -1,5 +1,3 @@
-# MBP API Reference
-
 The MBP provides an API for the management of devices, adapters, sensors and actuators. Furthermore, an interface to trigger the binding of sensors and actuator is as well provided. Sensor and actuator values sent to the MBP can be retrieved.
 
 **[Management of Devices](#management-of-devices)**  
@@ -8,7 +6,7 @@ The MBP provides an API for the management of devices, adapters, sensors and act
 **[Management of Actuators](#management-of-actuators)**  
 **[Management of Application Settings](#management-of-application-settings)**  
 
-## Management of Devices
+# Management of Devices
 
  * **Registering a new device**. To register an IoT device (e.g., a Raspberry Pi) in the MBP, use the following request. The **id** of the registered device is returned in the response as the header *location* and in the response body (json-formatted). 
 
@@ -106,7 +104,7 @@ DELETE /api/devices/596c7 HTTP/1.1
 ```javascript
 HTTP/1.1 204 No Content
 ```
-## Management of Sensor and Actuator Adapters
+# Management of Sensor and Actuator Adapters
 
 An adapter is the required software (e.g., python script) to bind sensors and actuators to the MBP.
 Examples to such adapters can be found in [Adapter Scripts](resources/adapter-scripts). Each adapter shall be composed of at least the files *install.sh* and *start.sh*. Furthermore, by including the files *running.sh* and *stop.sh* in the adapter, it allows the MBP to check if the adapter is currently running and to undeploy the adapter.   
@@ -199,7 +197,7 @@ DELETE /api/adapters/596c7 HTTP/1.1
 ```javascript
 HTTP/1.1 204 No Content
 ```
-## Management of Sensors 
+# Management of Sensors 
  
 To register a sensor, it is necessary to register first:  
  (i) the device to which the sensor is connected to, and  
@@ -356,11 +354,11 @@ DELETE /api/deploy/sensor/596c7 HTTP/1.1
 HTTP/1.1 204 No Content
 ```
 
-## Management of Actuators
+# Management of Actuators
 
 see management requests for sensors, replace **/sensors** with **/actuators**
 
-## Management of Application Settings
+# Management of Application Settings
 
 There are some application-wide settings that can be changed by the user during runtime. This can be done with the following requests.
 
