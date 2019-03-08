@@ -13,7 +13,7 @@ The following steps are realized:
 2. Registration of adapter software that extracts temperature sensor values and send it to the MBP
 3. Registration of the temperature sensor
 
-Click [here]() for the Quick Start.
+Click [here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) for the Quick Start.
 
 ## MBP API
 A REST API for the registration and management of components in an IoT environment is provided. Furthermore, the deployment of software components onto IoT devices, e.g., adapters that extract and send sensor values to the MBP, can be as well realized through the MBP API. Click [here](https://github.com/IPVS-AS/MBP/wiki/API-Reference) for the API Reference.
