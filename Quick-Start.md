@@ -16,5 +16,31 @@ After registration, the Raspberry Pi should be visible in the list of registered
 [[images/add-new-device-list.png | Registered Raspberry Pi]]
 
 ## 2. Registration of adapter software
+An adapter is the required software (e.g., python script) to bind sensors and actuators to the MBP.
+Examples to such adapters can be found in [Adapter Scripts](https://github.com/IPVS-AS/MBP/tree/master/resources/adapter-scripts). In this example we use the adapter provided in [Adapter Scripts / temperature_raspi](https://github.com/IPVS-AS/MBP/tree/master/resources/adapter-scripts/temperature_raspi), which contains a python script to read sensor values measured by the [LK temperature sensor](http://www.linkerkit.de/index.php?title=LK-Temp).
+
+In the **Main Navigation**, press **'v' button** (1) to show User options and press **Go Expert**. Select **Adapters** (2) and press the **'+' button** (3) to add the new adapter. Fill the properties (inclusive example adapter files) and press **Register** (4). After registration, the new adapter should be visible in the list of registered adapters.
+
+[[images/add-new-adapter.png | Adding new adapter]]
 
 ## 3. Registration of the temperature sensor
+
+In this last step, go to **Main Navigation** and select **Sensors** (1), press the **'+' button** (2) to add a new sensor. Fill the properties, choose the previously created **Adapter** (3) and **Device** (4)  and press **Register** (5).
+ 
+[[images/add-new-sensor.png | Registering new sensor]]
+
+After registration, the Sensor should be visible in the list of registered sensor. Selected the **registered sensor** (1), to show the detailed view.
+
+[[images/add-new-sensor-list.png | Registered new sensor]]
+
+In the sensor details view, press the **Deploy sensor button** (1). 
+
+[[images/sensor-details-view.png | Deploying sensor]]
+
+Once the deployment is done, the sensor values can be visualized in the diagrams **live values** and **historical values**.
+
+[[images/sensor-details-view-deployed.png | Deployed sensor]]
+
+[[images/sensor-details-view-live.png | Deployed sensor]]
+
+[[images/sensor-details-view-hist.png | Deployed sensor]]
