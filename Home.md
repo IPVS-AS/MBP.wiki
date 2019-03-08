@@ -20,7 +20,7 @@ A REST API for the registration and management of components in an IoT environme
 
 ## Publications
 
-* Franco da Silva, Ana Cristina; Hirmer, Pascal; Mitschang, Bernhard: _An Approach for CEP Query Shipping to Support Distributed IoT Environments_. In: Proceedings of the 14th Workshop on Context and Activity Modeling and Recognition (COMOREA) at IEEE Percom, 2018
+* Franco da Silva, Ana Cristina; Hirmer, Pascal; Koch Peres, Rafael; Mitschang, Bernhard: _An Approach for CEP Query Shipping to Support Distributed IoT Environments_. In: Proceedings of the 14th Workshop on Context and Activity Modeling and Recognition (COMOREA) at IEEE Percom, 2018
 
 * Hirmer, Pascal; Franco da Silva, Ana Cristina; Wieland, Matthias; Breitenbücher, Uwe; Képes, Kálmán; Mitschang, Bernhard: _Automating the Provisioning and Configuration of Devices in the Internet of Things_, In: Complex Systems Informatics and Modeling Quarterly, Vol. 9, page 28-43, 2016
 
