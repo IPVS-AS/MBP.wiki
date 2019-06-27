@@ -1,4 +1,10 @@
-The MBP provides an API for the management of devices, adapters, sensors and actuators. Furthermore, an interface to trigger the binding of sensors and actuator is as well provided. Sensor and actuator values sent to the MBP can be retrieved.
+The MBP provides an API for the management of devices, adapters, sensors and actuators. Furthermore, an interface to trigger the binding of sensors and actuator is as well provided. Sensor and actuator values sent to the MBP can be retrieved.  
+
+To use the MBP API, **basic authentication** is employed to access the resources. For that, an **authorization header** is required in every client request, with exception for the POST requests "/api/authenticate" and "/api/users", which are used for authentication and creation of a new user. In the following example of the authorization header, the value "YWRtaW46YWRtaW4=" is a Base64 encoding of "admin:admin" (username:password).
+
+```javascript
+Authorization: Basic YWRtaW46YWRtaW4=
+```
 
 **[Management of Devices](#management-of-devices)**  
 **[Management of Sensor and Actuator Adapters](#management-of-sensor-and-actuator-adapters)**  
