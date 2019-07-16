@@ -109,7 +109,7 @@ HTTP/1.1 204 No Content
 # Management of Sensor and Actuator operators
 
 An extraction/control operator is the required software (e.g., python script) to bind sensors and actuators to the MBP.
-Examples to such operators can be found in [MBP Operators Repository](resources/adapter-scripts). Each operator shall be composed of at least the files *install.sh* and *start.sh*. Furthermore, by including the files *running.sh* and *stop.sh* in the operator, it allows the MBP to check if the operator is currently running and to stop it.   
+Examples to such operators can be found in [MBP Operators Repository](https://github.com/IPVS-AS/MBP/tree/master/resources/adapter-scripts). Each operator shall be composed of at least the files *install.sh* and *start.sh*. Furthermore, by including the files *running.sh* and *stop.sh* in the operator, it allows the MBP to check if the operator is currently running and to stop it.   
 
 * **Creating a new operator**. To create a new operator for a sensor or an actuator, use the following request. The **id** of the newly created operator is returned in the response as the header *location* and in the response body (json-formatted).
 
