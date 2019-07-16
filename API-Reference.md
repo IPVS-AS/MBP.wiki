@@ -1,13 +1,7 @@
-The MBP provides an API for the management of devices, adapters, sensors and actuators. Furthermore, an interface to trigger the binding of sensors and actuator is as well provided. Sensor and actuator values sent to the MBP can be retrieved.  
-
-To use the MBP API, **basic authentication** is employed to access the resources. For that, an **authorization header** is required in every client request, with exception for the POST requests "/api/authenticate" and "/api/users", which are used for authentication and creation of a new user. In the following example of the authorization header, the value "YWRtaW46YWRtaW4=" is a Base64 encoding of "admin:admin" (username:password).
-
-```javascript
-Authorization: Basic YWRtaW46YWRtaW4=
-```
+The MBP provides an API for the management of devices, operators, sensors and actuators. Furthermore, an interface to trigger the binding of sensors and actuator is as well provided. Sensor and actuator values sent to the MBP can be retrieved.
 
 **[Management of Devices](#management-of-devices)**  
-**[Management of Sensor and Actuator Adapters](#management-of-sensor-and-actuator-adapters)**  
+**[Management of Sensor and Actuator Operators](#management-of-sensor-and-actuator-operators)**  
 **[Management of Sensors](#management-of-sensors)**  
 **[Management of Actuators](#management-of-actuators)**  
 **[Management of Application Settings](#management-of-application-settings)**  
@@ -104,18 +98,21 @@ HTTP/1.1 204 No Content
 ```
 
 * **Removing a device**. To unregister a device (e.g., with registered *id* 596c7), use the following request.
+
 ```javascript
 DELETE /api/devices/596c7 HTTP/1.1
 ```
 ```javascript
 HTTP/1.1 204 No Content
 ```
-# Management of Sensor and Actuator Adapters
 
-An adapter is the required software (e.g., python script) to bind sensors and actuators to the MBP.
-Examples to such adapters can be found in [Adapter Scripts](resources/adapter-scripts). Each adapter shall be composed of at least the files *install.sh* and *start.sh*. Furthermore, by including the files *running.sh* and *stop.sh* in the adapter, it allows the MBP to check if the adapter is currently running and to undeploy the adapter.   
+# Management of Sensor and Actuator operators
 
-* **Creating a new adapter**. To create a new adapter for a sensor or an actuator, use the following request. The **id** of the newly created adapter is returned in the response as the header *location* and in the response body (json-formatted).
+An extraction/control operator is the required software (e.g., python script) to bind sensors and actuators to the MBP.
+Examples to such operators can be found in [MBP Operators Repository](resources/adapter-scripts). Each operator shall be composed of at least the files *install.sh* and *start.sh*. Furthermore, by including the files *running.sh* and *stop.sh* in the operator, it allows the MBP to check if the operator is currently running and to stop it.   
+
+* **Creating a new operator**. To create a new operator for a sensor or an actuator, use the following request. The **id** of the newly created operator is returned in the response as the header *location* and in the response body (json-formatted).
+
 ```javascript
 POST /api/adapters/ HTTP/1.1
 Content-Type: application/json  
@@ -146,7 +143,9 @@ Content-Type: application/json;charset=UTF-8
   ...
 }
 ```
-* **Retrieving all adapters**. To get a list of all existing adapters, use the following request.
+
+* **Retrieving all operators**. To get a list of all existing operators, use the following request.
+
 ```javascript
 GET /api/adapters/ HTTP/1.1
 ```
@@ -162,7 +161,8 @@ HTTP/1.1 200 OK
 ]
 ```
 
-* **Retrieving an adapter**. To retrieve an existing adapter (e.g., with *id* 596c7), use the following request.
+* **Retrieving an operator**. To retrieve an existing operator (e.g., with *id* 596c7), use the following request.
+
 ```javascript
 GET /api/adapters/596c7 HTTP/1.1
 ```
@@ -176,7 +176,8 @@ HTTP/1.1 200 OK
 }
 ```
 
-* **Updating an adapter**. To update an adapter (e.g., with *id* 596c7), use the following request.
+* **Updating an operator**. To update an operator (e.g., with *id* 596c7), use the following request.
+
 ```javascript
 PUT /api/adapters/596c7 HTTP/1.1
 
@@ -196,20 +197,23 @@ PUT /api/adapters/596c7 HTTP/1.1
 ```javascript
 HTTP/1.1 204 No Content
 ```
-* **Deleting an adapter**. To delete an adapter (e.g., with *id* 596c7), use the following request.
+
+* **Deleting an operator**. To delete an operator (e.g., with *id* 596c7), use the following request.
+
 ```javascript
 DELETE /api/adapters/596c7 HTTP/1.1
 ```
 ```javascript
 HTTP/1.1 204 No Content
 ```
+
 # Management of Sensors 
  
 To register a sensor, it is necessary to register first:  
  (i) the device to which the sensor is connected to, and  
- (ii) the adapter, i.e., the required software (e.g., python script) to bind the sensor to the MBP.
+ (ii) the extraction operator, i.e., the required software (e.g., python script) to bind the sensor to the MBP.
   
-* **Registering a new sensor**. The following example uses the previously registered adapter (id = 596c7) and device (id = 596c7). The **id** of the newly created sensor can be parsed from the response header *location* or from the response body, which is in json format.  
+* **Registering a new sensor**. The following example uses the previously registered operator (id = 596c7) and device (id = 596c7). The **id** of the newly created sensor can be parsed from the response header *location* or from the response body, which is in json format.  
 
 ```javascript
 POST /api/sensors/ HTTP/1.1  
@@ -235,6 +239,7 @@ Content-Type: application/json;charset=UTF-8
 ```
 
 * **Retrieving all sensors**. To get a list of all registered sensors, use the following request.
+
 ```javascript
 GET /api/sensors/ HTTP/1.1
 ```
@@ -259,6 +264,7 @@ HTTP/1.1 200 OK
 ```
 
 * **Retrieving a sensor**. To retrieve information about a registered sensor (e.g., with *id* 596c7), use the following request.
+
 ```javascript
 GET /api/sensors/596c7 HTTP/1.1
 ```
@@ -281,6 +287,7 @@ HTTP/1.1 200 OK
 ```
 
 * **Updating sensor information**. To update the information about a sensor (e.g., with registered *id* 596c7), use the following request.
+
 ```javascript
 PUT /api/sensors/596c7 HTTP/1.1
 
@@ -295,20 +302,25 @@ HTTP/1.1 204 No Content
 ```
 
 * **Removing a sensor**. To remove a registered sensor (e.g., with *id* 596c7), use the following request.
+
 ```javascript
 DELETE /api/sensors/596c7 HTTP/1.1
 ```
 ```javascript
 HTTP/1.1 204 No Content
 ```
-* **Deploying the adapter for a sensor**. To deploy the adapter for a registered sensor (e.g., with *id* 596c7) onto the device, to which this sensor is connect, use the following request. Once the deployment is done, the sensor values are sent to the MBP and can be visualized in the sensor dashboard.
+
+* **Deploying the extraction operator for a sensor**. To deploy the extraction operator for a registered sensor (e.g., with *id* 596c7) onto the device, to which this sensor is connect, use the following request. Once the deployment is done, the sensor values are sent to the MBP and can be visualized in the sensor dashboard.
+
 ```javascript
 POST /api/deploy/sensor/596c7 HTTP/1.1
 ```
 ```javascript
 HTTP/1.1 201 Created 
 ```
+
 * **Retrieving all sensor values**. To get a list of all sensor values sent to the MBP of a registered sensor  (e.g., with *id* 5b068), use the following request.
+
 ```javascript
 GET /api/valueLogs/search/findAllByIdref?idref=5b068 HTTP/1.1
 ```
@@ -352,7 +364,8 @@ To retrieve only the last sensor value, use:
     
     /api/valueLogs/search/findAllByIdref?idref=5b068&page=0&size=1&sort=date,desc
     
-* **Undeploying adapter of a sensor**. To undeploy the adapter of a registered sensor (e.g., with *id* 596c7), which is running in the corresponding device, use the following request. Once the undeployment is done, the sensor values will not be sent to the MBP anymore and the adapter will be deleted from the device.
+* **Undeploying extraction operator of a sensor**. To undeploy the extraction operator of a registered sensor (e.g., with *id* 596c7), which is running in the corresponding device, use the following request. Once the undeployment is done, the sensor values will not be sent to the MBP anymore and the operator scripts will be deleted from the device.
+
 ```javascript
 DELETE /api/deploy/sensor/596c7 HTTP/1.1
 ```
@@ -369,6 +382,7 @@ see management requests for sensors, replace **/sensors** with **/actuators**
 There are some application-wide settings that can be changed by the user during runtime. This can be done with the following requests.
 
 * **Retrieving application settings**.
+
 ```javascript
 GET /api/settings HTTP/1.1
 ```
@@ -382,6 +396,7 @@ HTTP/1.1 200 OK
 ```
 
 * **Changing application settings**.
+
 ```javascript
 POST /api/settings HTTP/1.1
 Content-Type: application/json

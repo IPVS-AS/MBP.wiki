@@ -1,6 +1,6 @@
 # MBP: A Platform for Managing IoT Environments
  
-The Multi-purpose Binding and Provisinioring Platform (MBP) is an IoT platform, which aims the easy management and monitoring of IoT environments. It provides the means for:  
+The Multi-purpose Binding and Provisioning Platform (MBP) is an IoT platform, which aims the easy management and monitoring of IoT environments. It provides the means for:  
   (i) automated binding of IoT devices in order to access their sensors and actuators, and  
   (ii) automated software provisioning.
 
@@ -10,13 +10,13 @@ The Multi-purpose Binding and Provisinioring Platform (MBP) is an IoT platform, 
 In this quick start, we show you how to register in the MBP a Raspberry Pi, connected to a temperature sensor.
 The following steps are realized:
 1. Registration of the Raspberry Pi
-2. Registration of adapter software that extracts temperature sensor values and send it to the MBP
+2. Registration of an extraction operator software that extracts temperature sensor values and send it to the MBP
 3. Registration of the temperature sensor
 
 Click [here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) for the Quick Start.
 
 ## MBP API
-A REST API for the registration and management of components in an IoT environment is provided. Furthermore, the deployment of software components onto IoT devices, e.g., adapters that extract and send sensor values to the MBP, can be as well realized through the MBP API. Click [here](https://github.com/IPVS-AS/MBP/wiki/API-Reference) for the API Reference.
+A REST API for the registration and management of components in an IoT environment is provided. Furthermore, the deployment of software components onto IoT devices, e.g., operators that extract and send sensor values to the MBP, can be as well realized through the MBP API. Click [here](https://github.com/IPVS-AS/MBP/wiki/API-Reference) for the API Reference.
 
 ## Publications
 

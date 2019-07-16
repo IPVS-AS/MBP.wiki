@@ -1,11 +1,11 @@
 In this quick start, we show you how to register in the MBP a Raspberry Pi, connected to a temperature sensor. The following steps are realized:
 
 1. Registration of the Raspberry Pi
-2. Registration of adapter software that extracts temperature sensor values and send it to the MBP
+2. Registration of the operator that extracts temperature sensor values and send it to the MBP
 3. Registration of the temperature sensor
 
 ## 1. Registration of the Raspberry Pi
-To enable the MBP to access the Raspberry Pi, it must be configured to be accessed by SSH. Therefore, a public RSA key needs to configured on the target Raspberry Pi. The corresponding private key needs to be provided during the registration of the Raspberry Pi on the MBP.  
+To enable the MBP to access the Raspberry Pi, it must be configured to be accessed by SSH through a private key or login. Therefore, the private key and/or user credentials need to be provided to the MBP during the registration of the Raspberry Pi.  
 
 In the **Main Navigation**, select **Devices** (1), and press the **'+' button** (2) to add a new device. Fill the properties (inclusive private key) of the Raspberry Pi and press **Register** (3). 
 
@@ -15,11 +15,11 @@ After registration, the Raspberry Pi should be visible in the list of registered
 
 [[images/add-new-device-list.png | Registered Raspberry Pi]]
 
-## 2. Registration of adapter software
-An adapter is the required software (e.g., python script) to bind sensors and actuators to the MBP.
-Examples to such adapters can be found in [Adapter Scripts](https://github.com/IPVS-AS/MBP/tree/master/resources/adapter-scripts). In this example we use the adapter provided in [Adapter Scripts / temperature_raspi](https://github.com/IPVS-AS/MBP/tree/master/resources/adapter-scripts/temperature_raspi), which contains a python script to read sensor values measured by the [LK temperature sensor](http://www.linkerkit.de/index.php?title=LK-Temp).
+## 2. Registration of the extraction operator
+An extraction operator is the required software (e.g., python script) to bind sensors to the MBP.
+Examples of such operators can be found in [the MBP Operators Repository](https://github.com/IPVS-AS/MBP/tree/master/resources/adapter-scripts). In this example we use the operator provided in [MBP Operators Repository / temperature_raspi](https://github.com/IPVS-AS/MBP/tree/master/resources/adapter-scripts/temperature_raspi), which contains a python script to read sensor values measured by the [LK temperature sensor](http://www.linkerkit.de/index.php?title=LK-Temp).
 
-In the **Main Navigation**, press **'v' button** (1) to show User options and press **Go Expert**. Select **Adapters** (2) and press the **'+' button** (3) to add the new adapter. Fill the properties (inclusive example adapter files) and press **Register** (4). After registration, the new adapter should be visible in the list of registered adapters.
+In the **Main Navigation**, press **'v' button** (1) to show User options and press **Go Expert**. Select **Extraction/Control Operators** (2) and press the **'+' button** (3) to add the new operator. Fill the properties (inclusive example operator files) and press **Register** (4). After registration, the new operator should be visible in the list of registered operators.
 
 [[images/add-new-adapter.png | Adding new adapter]]
 
