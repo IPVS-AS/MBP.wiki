@@ -32,6 +32,8 @@ sudo ln -sf /lib/systemd/resolv.conf /etc/resolv.conf
 
 <img src="./images/hotspot-wifi-1-1.png" width="300">
 
+***
+
 <img src="./images/hotspot-wifi-1-2.png" width="300">
 
 3. Reboot 
@@ -43,7 +45,11 @@ sudo reboot
 
 <img src="./images/hotspot-wifi-1-3.png" width="300">
 
+***
+
 <img src="./images/hotspot-wifi-1-4.png" width="300">
+
+***
 
 <img src="./images/hotspot-wifi-1-5.png" width="300">
 
@@ -80,6 +86,9 @@ sudo ln -sf /lib/systemd/resolv.conf /etc/resolv.conf
 2. Delete `Wireless & Wired Network` and the respective `Space` from Task Bar.
 
 <img src="./images/hotspot-wifi-1-1.png" width="300">
+
+***
+
 <img src="./images/hotspot-wifi-1-2.png" width="300">
 
 3. Reboot `sudo reboot`
@@ -95,7 +104,13 @@ You just have to click on the WiFi you want to connect on the **WiFi Networks (E
 5. Now you should create the Hotspot. 
 
 <img src="./images/hotspot-wifi-2-1.png" width="300">
+
+***
+
 <img src="./images/hotspot-wifi-2-2.png" width="300">
+
+***
+
 <img src="./images/hotspot-wifi-2-3.png" width="300">
 
 6. It is important to setup this connection to the Raspberry Pi build in WiFi hardware. For this, you have to select the wlan that begin with **B8** in the device selector. And dont forget to select Mode as **Hotspot**.
