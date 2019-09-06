@@ -30,9 +30,9 @@ sudo ln -sf /lib/systemd/resolv.conf /etc/resolv.conf
 
 2. Delete `Wireless & Wired Network` and the respective `Space` from Task Bar.
 
-<img src="./hotspot-wifi-1-1.png" width="300">
+<img src="./images/hotspot-wifi-1-1.png" width="300">
 
-<img src="./hotspot-wifi-1-2.png" width="300">
+<img src="./images/hotspot-wifi-1-2.png" width="300">
 
 3. Reboot 
 ```
@@ -41,21 +41,21 @@ sudo reboot
 
 4. Now you should create the Hotspot. 
 
-<img src="./hotspot-wifi-1-3.png" width="300">
+<img src="./images/hotspot-wifi-1-3.png" width="300">
 
-<img src="./hotspot-wifi-1-4.png" width="300">
+<img src="./images/hotspot-wifi-1-4.png" width="300">
 
-<img src="./hotspot-wifi-1-5.png" width="300">
+<img src="./images/hotspot-wifi-1-5.png" width="300">
 
 5. Connection name does not matter, it is the name that gonna be shown to you.
 
 SSID is the connection name that will be displayed.
 
-<img src="./hotspot-wifi-1-6.png" width="300">
+<img src="./images/hotspot-wifi-1-6.png" width="300">
 
 6. Set up a password for the connection.
 
-<img src="./hotspot-wifi-1-7.png" width="300">
+<img src="./images/hotspot-wifi-1-7.png" width="300">
 
 7. Save and Reboot
 
@@ -79,8 +79,8 @@ sudo ln -sf /lib/systemd/resolv.conf /etc/resolv.conf
 
 2. Delete `Wireless & Wired Network` and the respective `Space` from Task Bar.
 
-<img src="./hotspot-wifi-1-1.png" width="300">
-<img src="./hotspot-wifi-1-2.png" width="300">
+<img src="./images/hotspot-wifi-1-1.png" width="300">
+<img src="./images/hotspot-wifi-1-2.png" width="300">
 
 3. Reboot `sudo reboot`
 
@@ -90,13 +90,13 @@ It is important to point that you have to connect as client to the WiFi with the
 
 You just have to click on the WiFi you want to connect on the **WiFi Networks (Edimax EW-7811Un)**, and set the correct password. 
 
-<img src="./hotspot-wifi-2-0.png" width="300">
+<img src="./images/hotspot-wifi-2-0.png" width="300">
 
 5. Now you should create the Hotspot. 
 
-<img src="./hotspot-wifi-2-1.png" width="300">
-<img src="./hotspot-wifi-2-2.png" width="300">
-<img src="./hotspot-wifi-2-3.png" width="300">
+<img src="./images/hotspot-wifi-2-1.png" width="300">
+<img src="./images/hotspot-wifi-2-2.png" width="300">
+<img src="./images/hotspot-wifi-2-3.png" width="300">
 
 6. It is important to setup this connection to the Raspberry Pi build in WiFi hardware. For this, you have to select the wlan that begin with **B8** in the device selector. And dont forget to select Mode as **Hotspot**.
 
@@ -104,15 +104,15 @@ Connection name does not matter, it is the name that gonna be shown to you.
 
 SSID is the connection name that will be displayed.
 
-<img src="./hotspot-wifi-2-4.png" width="300">
+<img src="./images/hotspot-wifi-2-4.png" width="300">
 
 7. Set up a password for the connection.
 
-<img src="./hotspot-wifi-2-5.png" width="300">
+<img src="./images/hotspot-wifi-2-5.png" width="300">
 
 8. Set up the priority as 1, otherwise the connection as client could get the Raspberry Pi hardware and the Hotspot wont work!
 
-<img src="./hotspot-wifi-2-6.png" width="300">
+<img src="./images/hotspot-wifi-2-6.png" width="300">
 
 9. Save and Reboot.
 

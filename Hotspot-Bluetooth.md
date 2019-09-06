@@ -45,7 +45,7 @@ With the device connected
     
     0c68d100-266f-11e6-b388-0002a5d5c51b is the UUID to write to the service
 
-![Bluetooth example](hotspot-bluetooth-attributes.png)
+![Bluetooth example](images/hotspot-bluetooth-attributes.png)
 
 
 9. `select-attribute <attribute>`
