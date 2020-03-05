@@ -1,12 +1,59 @@
-The Multi-purpose Binding and Provisioning Platform implements a profound rule mechanism. It allows you to get more control over your IoT environment and to make it "smart". By defining rules, you are able to specify how to react to pre-defined events that might occur within your IoT environment. For example, you could instruct 
+The MBP enables the simple realization of IoT applications, such as heating, ventilation, air conditioning (HVAC) systems, by allowing users to create rules for their IoT environments, in a straightforward and event-condition-action fashion.
+By defining rules, users are able to specify how to react to pre-defined events that might occur within their IoT environments. 
 
-Although almost self-explanatory, it may be helpful to get some deeper background knowledge about the various options and features that are offered by the platform in order to create even more powerful rules. This pages describes everything that might be relevant for you 
+Such rules can be defined on the graphical rule modeling tool integrated in the MBP. The efficient and timely data processing of IoT environments are assured through underlying complex event processing technologies.
+
+![MBP UI - Rules modeling tool](mbp-rule-modeling-tool.png)  
+
+The following gives an overview on the various options and features that are offered by the MBP in order to create even more powerful rules.
+
 
 ## Rules
-Each rule consists out of a rule condition and a set of rule actions...
+Each rule consists of a `rule condition` and a set of `rule actions`.
 
-## Rule Conditions
+### Rule Conditions
 ...
 
-## Rule Actions
-Currently there are three types of actions available: ...
+Once you have registered at least a sensor, you can create a rule condition as follows.
+
+1. in the `Main Navigation`, select `Rules > Conditions`, and press the `'+' button` to add a new rule condition. 
+2. provide a `name` and a `description` for the condition and press `Next`.
+3. To create the condition pattern, choose a data source (i.e., a registed sensor) from the drop-down option `Sensors` on the right. Drag the selected sensor and drop it on the indicated area.
+[[images/rule-tool-condition-1.png | Creating a condition pattern (i)]]
+4. in the box `Conditions & Aggregation` choose `Event` and the available event `event_0`. Click on the `=`sign to change to the desired operator (e.g., `=`,`>`,`<`). Finally, provide the value to be compared and press `next`.
+[[images/rule-tool-condition-2.png | Creating a condition pattern (ii)]]
+5. in this last step, the generated CEP query, which will be evaluated by the Esper CEP engine. If necessary, you can refine the query as you wish. Press `Finish`.
+[[images/rule-tool-condition-3.png | Creating a condition pattern (iii)]]
+
+### Rule Actions
+
+Currently there are three types of actions available: (i) an actuator action, (ii) an IFTTT webhook, and (iii) a component deployment.
+
+Once you have registered at least an acuator, you can create a rule action as follows.
+
+1. in the `Main Navigation`, select `Rules > Actions`, and press the `'+' button` to add a new rule action.
+2. select action type `Actuator action`, fill in the attributes and press `Register`.
+3. Test action by pressing `Test Action` button. This triggers the actuator by sending the following message to the actuator's topic:
+
+```json
+{
+   "data": "",
+   "rule_id": "",
+   "rule_name": "",
+   "rule_action_id": "",
+   "action": "",   
+   "cep_output": {},
+   "actuator_id": "",
+   "rule_action_name": ""
+}
+```
+
+### Rule Definition
+
+After creating Rule Conditions and Rule Actions, the Rule Definitions can be defined, connecting the conditions with one or more actions. The rule definitions are created as follows.
+
+1. in the `Main Navigation`, select `Rules > Definitions`, and press the `'+' button` to add a new rule action.
+2. fill in the name of the condition, select the condition to be used and one or more actions that should be triggered once the condition evaluates to true. Multi-selection is possible in the drop-down menu.
+[[images/rule-tool-definition.png | Creating a rule definition]]
+3. Activate the rule by toggling the `Active` button.
+4. Once a rule is triggered, the counter `Runs` is incremented.
