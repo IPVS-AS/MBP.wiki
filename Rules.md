@@ -1,18 +1,11 @@
 The MBP enables the simple realization of IoT applications, such as heating, ventilation, air conditioning (HVAC) systems, by allowing users to create rules for their IoT environments, in a straightforward and event-condition-action fashion.
 By defining rules, users are able to specify how to react to pre-defined events that might occur within their IoT environments. 
 
-Such rules can be defined on the graphical rule modeling tool integrated in the MBP. The efficient and timely data processing of IoT environments are assured through underlying complex event processing technologies.
+Such rules can be defined on the **graphical rule modeling tool** of the MBP. The efficient and timely data processing are assured through underlying complex event processing (CEP) technologies. The following gives an overview on how to create and start evaluing user-defined rules.
 
-![MBP UI - Rules modeling tool](mbp-rule-modeling-tool.png)  
+Each rule, which is called `rule definition`, consists of a `rule condition` and a set of `rule actions`.
 
-The following gives an overview on the various options and features that are offered by the MBP in order to create even more powerful rules.
-
-
-## Rules
-Each rule consists of a `rule condition` and a set of `rule actions`.
-
-### Rule Conditions
-...
+## 1. Rule Conditions
 
 Once you have registered at least a sensor, you can create a rule condition as follows.
 
@@ -25,11 +18,9 @@ Once you have registered at least a sensor, you can create a rule condition as f
 5. in this last step, the generated CEP query, which will be evaluated by the Esper CEP engine. If necessary, you can refine the query as you wish. Press `Finish`.
 [[images/rule-tool-condition-3.png | Creating a condition pattern (iii)]]
 
-### Rule Actions
+## 2. Rule Actions
 
-Currently there are three types of actions available: (i) an actuator action, (ii) an IFTTT webhook, and (iii) a component deployment.
-
-Once you have registered at least an acuator, you can create a rule action as follows.
+Currently there are three types of actions available: (i) an actuator action, (ii) an IFTTT webhook, and (iii) a component deployment. Once you have registered at least an acuator, you can create a rule action as follows.
 
 1. in the `Main Navigation`, select `Rules > Actions`, and press the `'+' button` to add a new rule action.
 2. select action type `Actuator action`, fill in the attributes and press `Register`.
@@ -48,7 +39,7 @@ Once you have registered at least an acuator, you can create a rule action as fo
 }
 ```
 
-### Rule Definition
+## 3. Rule Definition
 
 After creating Rule Conditions and Rule Actions, the Rule Definitions can be defined, connecting the conditions with one or more actions. The rule definitions are created as follows.
 
