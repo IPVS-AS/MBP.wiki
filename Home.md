@@ -15,6 +15,14 @@ The following steps are realized:
 
 Click [here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) for the Quick Start.
 
+## Monitoring IoT environments
+
+To realize an automatic monitoring based on sensor data, and furthermore, to trigger actuators automatically based
+on recognized conditions, the MBP provides the means for creating IoT applications based on `user-defined rules`. Such
+rules are based on the event-condition-action approach and can be defined on the `graphical rule modeling tool` of the MBP. 
+
+Click [here](https://github.com/IPVS-AS/MBP/wiki/Rules) for a tutorial of how to create rules.
+
 ## MBP API
 A REST API for the registration and management of components in an IoT environment is provided. Furthermore, the deployment of software components onto IoT devices, e.g., operators that extract and send sensor values to the MBP, can be as well realized through the MBP API. Click [here](https://github.com/IPVS-AS/MBP/wiki/API-Reference) for the API Reference.
 
