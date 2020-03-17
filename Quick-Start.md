@@ -15,6 +15,8 @@ After registration, the Raspberry Pi should be visible in the list of registered
 
 [[images/add-new-device-list.png | Registered Raspberry Pi]]
 
+[[gifs/device-registration.gif | Registering new IoT device]]
+
 ## 2. Registration of the extraction operator
 An extraction operator is the required software (e.g., python script) to bind sensors to the MBP.
 Examples of such operators can be found in [the MBP Operators Repository](https://github.com/IPVS-AS/MBP/tree/master/resources/adapter-scripts). In this example we use the operator provided in [MBP Operators Repository / temperature_raspi](https://github.com/IPVS-AS/MBP/tree/master/resources/adapter-scripts/temperature_raspi), which contains a python script to read sensor values measured by the [LK temperature sensor](http://www.linkerkit.de/index.php?title=LK-Temp).
