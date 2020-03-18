@@ -26,7 +26,7 @@ After registration, the Raspberry Pi should be visible in the list of registered
 An extraction operator is the required software (e.g., python script) to bind sensors to the MBP.
 Examples of such operators can be found in [the MBP Operators Repository](https://github.com/IPVS-AS/MBP/tree/master/resources/operators). In this example we use the operator provided in [MBP Operators Repository / extraction / LK-temperature_raspberry-pi](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/LK-temperature_raspberry-pi), which contains a python script to read sensor values measured by the [LK temperature sensor](http://www.linkerkit.de/index.php?title=LK-Temp).
 
-In the **Main Navigation**, press **'v' button** (1) to show User options and press **Go Expert**. Select **Extraction/Control Operators** (2) and press the **'+' button** (3) to add the new operator. Fill the properties (inclusive example operator files) and press **Register** (4). After registration, the new operator should be visible in the list of registered operators.
+In the **Main Navigation**, select **Extraction/Control Operators** (2) and press the **'+' button** (3) to add the new operator. Fill the properties (inclusive example operator files) and press **Register** (4). After registration, the new operator should be visible in the list of registered operators.
 
 [[images/add-new-adapter.png | Adding new adapter]]
 
@@ -34,7 +34,7 @@ In the **Main Navigation**, press **'v' button** (1) to show User options and pr
 
 [[gifs/sensor-registration-and-deployment.gif | Registering a sensor]] 
 
-In this last step, go to **Main Navigation** and select **Sensors** (1), press the **'+' button** (2) to add a new sensor. Fill the properties, choose the previously created **Adapter** (3) and **Device** (4)  and press **Register** (5).
+In this last step, go to **Main Navigation** and select **Sensors** (1), press the **'+' button** (2) to add a new sensor. Fill the properties, choose the previously created **Operator** (3) and **Device** (4)  and press **Register** (5).
  
 [[images/add-new-sensor.png | Registering new sensor]]
 
