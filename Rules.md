@@ -7,6 +7,8 @@ Each rule, which is called `rule definition`, consists of a `rule condition` and
 
 ## 1. Rule Conditions
 
+[[gifs/rule-condition.gif | Creating a rule condition]] 
+
 Once you have registered at least a sensor, you can create a rule condition as follows.
 
 1. in the `Main Navigation`, select `Rules > Conditions`, and press the `'+' button` to add a new rule condition. 
@@ -19,6 +21,8 @@ Once you have registered at least a sensor, you can create a rule condition as f
 [[images/rule-tool-condition-3.png | Creating a condition pattern (iii)]]
 
 ## 2. Rule Actions
+
+[[gifs/rule-action-and-definition.gif | Creating a rule action and a rule definition]] 
 
 Currently there are three types of actions available: (i) an actuator action, (ii) an IFTTT webhook, and (iii) a component deployment. Once you have registered at least an acuator, you can create a rule action as follows.
 
