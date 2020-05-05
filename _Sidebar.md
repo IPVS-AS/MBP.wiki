@@ -1,0 +1,17 @@
+* [Home](https://github.com/IPVS-AS/MBP/wiki)
+* [Quick-Start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start)
+* Modeling IoT environments
+  - IoT Environment Modeling Tool
+  - Devices
+  - Sensors
+  - Actuators
+  - Operators
+* Monitoring IoT environments
+  - [Rule Modeling Tool](https://github.com/IPVS-AS/MBP/wiki/Rules)
+* Analyzing IoT data
+* Testing IoT environments
+* [MBP REST API](https://github.com/IPVS-AS/MBP/wiki/API-Reference)
+* MBP Client App [MBP2Go](https://github.com/IPVS-AS/MBP2Go)
+* Configuring devices
+  - [Raspberry as Bluetooth Hostpot](https://github.com/IPVS-AS/MBP/wiki/Hotspot-Bluetooth)
+  - [Raspberry as WiFi Hostpot](https://github.com/IPVS-AS/MBP/wiki/Hotspot-WiFi)
