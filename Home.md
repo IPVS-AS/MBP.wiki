@@ -6,7 +6,7 @@ The Multi-purpose Binding and Provisioning Platform (MBP) is an IoT platform, wh
 
 ![MBP](https://github.com/IPVS-AS/MBP/blob/master/resources/MBP.PNG)  
 
-## Quick Start
+## Quick Start 🚀 
 In this quick start, we show you how to register in the MBP a Raspberry Pi, connected to a temperature sensor.
 The following steps are realized:
 1. Registration of the Raspberry Pi
@@ -15,7 +15,7 @@ The following steps are realized:
 
 Click [here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) for the Quick Start.
 
-## Monitoring IoT environments
+## Monitoring IoT environments 📈 
 
 To realize an automatic monitoring based on sensor data, and furthermore, to trigger actuators automatically based
 on recognized conditions, the MBP provides the means for creating IoT applications based on `user-defined rules`. Such
@@ -26,7 +26,8 @@ Click [here](https://github.com/IPVS-AS/MBP/wiki/Rules) for a tutorial of how to
 ## MBP API
 A REST API for the registration and management of components in an IoT environment is provided. Furthermore, the deployment of software components onto IoT devices, e.g., operators that extract and send sensor values to the MBP, can be as well realized through the MBP API. Click [here](https://github.com/IPVS-AS/MBP/wiki/API-Reference) for the API Reference.
 
-## Publications
+## Publications 🎓 
+* A. C. Franco da Silva, P. Hirmer, J. Schneider, S. Ulusal, M. Tavares Frigo: _MBP: Not just an IoT Platform_, In: Proceedings of the 18th IEEE International Conference on Pervasive Computing and Communications (PerCom), 2020 
 
 * Franco da Silva, Ana Cristina; Hirmer, Pascal; Koch Peres, Rafael; Mitschang, Bernhard: _An Approach for CEP Query Shipping to Support Distributed IoT Environments_. In: Proceedings of the 14th Workshop on Context and Activity Modeling and Recognition (COMOREA) at IEEE Percom, 2018
 
