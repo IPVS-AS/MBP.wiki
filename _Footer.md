@@ -1,1 +1,1 @@
-MBP Team :wrench:
+Universität Stuttgart - MBP Team :wrench:
