@@ -150,6 +150,7 @@ Windows:
     - Configuration is per default setup for Linux.
     - Run `sh install.sh secure`.
     - After installation: `config.properties` has an additional line with `broker_location=LOCAL_SECURE`
+    - Before rerun of installation script: remove the modification of `config.properties`!
 
 ### Go-Auth-Plugin
 
@@ -179,6 +180,6 @@ For usage without HTTPS, the following flag is needed in `oauth2_token_manager.p
 os.environ['OAUTHLIB_INSECURE_TRANSPORT'] = '1'
 ```
 
-#### Troobleshooting
+#### Troubleshooting
 
 - When modifying Python scripts with Windows: check that End of Line Sequence is set to LF. Standard on Windows is CRLF!
