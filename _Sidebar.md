@@ -12,6 +12,7 @@
 * Testing IoT environments
 * [MBP REST API](https://github.com/IPVS-AS/MBP/wiki/API-Reference)
 * MBP Client App [MBP2Go](https://github.com/IPVS-AS/MBP2Go)
+* [OAuth2 Authentication](https://github.com/IPVS-AS/MBP/wiki/OAuth2-Authentication)
 * Configuring devices
   - [Raspberry as Bluetooth Hostpot](https://github.com/IPVS-AS/MBP/wiki/Hotspot-Bluetooth)
   - [Raspberry as WiFi Hostpot](https://github.com/IPVS-AS/MBP/wiki/Hotspot-WiFi)
