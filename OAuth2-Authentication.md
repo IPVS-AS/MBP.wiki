@@ -142,7 +142,7 @@ Windows:
 - As default host for the plugin to send the authorization requests to is set `localhost`.
 - On Windows:
     - Edit `auth_opt_jwt_host` in `mosquitto-go-auth.conf`. Read the comments in the config file for further explanations.
-    - Set `broker_locatino=LOCAL_SECURE` manually in `config.properties` of MBP backend.
+    - Set `broker_location=LOCAL_SECURE` manually in `config.properties` of MBP backend.
     - Build the secured broker manually:
         - Run in mosquitto subdirectory: `docker build -t mosquitto-go-auth .`
         - Run `docker run -d -p 1883:1883 -p 1884:1884 mosquitto-go-auth`
