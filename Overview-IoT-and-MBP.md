@@ -17,3 +17,8 @@ A brief description of each **MBP** component:
 * **Extraction operator** is a piece of software to extract data from a **Sensor** and handles the communication between the **Device** and **MBP**. 
 * **Control operator** is a piece of software to activate an **Actuator** and handles the communication between the **Device** and **MBP**. 
 * **Rule** is an event-condition-action statement. By defining rules, users are able to specify how to react to pre-defined events of the **sensors** that might occur within their IoT environments.
+
+**Now, let's start?** Click [here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) for the Quick Start.
+
+I wish you an amazing experience using **MBP** and don't forget to share with us your doubts, wishes and compliments!We always want to improve! 
+
