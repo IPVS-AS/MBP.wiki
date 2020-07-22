@@ -5,14 +5,13 @@
   - [Register new Device](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-new-Device)
   - Register new Sensor/Actuator
   - Register Operator
+  - [Register Rule](https://github.com/IPVS-AS/MBP/wiki/Rules)
 * [Modeling IoT environments](https://github.com/IPVS-AS/MBP/wiki/Modeling-IoT-Environments)
   - IoT Environment Modeling Tool
   - Devices
   - Sensors
   - Actuators
   - Operators
-* Monitoring IoT environments
-  - [Rule Modeling Tool](https://github.com/IPVS-AS/MBP/wiki/Rules)
 * Analyzing IoT data
 * Testing IoT environments
 * [MBP REST API](https://github.com/IPVS-AS/MBP/wiki/API-Reference)
