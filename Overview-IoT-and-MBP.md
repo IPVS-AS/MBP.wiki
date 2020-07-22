@@ -8,7 +8,6 @@ Below diagram shows how each component interrelates with all the others in **MBP
 
 <img width="776" alt="Overview IoT x MBP" src="https://user-images.githubusercontent.com/44437898/88153138-4acbe280-cc05-11ea-9623-c68f66987385.PNG">
 
-
 A brief description of each **MBP** component:
 
 * **Multi-purpose Binding and Provisioning Platform (MBP)** is an IoT platform developed for easy installation and management of IoT environments.
