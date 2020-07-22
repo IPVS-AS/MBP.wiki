@@ -4,7 +4,8 @@
 * [How to](https://github.com/IPVS-AS/MBP/wiki/How-to%3F)
   - [Register new Device](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-new-Device)
     - [How to find out an Device IP Address](https://github.com/IPVS-AS/MBP/wiki/How-to-find-out-an-Device-IP-Address)
-  - Register new Sensor/Actuator
+  - Register new [Sensor](https://github.com/IPVS-AS/MBP/wiki/How-to-registe-a-new-Sensor)
+  - Register new Actuator
   - Register Operator
   - [Register Rule](https://github.com/IPVS-AS/MBP/wiki/Rules)
 * [Modeling IoT environments](https://github.com/IPVS-AS/MBP/wiki/Modeling-IoT-Environments)
