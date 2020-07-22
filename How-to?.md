@@ -1,9 +1,9 @@
-[Register a new Device](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-new-Device)
+[Register a Device](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Device)
 
-Register a new Sensor (in progress)
+[Register a Sensor](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Sensor)
 
-Register a new Actuator (in progress)
+[Register an Actuator](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Actuator)
 
-Register a new Operator (in progress)
+[Register an Operator](https://github.com/IPVS-AS/MBP/wiki/How-to-register-an-Operator)
 
-[Register a new Rule](https://github.com/IPVS-AS/MBP/wiki/Rules)
+[Register a Rule](https://github.com/IPVS-AS/MBP/wiki/Rules)
