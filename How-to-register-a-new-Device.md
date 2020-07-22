@@ -1,3 +1,5 @@
+IN PROGRESS
+
 To manage the devices in MBP, you will need to register them in MBP and then you will be able to access data of your sensors and control actuators in your network.
 
 Steps:
