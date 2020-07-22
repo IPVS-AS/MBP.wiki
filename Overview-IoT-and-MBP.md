@@ -1,5 +1,3 @@
-# Overview IoT and MBP
-
 IoT systems consist of some **Devices**, which are connected through the Internet to a certain online network (called platform, here it is the **MBP**). Consequently, users can monitor, manage and control these **Devices** through an software.
 
 Let's understand some **MBP** concepts so that you can start configuring your smart environment! 
