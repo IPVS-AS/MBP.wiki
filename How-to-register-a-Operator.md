@@ -17,3 +17,4 @@ The operator is a Python code following the below structure:
 * `running.sh`: This file checks if the python script is running.  
 * `stop.sh`: This file stops the execution of the python script.
 
+You can find some Code examples [here](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction).
