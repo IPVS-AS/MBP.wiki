@@ -3,7 +3,7 @@
 * [Quick-Start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start)
 * [How to](https://github.com/IPVS-AS/MBP/wiki/How-to%3F)
   - [Register new Device](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-new-Device)
-    - How to find out an Device IP Address
+    - [How to find out an Device IP Address](https://github.com/IPVS-AS/MBP/wiki/How-to-find-out-an-Device-IP-Address)
   - Register new Sensor/Actuator
   - Register Operator
   - [Register Rule](https://github.com/IPVS-AS/MBP/wiki/Rules)
