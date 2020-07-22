@@ -1,6 +1,10 @@
 * [Home](https://github.com/IPVS-AS/MBP/wiki)
 * [Overview](https://github.com/IPVS-AS/MBP/wiki/Overview-IoT-and-MBP)
 * [Quick-Start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start)
+* [How to](https://github.com/IPVS-AS/MBP/wiki/How-to%3F)
+  - [Register new Device](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-new-Device)
+  - Register new Sensor/Actuator
+  - Register Operator
 * [Modeling IoT environments](https://github.com/IPVS-AS/MBP/wiki/Modeling-IoT-Environments)
   - IoT Environment Modeling Tool
   - Devices
