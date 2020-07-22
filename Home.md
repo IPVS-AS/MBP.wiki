@@ -6,6 +6,11 @@ The Multi-purpose Binding and Provisioning Platform (MBP) is an IoT platform, wh
 
 ![MBP](https://github.com/IPVS-AS/MBP/blob/master/resources/MBP.PNG)  
 
+## Overview 👓 
+In this overview, we show some MBP concepts to help you start your smart environment!
+
+Click [here](https://github.com/IPVS-AS/MBP/wiki/Overview-IoT-and-MBP) for the Overview.
+
 ## Quick Start 🚀 
 In this quick start, we show you how to register in the MBP a Raspberry Pi, connected to a temperature sensor.
 The following steps are realized:
