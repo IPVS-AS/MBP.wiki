@@ -4,6 +4,7 @@
 * [How to](https://github.com/IPVS-AS/MBP/wiki/How-to%3F)
   - [Register Device](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Device)
     - [IP Address](https://github.com/IPVS-AS/MBP/wiki/How-to-find-out-an-Device-IP-Address)
+    - [Device State](https://github.com/IPVS-AS/MBP/wiki/Device-State)
   - [Register Sensor](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Sensor)
   - [Register Actuator](https://github.com/IPVS-AS/MBP/wiki/How-to-register-an-Actuator)
   - [Register Operator](https://github.com/IPVS-AS/MBP/wiki/How-to-register-an-Operator)
