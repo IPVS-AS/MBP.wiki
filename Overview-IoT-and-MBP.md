@@ -20,5 +20,5 @@ A brief description of each **MBP** component:
 
 **Now, let's start?** Click [here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) for the Quick Start.
 
-I wish you an amazing experience using **MBP** and don't forget to share with us your doubts, wishes and compliments!We always want to improve! 
+We wish you an amazing experience using **MBP** and don't forget to share with us your doubts, wishes and compliments!We always want to improve! 
 
