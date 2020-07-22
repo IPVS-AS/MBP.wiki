@@ -1,6 +1,6 @@
 To manage the devices in MBP, you will need to register them in MBP and then you will be able to access data of your sensors and control actuators in your network.
 
-Steps:
+Required Data:
 
 * **Device Name**: Choose a name so that you can easily know which device it is and where it is. If you have more of the same type of device in your home, it is important to know what exact equipment has, for example: Camera_Bosch_Kitchen. A proper name will help you to bind the equipment in MBP easily.
 
