@@ -1,5 +1,5 @@
 * [Home](https://github.com/IPVS-AS/MBP/wiki)
-* [Overview](https://github.com/IPVS-AS/MBP/wiki/Overview IoT and MBP)
+* [Overview](https://github.com/IPVS-AS/MBP/wiki/Overview-IoT-and-MBP)
 * [Quick-Start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start)
 * [Modeling IoT environments](https://github.com/IPVS-AS/MBP/wiki/Modeling-IoT-Environments)
   - IoT Environment Modeling Tool
