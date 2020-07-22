@@ -1,4 +1,4 @@
-in progress...
+**in progress...**
 
 How should I proceed if I do not have an operator to my sensor/actuator included in MBP?
 * You can give you a new challenge and try to learn how to do it.
@@ -17,4 +17,12 @@ The operator is a Python code following the below structure:
 * `running.sh`: This file checks if the python script is running.  
 * `stop.sh`: This file stops the execution of the python script.
 
-You can find some Code examples [here](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction).
+You can find some code examples [here](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction).
+
+Basically you will need to change the following files:
+* ‘<sensor-type>_<IoT_device-type>.py`: update the MAIN code to your requirements and logical.
+* `install.sh`: check if you have used any extra library and include in here.
+* `start.sh`: update the .py file name.
+* `running.sh`: update the .py file name.
+* `stop.sh`: update the .py file name.
+
