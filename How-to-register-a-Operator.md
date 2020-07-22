@@ -1,5 +1,3 @@
-**in progress...**
-
 How should I proceed if I do not have an operator to my sensor/actuator included in MBP?
 * You can give you a new challenge and try to learn how to do it.
 * You can write in our Discussions about your sensor/actuator and let see if someone already created the operator and share it with you.
