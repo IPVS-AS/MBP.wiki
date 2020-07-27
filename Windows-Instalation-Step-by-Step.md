@@ -1,4 +1,4 @@
-## In progress.
+### In progress.
 
 To start the MBP Installation Java is required. [How to install?](https://java.com/en/download/help/download_options.xml) 
 
