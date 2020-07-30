@@ -2,14 +2,14 @@
  
 The Multi-purpose Binding and Provisioning Platform (MBP) is an IoT platform, which aims the easy management and monitoring of IoT environments. It provides the means for:  
   (i) automated binding of IoT devices in order to access their sensors and actuators, and  
-  (ii) automated software provisioning.
+  (ii) automated software provisioning on IoT devices.
 
 ![MBP](https://github.com/IPVS-AS/MBP/blob/master/resources/MBP.PNG)  
 
 ## Overview 👓 
-In this overview, we show some MBP concepts to help you start your smart environment!
+In this overview, we show some MBP concepts to help you start your IoT environment!
 
-Click [here](https://github.com/IPVS-AS/MBP/wiki/Overview-IoT-and-MBP) for the Overview.
+Click [here](https://github.com/IPVS-AS/MBP/wiki/Overview:-IoT-environment-and-MBP) for the overview.
 
 ## Quick Start 🚀 
 In this quick start, we show you how to register in the MBP a Raspberry Pi, connected to a temperature sensor.
@@ -18,7 +18,7 @@ The following steps are realized:
 2. Registration of an extraction operator software that extracts temperature sensor values and send it to the MBP
 3. Registration of the temperature sensor
 
-Click [here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) for the Quick Start.
+Click [here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) for the quick start.
 
 ## Monitoring IoT environments 📈 
 
@@ -28,8 +28,13 @@ rules are based on the event-condition-action approach and can be defined on the
 
 Click [here](https://github.com/IPVS-AS/MBP/wiki/Rules) for a tutorial of how to create rules.
 
-## MBP API
-A REST API for the registration and management of components in an IoT environment is provided. Furthermore, the deployment of software components onto IoT devices, e.g., operators that extract and send sensor values to the MBP, can be as well realized through the MBP API. Click [here](https://github.com/IPVS-AS/MBP/wiki/API-Reference) for the API Reference.
+### Testing monitoring rules 🔎
+To first test your user-defined rules without real hardware, the MBP provides the means to simulate sensor data, and to create test protocols for the rule being evaluated.
+
+Click [here]() for the instructions of how to test your rules. 
+
+## MBP API ➡️
+A REST API for the registration and management of components in an IoT environment is provided. Furthermore, the software deployment onto IoT devices, e.g., operators that extract and send sensor values to the MBP, can be as well realized through the MBP API. Click [here](https://github.com/IPVS-AS/MBP/wiki/API-Reference) for the API Reference.
 
 ## Publications 🎓 
 * A. C. Franco da Silva, P. Hirmer, J. Schneider, S. Ulusal, M. Tavares Frigo: _MBP: Not just an IoT Platform_, In: Proceedings of the 18th IEEE International Conference on Pervasive Computing and Communications (PerCom), 2020 
