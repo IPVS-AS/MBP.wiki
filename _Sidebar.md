@@ -1,5 +1,5 @@
 * [Home](https://github.com/IPVS-AS/MBP/wiki)
-* [Overview](https://github.com/IPVS-AS/MBP/wiki/Overview-IoT-and-MBP)
+* [Overview](https://github.com/IPVS-AS/MBP/wiki/Overview-IoT-environment-and-MBP)
 * [Quick-Start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start)
 * Install - Step by Step
   - [Windows](https://github.com/IPVS-AS/MBP/wiki/Windows-Instalation-Step-by-Step)
