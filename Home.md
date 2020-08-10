@@ -40,6 +40,9 @@ Click [here]() for the instructions of how to test your rules.
 ## MBP API ➡️
 A REST API for the registration and management of components in an IoT environment is provided. Furthermore, the software deployment onto IoT devices, e.g., operators that extract and send sensor values to the MBP, can be as well realized through the MBP API. Click [here](https://github.com/IPVS-AS/MBP/wiki/API-Reference) for the API Reference.
 
+
+***
+
 ## Publications 🎓 
 * A. C. Franco da Silva, P. Hirmer, J. Schneider, S. Ulusal, M. Tavares Frigo: _MBP: Not just an IoT Platform_, In: Proceedings of the 18th IEEE International Conference on Pervasive Computing and Communications (PerCom), 2020 
 
