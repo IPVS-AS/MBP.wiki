@@ -1,6 +1,6 @@
 ### MPB is an open-source IoT platform for data collection, processing, visualization, and device management.
 
-The Multi-purpose Binding and Provisioning Platform (MBP) is an open-source platform, which is provided as a GitHub repository in [here](https://github.com/IPVS-AS/MBP). The MBP has as primary goals the easy deployment, management, and monitoring of IoT environments. For this, the MBP provides a user interface, as well as a REST API reflecting the same functionalities provided by the user interface. The main functionalities of the MPB are explained in the following.
+The Multi-purpose Binding and Provisioning Platform (MBP) is an open-source platform, which is provided as a GitHub repository in [here](https://github.com/IPVS-AS/MBP). The MBP has as primary goals the easy deployment, management, and monitoring of IoT environments. For this, the MBP provides a user interface, as well as a REST API reflecting the same functionalities provided by the user interface. The main functionalities of the MPB are explained in the following:
 
 
 ![image](https://user-images.githubusercontent.com/44437898/89770597-4e190680-daff-11ea-9bcb-2ead6ce965fc.png)
