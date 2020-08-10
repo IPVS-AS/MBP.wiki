@@ -53,3 +53,5 @@ A REST API for the registration and management of components in an IoT environme
 * Hirmer, Pascal; Wieland, Matthias; Breitenbücher, Uwe; Mitschang, Bernhard: _Automated Sensor Registration, Binding and Sensor Data Provisioning_. In: Proceedings of the CAiSE 2016 Forum at the 28th International Conference on Advanced Information Systems Engineering, 2016
 
 * Hirmer, Pascal; Wieland, Matthias; Breitenbücher, Uwe; Mitschang, Bernhard: _Dynamic Ontology-based Sensor Binding_. In: Proceedings of the 20th East-European Conference on Advances in Databases and Information Systems, 2016
+
+* A. C. Franco da Silva, P. Hirmer, J. Schneider, S. Ulusal and M. T. Frigo, "MBP: Not just an IoT Platform," 2020 IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops), Austin, TX, USA, 2020, pp. 1-3, doi: 10.1109/PerComWorkshops48775.2020.9156156.
