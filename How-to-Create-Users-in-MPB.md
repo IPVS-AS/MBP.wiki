@@ -4,9 +4,9 @@ MBP is a multi-user system, which means that more than one person can interact w
 
 * Admin
   * Accessing as Admin
-    By default Admin user is created.
-    User Name: Admin
-    Password: Admin
+> > By default Admin user is created
+> > User Name: Admin
+> > Password: Admin
 
   * Creating New users as Admin
 
