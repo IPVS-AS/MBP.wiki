@@ -1,0 +1,2 @@
+Installation on Linux 
+Please run the [installation script](install.sh), which automatically installs the aforementioned software components. Once the installation is completed, the MBP will be available on the URL `http://[MBP-Host]:8080/MBP`.  
