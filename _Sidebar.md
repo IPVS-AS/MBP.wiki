@@ -2,10 +2,10 @@
 * [Overview](https://github.com/IPVS-AS/MBP/wiki/Overview:-IoT-environment-and-MBP)
 * [Quick-Start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start)
 * [Install - Step by Step](https://github.com/IPVS-AS/MBP/wiki/Install---Step-by-Step)
-  - [Windows](https://github.com/IPVS-AS/MBP/wiki/Windows-Instalation-Step-by-Step)
-  - [Linux]
-  - [Mac OS]
-  - [Docker]
+  - [Windows](https://github.com/IPVS-AS/MBP/wiki/Windows-Installation-Step-by-Step)
+  - [Linux] (https://github.com/IPVS-AS/MBP/wiki/Linux-Installation-Step-by-Step)
+  - [Mac OS] (https://github.com/IPVS-AS/MBP/wiki/Mac-OS-Installation-Step-by-Step)
+  - [Docker] (https://github.com/IPVS-AS/MBP/wiki/Docker-Installation-Step-by-Step)
 * [How to](https://github.com/IPVS-AS/MBP/wiki/How-to%3F)
   - [Register Device](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Device)
     - [IP Address](https://github.com/IPVS-AS/MBP/wiki/How-to-find-out-an-Device-IP-Address)
