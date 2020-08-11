@@ -10,7 +10,7 @@ By default Admin user is created
 
 ## Creating New Users as Admin
 * Click on the arrow in Admin
-* Click on Users and open the User management
+* Click on Users and open the User Management
 * Insert user data and click Register
 
 ![image](https://user-images.githubusercontent.com/44437898/89904138-db845580-dbe8-11ea-84a7-bed40e9113bf.png)
