@@ -8,11 +8,17 @@ By default Admin user is created
 * User Name: Admin
 * Password: Admin
 
-### Creating New users as Admin
-___STEP TO INCLUDE AND EXCLUDE
+### Creating New Users as Admin
+
+Open the User management:
+![Manage Users](https://user-images.githubusercontent.com/44437898/89882452-255c4400-dbc7-11ea-9d3e-eba9dd447de2.gif)
+
+Create a new User
+![User as Admin](https://user-images.githubusercontent.com/44437898/89882170-bd0d6280-dbc6-11ea-93da-b95876711c80.gif)
+
 
 ## User
-### Creating New user
+### Creating New User
 
 ---- REGISTER
 
