@@ -1,3 +1,5 @@
+A REST API for the registration and management of components in an IoT environment is provided. Furthermore, the deployment of software components onto IoT devices, e.g., operators that extract and send sensor values to the MBP, can be as well realized through the MBP API.
+
 The MBP provides an API for the management of devices, operators, sensors and actuators. Furthermore, an interface to trigger the binding of sensors and actuator is as well provided. Sensor and actuator values sent to the MBP can be retrieved.
 
 **[Management of Devices](#management-of-devices)**  
