@@ -5,9 +5,6 @@ Furthermore, the MBP enables the simple realization of IoT applications, such as
 The efficient and timely data processing of IoT environments are assured through underlying complex event processing technologies.
 An Android-based smartphone application that connects to the MBP is provided as the GitHub project [MBP2Go](https://github.com/IPVS-AS/MBP2Go).
 
-![MBP Home](resources/gifs/user-registration.gif)
-MBP UI (based on [Bootstrap templates](https://startbootstrap.com/template-overviews/sb-admin-2/))
-
 How to install and use the MBP is explained in the following.
 
 **[1 Installation](#1-installation)**  
