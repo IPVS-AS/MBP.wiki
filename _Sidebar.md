@@ -17,6 +17,7 @@
     - [Actuator State](https://github.com/IPVS-AS/MBP/wiki/Sensor-or-Actuator-State)
   - [Register Operator](https://github.com/IPVS-AS/MBP/wiki/How-to-register-an-Operator)
   - [Register Rule](https://github.com/IPVS-AS/MBP/wiki/Rules)
+  - [Create User](https://github.com/IPVS-AS/MBP/wiki/How-to-Create-Users-in-MPB)
 * [Modeling IoT environments](https://github.com/IPVS-AS/MBP/wiki/Modeling-IoT-Environments)
   - IoT Environment Modeling Tool
   - Devices
