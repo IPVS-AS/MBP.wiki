@@ -7,7 +7,10 @@ An Android-based smartphone application that connects to the MBP is provided as 
 
 How to install and use the MBP is explained in the following:
 
-* Windows
-* Linux
-* Mac OS
-* Docker
+  - [Windows](https://github.com/IPVS-AS/MBP/wiki/Windows-Installation-Step-by-Step)
+  - [Linux](https://github.com/IPVS-AS/MBP/wiki/Linux-Installation-Step-by-Step)
+  - [Mac OS](https://github.com/IPVS-AS/MBP/wiki/Mac-OS-Installation-Step-by-Step)
+  - [Docker](https://github.com/IPVS-AS/MBP/wiki/Docker-Installation-Step-by-Step)
+
+
+***
