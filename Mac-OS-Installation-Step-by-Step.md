@@ -1,4 +1,3 @@
-Installation on Mac Os
 Please execute the following steps:
 - Install [Homebrew](https://brew.sh/index_de),
 - Install [Mosquitto MQTT Broker](https://mosquitto.org/download/), [mongoDB server](https://www.mongodb.com/download-center?jmp=nav#community), [InfluxDB](https://portal.influxdata.com/downloads/), [Tomcat8](https://tomcat.apache.org/download-80.cgi) and [Maven](https://maven.apache.org/).
