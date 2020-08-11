@@ -1,0 +1,8 @@
+# IN PROGRESS
+
+MBP is a multi-user system, which means that more than one person can interact with the same system at the same time. As a system administrator, you have the responsibility to manage the system’s users by creating and removing users and changing systems configurations.
+
+* New user
+
+* Admin
+
