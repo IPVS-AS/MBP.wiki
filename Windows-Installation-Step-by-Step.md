@@ -13,7 +13,8 @@ To install the MBP in Windows, please Java is required. [How to install?](https:
   - It is not needed registration to download mongoDB
   * In [mongoDB server](https://www.mongodb.com/download-center?jmp=nav#community) click on 'On-Premisses'
   * Choose your Platform and Package as bellow
-     ![MongoDB](https://user-images.githubusercontent.com/44437898/88514373-42e7b600-cfea-11ea-9e50-6076b5590ae7.PNG)
+
+  ![MongoDB](https://user-images.githubusercontent.com/44437898/88514373-42e7b600-cfea-11ea-9e50-6076b5590ae7.PNG)
 
   * Click on `Download`
   * Double click on `mongodb.msi`to install it 
@@ -22,7 +23,7 @@ To install the MBP in Windows, please Java is required. [How to install?](https:
   - It is not needed registration to download InfluxDB
   * Click on last InfluxDB version and download it. Do not choose any Beta version!
 
-   ![Inluxdb](https://user-images.githubusercontent.com/44437898/88514737-dfaa5380-cfea-11ea-9ede-ee4fef16b5f5.PNG)
+  ![Inluxdb](https://user-images.githubusercontent.com/44437898/88514737-dfaa5380-cfea-11ea-9ede-ee4fef16b5f5.PNG)
 
   * Unzip file and move it to `C:\Program Files\`
   * Open the folder:  `C:\Program Files\influxdb-version` 
@@ -39,7 +40,7 @@ To install the MBP in Windows, please Java is required. [How to install?](https:
   * Double click on `apache-tomcat-version.exe` to install it
   * Use a browser to check whether Tomcat is running on URL `http://localhost:8080`. If Tomcat is running properly, the browser displays the Tomcat homepage.
 
-* [MBP](https://github.com/IPVS-AS/MBP)
+* Download [MBP](https://github.com/IPVS-AS/MBP)
   * Click on `Code` and `Download Zip`
   * Unzip MBP and save it in `C:`
   * Open a [Command Prompt](https://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/)
