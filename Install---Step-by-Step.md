@@ -7,10 +7,6 @@ An Android-based smartphone application that connects to the MBP is provided as 
 
 How to install and use the MBP is explained in the following.
 
-**[1 Installation](#1-installation)**  
-**[2 Quick Start](#2-quick-start)**  
-**[3 MBP REST API](#3-mbp-rest-api)**  
-
 ## 1 Installation
 
 The following software components are used in order to set up the MBP: [Mosquitto MQTT Broker](https://mosquitto.org/download/), [mongoDB server](https://www.mongodb.com/download-center?jmp=nav#community), [InfluxDB](https://portal.influxdata.com/downloads/), Java8, [Tomcat8](https://tomcat.apache.org/download-80.cgi), and Maven.
@@ -84,23 +80,3 @@ Make sure that [Cross-Origin Resource Sharing (CORS)](https://developer.mozilla.
 
 ### Tip: Improving startup time
 After a reboot of the hosting system, in order to decrease the restart time that Tomcat takes to make the MBP application available again, it is helpful to adjust the 'java.security' file of the JRE as suggested [in this post](https://stackoverflow.com/a/26432537). Otherwise it may take up to 30 minutes until the MBP can be accessed again. If you are using Linux, the installation script 'install.sh' takes care of this automatically.
-
-## 2 Quick Start
-
-To start using the MBP, please click [here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) to see our Quick Start.
-
-## 3 MBP REST API
-
-A REST API for the registration and management of components in an IoT environment is provided. Furthermore, the deployment of software components onto IoT devices, e.g., operators that extract and send sensor values to the MBP, can be as well realized through the MBP API. 
-
-Click [here](https://github.com/IPVS-AS/MBP/wiki/API-Reference) to see the API Reference.
-
-## Haftungsausschluss
-
-Dies ist ein Forschungsprototyp.
-Die Haftung für entgangenen Gewinn, Produktionsausfall, Betriebsunterbrechung, entgangene Nutzungen, Verlust von Daten und Informationen, Finanzierungsaufwendungen sowie sonstige Vermögens- und Folgeschäden ist, außer in Fällen von grober Fahrlässigkeit, Vorsatz und Personenschäden, ausgeschlossen.
-
-## Disclaimer of Warranty
-
-Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE.
-You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.
