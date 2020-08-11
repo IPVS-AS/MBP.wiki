@@ -1,4 +1,3 @@
-Installation using Docker
 To install the MBP as a docker container, please refer to the GitHub project [MBP-Docker](https://github.com/IPVS-AS/MBP-Docker).
 This project includes a ready-to-use setup of the MBP application and its dependencies.
 
