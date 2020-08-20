@@ -1,10 +1,11 @@
 # MBP: A Platform for Managing IoT Environments
- 
-### MPB is an open-source IoT platform for data collection, processing, visualization, and device management.
 
-The Multi-purpose Binding and Provisioning Platform (MBP) is an open-source platform, which is provided as a GitHub repository in [here](https://github.com/IPVS-AS/MBP), which aims the easy management and monitoring of IoT environments. It provides the means for:
-1. automated binding of IoT devices in order to access their sensors and actuators, and
-1. automated software provisioning on IoT devices.
+>  MPB is an open-source IoT platform for data collection, processing, visualization, and device management.
+
+The Multi-purpose Binding and Provisioning Platform (MBP) is an open-source platform, which is provided as a [GitHub repository](https://github.com/IPVS-AS/MBP) and aims the easy management and monitoring of IoT environments. It provides the means for:
+
+* automated connection of IoT devices in order to access their sensors and actuators, and
+* automated software deployment (installation) on IoT devices.
 
 The MBP has as primary goals the easy deployment, management, and monitoring of IoT environments. For this, the MBP provides a user interface, as well as a REST API reflecting the same functionalities provided by the user interface. The main functionalities of the MPB are explained in the following:
 
@@ -38,13 +39,14 @@ To first test your user-defined rules without real hardware, the MBP provides th
 Click [here]() for the instructions of how to test your rules. 
 
 ## MBP API ➡️
-A REST API for the registration and management of components in an IoT environment is provided. Furthermore, the software deployment onto IoT devices, e.g., operators that extract and send sensor values to the MBP, can be as well realized through the MBP API. Click [here](https://github.com/IPVS-AS/MBP/wiki/API-Reference) for the API Reference.
+A REST API for the registration and management of components in an IoT environment is provided. Furthermore, the software deployment onto IoT devices, e.g., operators that extract and send sensor values to the MBP, can be as well realized through the MBP API. 
 
+Click [here](https://github.com/IPVS-AS/MBP/wiki/API-Reference) for the API Reference.
 
 ***
 
 ## Publications 🎓 
-* A. C. Franco da Silva, P. Hirmer, J. Schneider, S. Ulusal, M. Tavares Frigo: _MBP: Not just an IoT Platform_, In: Proceedings of the 18th IEEE International Conference on Pervasive Computing and Communications (PerCom), 2020 
+* A. C. Franco da Silva, P. Hirmer, J. Schneider, S. Ulusal, M. Tavares Frigo: _[MBP: Not just an IoT Platform](https://ieeexplore.ieee.org/document/9156156)_, In: Proceedings of the 18th IEEE International Conference on Pervasive Computing and Communications (PerCom), 2020 
 
 * Franco da Silva, Ana Cristina; Hirmer, Pascal; Koch Peres, Rafael; Mitschang, Bernhard: _An Approach for CEP Query Shipping to Support Distributed IoT Environments_. In: Proceedings of the 14th Workshop on Context and Activity Modeling and Recognition (COMOREA) at IEEE Percom, 2018
 
@@ -53,5 +55,3 @@ A REST API for the registration and management of components in an IoT environme
 * Hirmer, Pascal; Wieland, Matthias; Breitenbücher, Uwe; Mitschang, Bernhard: _Automated Sensor Registration, Binding and Sensor Data Provisioning_. In: Proceedings of the CAiSE 2016 Forum at the 28th International Conference on Advanced Information Systems Engineering, 2016
 
 * Hirmer, Pascal; Wieland, Matthias; Breitenbücher, Uwe; Mitschang, Bernhard: _Dynamic Ontology-based Sensor Binding_. In: Proceedings of the 20th East-European Conference on Advances in Databases and Information Systems, 2016
-
-* A. C. Franco da Silva, P. Hirmer, J. Schneider, S. Ulusal and M. T. Frigo, "MBP: Not just an IoT Platform," 2020 IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops), Austin, TX, USA, 2020, pp. 1-3, doi: 10.1109/PerComWorkshops48775.2020.9156156.
