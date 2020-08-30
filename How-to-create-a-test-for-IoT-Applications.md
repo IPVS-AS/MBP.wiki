@@ -43,9 +43,9 @@ If the operators for the the specific component is registered, you just have to 
 
 
 * Rule 2:
-** `event`:> One value of the temperature sensor simulator
-** `condition`:> 1 event < 20°C
-** `action`:>  activate the heater (actuator simulator)
+- `event`:> One value of the temperature sensor simulator
+- `condition`:> 1 event < 20°C
+- `action`:>  activate the heater (actuator simulator)
 
 <img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/91657957-b1c29e00-eac5-11ea-8732-be38afeb322a.png
 ">
