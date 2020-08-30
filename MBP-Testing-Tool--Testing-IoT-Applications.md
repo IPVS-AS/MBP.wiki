@@ -51,3 +51,6 @@ The operators for creating these sensor simulators are provided [here](https://g
 
 For the actuator simulator there are also operators [available](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/control/simulators/actuator_adapter_testing) within the MBP which can be created in the platform. This is an actuator with no functionality. So if a rule is violated to which this actuator is assigned, the actuator is only informed about it, but no action is triggered.  
 
+# How to
+
+How to use the Testing-Tool efficiently and correctly can be found in the linked [How to](https://github.com/IPVS-AS/MBP/wiki/How-to-create-a-test-for-IoT-Applications). 
