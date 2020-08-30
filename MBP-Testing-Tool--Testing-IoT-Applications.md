@@ -47,3 +47,7 @@ are considered.
 In addition, for each of these sensors it is possible to plan the duration of the simulation/test in time, by the number of anomalies and events.
 The operators for creating these sensor simulators are provided [here](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/simulators). There you also get information about which parameters have to be defined for each operator. 
 
+# Actuator-Simulator
+
+For the actuator simulator there are also operators [available](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/control/simulators/actuator_adapter_testing) within the MBP which can be created in the platform. This is an actuator with no functionality. So if a rule is violated to which this actuator is assigned, the actuator is only informed about it, but no action is triggered.  
+
