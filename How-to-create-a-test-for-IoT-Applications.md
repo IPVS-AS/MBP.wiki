@@ -1,6 +1,6 @@
 In order to effectively test your IoT application, you should perform the following steps in sequence. To make the execution of the steps clearer to you, the creation and testing of an IoT application is shown using an example.
 
-1. Consider and define a test case regarding your IoT application
+## 1. Consider and define a test case regarding your IoT application
 
 <img  alt="Test case" src="https://user-images.githubusercontent.com/63781200/91657372-b5075b00-eac0-11ea-9363-f2b62c767578.png">
 
