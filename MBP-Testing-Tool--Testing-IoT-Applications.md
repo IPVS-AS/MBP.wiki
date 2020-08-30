@@ -37,3 +37,13 @@ As well as three-dimensional sensors like:
 * Accelerometer
 
 <img  alt="Sensor Simulators" src="https://user-images.githubusercontent.com/63781200/91657066-6ce73900-eabe-11ea-9b1b-9aea876c9d74.png">
+
+These sensor simulators are able to simulate realistic changes of the external environment and to combine it with anomalies. As an anomaly within the sensor data
+* outlier values, which are above or below the maximum rate of change of successive 
+* wrong value types, which for example return a string instead of a floating point,
+* failures, where values are not delivered by the actual frequency,
+are considered.
+
+In addition, for each of these sensors it is possible to plan the duration of the simulation/test in time, by the number of anomalies and events.
+The operators for creating these sensor simulators are provided [here](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/simulators). There you also get information about which parameters have to be defined for each operator. 
+
