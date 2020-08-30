@@ -49,3 +49,16 @@ If the operators for the the specific component is registered, you just have to 
 
 <img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/91657957-b1c29e00-eac5-11ea-8732-be38afeb322a.png
 ">
+
+## 5. Register the new test
+
+<img align="center" alt="Register Test" src="https://user-images.githubusercontent.com/63781200/91658128-ca7f8380-eac6-11ea-8899-8ff4bf6f73c2.png">
+
+For the Test registration you have to give a unique name, choose the type of simulator of your IoT-Application to be tested and adjust the configurations for the simulation that should be generated. 
+To define if the test is successful or not  in the end, you have to choose whether all the rules that should or should not be triggered through the test.
+
+## 6. Start the Test and wait until the simulation is finished.
+
+## 7. Download the test report to find out the result of the test.
+
+After completion or stopping the test, the user has the possibility to view the test report created in the background. This report provides information on whether the created IT application reacts as expected in the selected use case. To evaluate the success of a test, the comparison of expected and actual results is used. If these match, the test is considered successful. In the course of testing IoT applications, target results are defined by rules that are to be violated or not violated by the sensor simulation. The actual results to be compared refer to the actual violation of the rules of the IoT application by the sensor simulation. Additional detailed information is provided to help you understand the result of the test
