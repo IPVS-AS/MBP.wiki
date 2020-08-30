@@ -47,10 +47,14 @@ If the operators for the the specific component is registered, you just have to 
 - `condition`:  1 event < 20°C
 - `action`:   activate the heater (actuator simulator)
 
+How exactly to create a rule can be found in the linked [How to](https://github.com/IPVS-AS/MBP/wiki/Rules).
+
 <img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/91657957-b1c29e00-eac5-11ea-8732-be38afeb322a.png
 ">
 
 ## 5. Register the new test
+
+`Main Navigation` &rarr; `Testing-Tool` &rarr; press the `'+' button` at the table.
 
 <img align="center" alt="Register Test" src="https://user-images.githubusercontent.com/63781200/91658128-ca7f8380-eac6-11ea-8899-8ff4bf6f73c2.png">
 
@@ -58,6 +62,7 @@ For the Test registration you have to give a unique name, choose the type of sim
 To define if the test is successful or not  in the end, you have to choose whether all the rules that should or should not be triggered through the test.
 
 ## 6. Start the Test and wait until the simulation is finished.
+Once the test has been created, it can be started either in the table or on the details page, which can be accessed by clicking on the name of the test, by clicking the `start`-Button.
 
 ## 7. Download the test report to find out the result of the test.
 
