@@ -36,7 +36,7 @@ If the operators for the the specific component is registered, you just have to 
 
 ## 4. Define the rules that are necessary for the your IoT-Application
 
-** Rule 1:**
+**Rule 1:**
 - `event`:  One value of the temperature sensor simulator
 - `condition`:  1 event > 23°C
 - `action`:   activate the aircondition (actuator simulator)
