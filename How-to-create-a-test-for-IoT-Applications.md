@@ -17,8 +17,10 @@ The test was **successful if only the heating is activated by the temperature dr
 
 You can find the extraction/control operators for the [Sensor-](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/simulators) and [Actuator](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/control/simulators/actuator_adapter_testing)-Simulators in the linked links. 
 
-Add them in `Main Navigation` &rarr; `Extraction/Control Operators` &rarr; press the `'+' button`
+Add them in `Main Navigation` &rarr; `Extraction/Control Operators` &rarr; press the `'+' button`.
 
 
 <img align="center" alt="Register Sensor" src="https://user-images.githubusercontent.com/63781200/91657730-8474f080-eac3-11ea-8715-6a338cc8b5d2.png">
 <img align="center" alt="Register Sensor" src="https://user-images.githubusercontent.com/63781200/91657740-98205700-eac3-11ea-9b7e-f26e7d36fa6d.png">
+<img align="center" alt="Register Sensor" src="
+https://user-images.githubusercontent.com/63781200/91657814-72478200-eac4-11ea-9237-421d57ac6964.png">
