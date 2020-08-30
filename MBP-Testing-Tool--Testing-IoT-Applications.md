@@ -14,3 +14,7 @@ With the plus sign **(4)** you can create a new test. Besides the name of the te
 Once the test has been created, it can be managed either in the table or on the details page which can be accessed by clicking on the name of the test **(5)**. 
 
 The management within the table includes starting and stopping the test, the setting for reusing already generated data, downloading the last generated test report (if available) and deleting the test.
+
+# Test-Details Page
+<img  alt="Testing-Tool" src="https://user-images.githubusercontent.com/63781200/91656878-9ef79b80-eabc-11ea-97c8-5e68b17440a9.png">
+
