@@ -36,4 +36,4 @@ As well as three-dimensional sensors like:
 * GPS Sensor
 * Accelerometer
 
-<img  alt="Sensor Simulators" src="https://user-images.githubusercontent.com/63781200/91657042-41644e80-eabe-11ea-9fbd-d0378f7f2831.png">
+<img  alt="Sensor Simulators" src="https://user-images.githubusercontent.com/63781200/91657066-6ce73900-eabe-11ea-9b1b-9aea876c9d74.png">
