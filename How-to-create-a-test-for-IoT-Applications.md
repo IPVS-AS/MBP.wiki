@@ -19,8 +19,12 @@ You can find the extraction/control operators for the [Sensor-](https://github.c
 
 Add them in `Main Navigation` &rarr; `Extraction/Control Operators` &rarr; press the `'+' button`.
 
-
-<img align="center" alt="Register Sensor" src="https://user-images.githubusercontent.com/63781200/91657730-8474f080-eac3-11ea-8715-6a338cc8b5d2.png">
-<img align="center" alt="Register Sensor" src="https://user-images.githubusercontent.com/63781200/91657740-98205700-eac3-11ea-9b7e-f26e7d36fa6d.png">
 <img align="center" alt="Register Sensor" src="
 https://user-images.githubusercontent.com/63781200/91657814-72478200-eac4-11ea-9237-421d57ac6964.png">
+
+## 3. Register the Testing Device, Actuator-Simulator and the necessary Sensor-Simulators 
+Register the Testing Device, Actuator-Simulator and the necessary Sensor-Simulators you need for the test of your IoT-Application within the settings of the Testing-Tool (`Main Navigation` &rarr; `Testing-Tool` &rarr; `Screwdriver` ).
+
+For the example  the Testing-Device, Testing-Actuator and the Temperature Sensor simulator are required.
+
+If the operators for the the specific component is registered, you just have to click on `Register Simulator` for an automatically registration.
