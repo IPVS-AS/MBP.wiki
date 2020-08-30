@@ -6,8 +6,11 @@ For this reason, the test platform was developed with different sensor simulator
 <img  alt="Testing-Tool" src="https://user-images.githubusercontent.com/63781200/91656509-820d9900-eab9-11ea-9726-89d39c800430.png">
 
 The test platform can be found within the MBP under the menu item "Testing-Tool" (1). Here you will find a short introduction to the correct handling of the testing tool.
+
 Below this you will find a table in which the tests are managed. You can find out if and which sensor and actuator simulators and the test device have already been registered by clicking on the tool icon in the upper right corner of the table (3). Once the respective operators have been created, one click is enough to automatically register the desired components. 
+
 With the plus sign (4) you can create a new test. Besides the name of the test you have to enter the type of sensor and other settings specific to the type of sensors. You can also select the rules you want to observe within the test and if they should or should not be violated.  
+
 Once the test has been created, it can be managed either in the table or on the details page which can be accessed by clicking on the name of the test (5). 
 
 The management within the table includes starting and stopping the test, the setting for reusing already generated data, downloading the last generated test report (if available) and deleting the test.
