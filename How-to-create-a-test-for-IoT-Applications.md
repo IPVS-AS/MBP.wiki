@@ -33,3 +33,19 @@ If the operators for the the specific component is registered, you just have to 
 <td> <img src="https://user-images.githubusercontent.com/63781200/91657928-6f995c80-eac5-11ea-8701-f8b8de0cc9c9.png" alt="Drawing" style="width: 250px;"/> </td>
 <td> <img src="https://user-images.githubusercontent.com/63781200/91657929-71fbb680-eac5-11ea-8af4-d02fc676927f.png" alt="Drawing" style="width: 250px;"/> </td>
 </tr></table>
+
+## 4. Define the rules that are necessary for the your IoT-Application
+
+* Rule 1:
+** `event`:> One value of the temperature sensor simulator
+** `condition`:> 1 event > 23°C
+** `action`:>  activate the aircondition (actuator simulator)
+
+
+* Rule 2:
+** `event`:> One value of the temperature sensor simulator
+** `condition`:> 1 event < 20°C
+** `action`:>  activate the heater (actuator simulator)
+
+<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/91657957-b1c29e00-eac5-11ea-8732-be38afeb322a.png
+">
