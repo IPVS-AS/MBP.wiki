@@ -3,4 +3,4 @@ IoT applications usually consist of a large number of different IoT-Devices, whi
 For this reason, the test platform was developed with different sensor simulators to effectively test the behavior of IoT applications for sensor anomalies and to provide a basis for taking action by means of a detailed test report.
 
 # Testing-Tool
-<img width="776" alt="Overview IoT x MBP" src="https://user-images.githubusercontent.com/63781200/91656509-820d9900-eab9-11ea-9726-89d39c800430.png">
+<img  alt="Testing-Tool" src="https://user-images.githubusercontent.com/63781200/91656509-820d9900-eab9-11ea-9726-89d39c800430.png">
