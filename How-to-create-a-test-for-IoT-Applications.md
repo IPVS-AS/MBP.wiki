@@ -28,3 +28,8 @@ Register the Testing Device, Actuator-Simulator and the necessary Sensor-Simulat
 For the example  the Testing-Device, Testing-Actuator and the Temperature Sensor simulator are required.
 
 If the operators for the the specific component is registered, you just have to click on `Register Simulator` for an automatically registration.
+
+<table><tr>
+<td> <img src="https://user-images.githubusercontent.com/63781200/91657928-6f995c80-eac5-11ea-8701-f8b8de0cc9c9.png" alt="Drawing" style="width: 250px;"/> </td>
+<td> <img src="https://user-images.githubusercontent.com/63781200/91657929-71fbb680-eac5-11ea-8af4-d02fc676927f.png" alt="Drawing" style="width: 250px;"/> </td>
+</tr></table>
