@@ -64,6 +64,14 @@ To define if the test is successful or not  in the end, you have to choose wheth
 ## 6. Start the Test and wait until the simulation is finished.
 Once the test has been created, it can be started either in the table or on the details page, which can be accessed by clicking on the name of the test, by clicking the `start`-Button.
 
+<table><tr>
+<td> <img src="
+https://user-images.githubusercontent.com/63781200/91710890-45a76f00-eb85-11ea-9eac-f2dfc4ecc630.png" alt="StartTest" style="width: 250px;"/> </td>
+<td> <img src="https://user-images.githubusercontent.com/63781200/91710892-46d89c00-eb85-11ea-9633-29857113087d.png" alt="Start Test" style="width: 250px;"/> </td>
+</tr></table>
+
+
+
 ## 7. Download the test report to find out the result of the test.
 
 After completion or stopping the test, the user has the possibility to view the test report created in the background. This report provides information on whether the created IT application reacts as expected in the selected use case. To evaluate the success of a test, the comparison of expected and actual results is used. If these match, the test is considered successful. In the course of testing IoT applications, target results are defined by rules that are to be violated or not violated by the sensor simulation. The actual results to be compared refer to the actual violation of the rules of the IoT application by the sensor simulation. Additional detailed information is provided to help you understand the result of the test
