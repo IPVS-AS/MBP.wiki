@@ -6,7 +6,7 @@ In order to effectively test your IoT application, you should perform the follow
 <img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/91657372-b5075b00-eac0-11ea-9363-f2b62c767578.png">
 </p>
 
-A **temperature decrease** in combination with an **outlier value** should be simulated by a **temperature sensor simulator**. With respect to the IoT application the following **rules **should be defined: 
+A **temperature decrease** in combination with an **outlier value** should be simulated by a **temperature sensor simulator**. With respect to the IoT application the following **rules** should be defined: 
 * If the temperature is higher than 24°C &rarr; activate the air 
 * If the temperature drops below 20°C &rarr; activate the heating
 
@@ -18,6 +18,11 @@ The test was **successful if only the heating is activated by the temperature dr
 You can find the extraction/control operators for the [Sensor-](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/simulators) and [Actuator](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/control/simulators/actuator_adapter_testing)-Simulators in the linked links. 
 
 Add them in `Main Navigation` &rarr; `Extraction/Control Operators` &rarr; press the `'+' button`.
+
+<table><tr>
+<td> <img src="https://user-images.githubusercontent.com/63781200/91712282-b94a7b80-eb87-11ea-969c-f36c2a803f09.png" alt="Drawing" style="width: 250px;"/> </td>
+<td> <img src="https://user-images.githubusercontent.com/63781200/91712286-bc456c00-eb87-11ea-8f6e-c3cf92aecf22.png" alt="Drawing" style="width: 250px;"/> </td>
+</tr></table>
 
 <img align="center" alt="Register Sensor" src="
 https://user-images.githubusercontent.com/63781200/91657814-72478200-eac4-11ea-9237-421d57ac6964.png">
