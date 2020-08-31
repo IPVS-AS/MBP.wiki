@@ -73,9 +73,12 @@ https://user-images.githubusercontent.com/63781200/91710890-45a76f00-eb85-11ea-9
 
 ## 7. Download the test report to find out the result of the test.
 
-After completion or stopping the test, the user has the possibility to view the test report created in the background. This report provides information on whether the created IT application reacts as expected in the selected use case. To evaluate the success of a test, the comparison of expected and actual results is used. If these match, the test is considered successful. In the course of testing IoT applications, target results are defined by rules that are to be violated or not violated by the sensor simulation. The actual results to be compared refer to the actual violation of the rules of the IoT application by the sensor simulation. Additional detailed information is provided to help you understand the result of the test
+After completion or stopping the test, the user has the possibility to view the test report created in the background. This report provides information on whether the created IoT application reacts as expected in the selected use case. To evaluate the success of a test, the comparison of expected and actual results is used. If these match, the test is considered successful. In the course of testing IoT applications, target results are defined by rules that are to be violated or not violated by the sensor simulation. The actual results to be compared refer to the actual violation of the rules of the IoT application by the sensor simulation. Additional detailed information is provided to help you understand the result of the test.
 
+In the following you can see the test report for the example test case after running the test / simulation of the temperature sensor in combination with an outlier value. 
+In this case the IoT application does not work as expected. Only the rule Temp<20°C should be violated, because a simulation of a temperature drop has taken place. However, the rule Temp>24°C was also violated, which means that the application does not work correctly and without errors in such a case. To prevent such a behavior, the rules can be adjusted to minimize the sensitivity for such outlier values.
 
+Translated with www.DeepL.com/Translator (free version)
 <img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/91710026-e72dc100-eb83-11ea-8451-c5cfeeb02e7a.png">
 <img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/91710030-e85eee00-eb83-11ea-8e3c-6d1555db9fd5.png">
 <img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/91710032-e85eee00-eb83-11ea-809c-af1b9887833d.png">
