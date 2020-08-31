@@ -4,7 +4,7 @@ Let's understand some **MBP** concepts so that you can start configuring your sm
 
 The diagram below shows how IoT components interrelate with each other in the **MBP**:
 
-<img width="776" alt="Overview IoT x MBP" src="https://user-images.githubusercontent.com/44437898/88153138-4acbe280-cc05-11ea-9623-c68f66987385.PNG">
+<img width="776" alt="Overview xxx" src="https://user-images.githubusercontent.com/44437898/91732605-bb710200-eba8-11ea-84c4-cc76282e6a8d.png">
 
 In the following, we provide a brief description of each component managed in the **MBP**:
 
