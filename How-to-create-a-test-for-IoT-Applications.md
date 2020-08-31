@@ -68,8 +68,8 @@ Once the test has been created, it can be started either in the table or on the 
 
 <table><tr>
 <td> <img src="
-https://user-images.githubusercontent.com/63781200/91710890-45a76f00-eb85-11ea-9eac-f2dfc4ecc630.png" alt="StartTest" style="width: 250px;"/> </td>
-<td> <img src="https://user-images.githubusercontent.com/63781200/91710892-46d89c00-eb85-11ea-9633-29857113087d.png" alt="Start Test" style="width: 250px;"/> </td>
+https://user-images.githubusercontent.com/63781200/91710890-45a76f00-eb85-11ea-9eac-f2dfc4ecc630.png" alt="StartTest" style="width: 250px; height: 400px"/> </td>
+<td> <img src="https://user-images.githubusercontent.com/63781200/91710892-46d89c00-eb85-11ea-9633-29857113087d.png" alt="Start Test" style="width: 250px; height: 400px"/> </td>
 </tr></table>
 
 
