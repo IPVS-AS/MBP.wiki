@@ -56,7 +56,7 @@ How exactly to create a rule can be found in the linked [How to](https://github.
 
 `Main Navigation` &rarr; `Testing-Tool` &rarr; press the `'+' button` at the table.
 
-<img align="center" alt="Register Test" src="https://user-images.githubusercontent.com/63781200/91658128-ca7f8380-eac6-11ea-8899-8ff4bf6f73c2.png" hight="20">
+<img align="center" alt="Register Test" src="https://user-images.githubusercontent.com/63781200/91658128-ca7f8380-eac6-11ea-8899-8ff4bf6f73c2.png" height="200">
 
 For the Test registration you have to give a unique name, choose the type of simulator of your IoT-Application to be tested and adjust the configurations for the simulation that should be generated. 
 To define if the test is successful or not  in the end, you have to choose whether all the rules that should or should not be triggered through the test.
