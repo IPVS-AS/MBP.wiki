@@ -1,4 +1,5 @@
-# MBP: A Platform for Managing IoT Environments
+<img src="https://user-images.githubusercontent.com/44437898/91723420-03d5f300-eb9c-11ea-9867-b2cc1d188929.png" width="850" >
+
 
 >  MPB is an open-source IoT platform for data collection, processing, visualization, and device management.
 
