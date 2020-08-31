@@ -35,3 +35,4 @@
 * Configuring devices
   - [Raspberry as Bluetooth Hostpot](https://github.com/IPVS-AS/MBP/wiki/Hotspot-Bluetooth)
   - [Raspberry as WiFi Hostpot](https://github.com/IPVS-AS/MBP/wiki/Hotspot-WiFi)
+* [Visual identity](https://github.com/IPVS-AS/MBP/wiki/Design-Manual)
