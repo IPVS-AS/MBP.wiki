@@ -10,7 +10,8 @@ The Multi-purpose Binding and Provisioning Platform (MBP) is an open-source plat
 
 The MBP has as primary goals the easy deployment, management, and monitoring of IoT environments. For this, the MBP provides a user interface, as well as a REST API reflecting the same functionalities provided by the user interface. The main functionalities of the MPB are explained in the following:
 
-![image](https://user-images.githubusercontent.com/44437898/89771436-98e74e00-db00-11ea-93d6-d033d97694b5.png) 
+![image](https://user-images.githubusercontent.com/44437898/91730691-56b4a800-eba6-11ea-9129-2e4b5cb1be72.png)
+ 
 
 ## Overview 👓 
 In this overview, we show some MBP concepts to help you start your IoT environment!
