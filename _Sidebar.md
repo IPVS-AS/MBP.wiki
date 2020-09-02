@@ -25,11 +25,6 @@
   - [Crete a test for IoT-Applications](https://github.com/IPVS-AS/MBP/wiki/How-to-create-a-test-for-IoT-Applications)
 
 * [Modeling IoT environments](https://github.com/IPVS-AS/MBP/wiki/Modeling-IoT-Environments)
-  - IoT Environment Modeling Tool
-  - Devices
-  - Sensors
-  - Actuators
-  - Operators
 * Analyzing IoT data
 * Testing IoT environments
 * [MBP Testing-Tool - Testing IoT-Applications](https://github.com/IPVS-AS/MBP/wiki/MBP-Testing-Tool--Testing-IoT-Applications)
