@@ -5,13 +5,13 @@
 * [Home](https://github.com/IPVS-AS/MBP/wiki)
 * [Overview](https://github.com/IPVS-AS/MBP/wiki/Overview:-IoT-environment-and-MBP)
 * [Architecture](https://github.com/IPVS-AS/MBP/wiki/MBP-Architecture)
-* [Quick-Start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start)
+* [Quick-start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start)
 * [Install - Step by Step](https://github.com/IPVS-AS/MBP/wiki/Install---Step-by-Step)
   - [Windows](https://github.com/IPVS-AS/MBP/wiki/Windows-Installation-Step-by-Step)
   - [Linux](https://github.com/IPVS-AS/MBP/wiki/Linux-Installation-Step-by-Step)
   - [Mac OS](https://github.com/IPVS-AS/MBP/wiki/Mac-OS-Installation-Step-by-Step)
   - [Docker](https://github.com/IPVS-AS/MBP/wiki/Docker-Installation-Step-by-Step)
-* [How to  do?](https://github.com/IPVS-AS/MBP/wiki/How-to%3F)
+* [How to?](https://github.com/IPVS-AS/MBP/wiki/How-to%3F)
   - [Register Device](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Device)
     - [IP Address](https://github.com/IPVS-AS/MBP/wiki/How-to-find-out-an-Device-IP-Address)
     - [Device State](https://github.com/IPVS-AS/MBP/wiki/Device-State)
@@ -22,16 +22,16 @@
   - [Register Operator](https://github.com/IPVS-AS/MBP/wiki/How-to-register-an-Operator)
   - [Register Rule](https://github.com/IPVS-AS/MBP/wiki/Rules)
   - [Create User](https://github.com/IPVS-AS/MBP/wiki/How-to-Create-Users-in-MPB)
-  - [Crete a test for IoT-Applications](https://github.com/IPVS-AS/MBP/wiki/How-to-create-a-test-for-IoT-Applications)
+  - [Create Test for IoT Application](https://github.com/IPVS-AS/MBP/wiki/How-to-create-a-test-for-IoT-Applications)
 
 * [Modeling IoT environments](https://github.com/IPVS-AS/MBP/wiki/Modeling-IoT-Environments)
 * Analyzing IoT data
-* Testing IoT environments
-* [MBP Testing-Tool - Testing IoT-Applications](https://github.com/IPVS-AS/MBP/wiki/MBP-Testing-Tool--Testing-IoT-Applications)
+* [Testing IoT Applications](https://github.com/IPVS-AS/MBP/wiki/MBP-Testing-Tool--Testing-IoT-Applications)
 * [MBP REST API](https://github.com/IPVS-AS/MBP/wiki/API-Reference)
 * MBP Client App [MBP2Go](https://github.com/IPVS-AS/MBP2Go)
 * [OAuth2 Authentication](https://github.com/IPVS-AS/MBP/wiki/OAuth2-Authentication)
-* Configuring devices
+* Configuring Devices
+  - [Hyper-V VM as Device](https://github.com/IPVS-AS/MBP/wiki/Hyper-V-Device)
   - [Raspberry as Bluetooth Hostpot](https://github.com/IPVS-AS/MBP/wiki/Hotspot-Bluetooth)
   - [Raspberry as WiFi Hostpot](https://github.com/IPVS-AS/MBP/wiki/Hotspot-WiFi)
 * [Visual identity](https://github.com/IPVS-AS/MBP/wiki/Design-Manual)
