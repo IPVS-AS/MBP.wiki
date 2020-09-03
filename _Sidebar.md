@@ -5,7 +5,7 @@
 * [Overview](https://github.com/IPVS-AS/MBP/wiki/Overview)
 * [Architecture](https://github.com/IPVS-AS/MBP/wiki/MBP-Architecture)
 * [Quick-start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start)
-* [Install - Step by Step](https://github.com/IPVS-AS/MBP/wiki/Install---Step-by-Step)
+* [Install - Step by Step](https://github.com/IPVS-AS/MBP/wiki/Installation)
   - [Windows](https://github.com/IPVS-AS/MBP/wiki/Windows-Installation-Step-by-Step)
   - [Linux](https://github.com/IPVS-AS/MBP/wiki/Linux-Installation-Step-by-Step)
   - [Mac OS](https://github.com/IPVS-AS/MBP/wiki/Mac-OS-Installation-Step-by-Step)
