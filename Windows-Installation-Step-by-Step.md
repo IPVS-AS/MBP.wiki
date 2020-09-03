@@ -1,6 +1,4 @@
-
-
-To install the MBP in Windows, please Java is required. [How to install?](https://java.com/en/download/help/download_options.xml) 
+To install the MBP on Windows, previously installing [Java](https://java.com/en/download/help/download_options.xml) is required.
 
 * Install [Mosquitto MQTT Broker](https://mosquitto.org/download/)
   * Choose the Installer according to your computer
