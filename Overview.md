@@ -1,3 +1,5 @@
+# IoT environment and MBP
+
 Smart environments or IoT environments consist of several `Devices`, which are connected through the Internet to a certain software system called `IoT platform`, for example the `MBP`. Consequently, users can monitor, manage and control these `Devices` through an IoT platform.
 
 Let's understand some MBP concepts so that you can start configuring your IoT environment! 
