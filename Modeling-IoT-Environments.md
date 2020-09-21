@@ -16,11 +16,25 @@ A connection can be created by clicking on the green square 🟩 of a device and
 In order to register your IoT environment, you need to provide the properties describing specific information of your IoT objects, such as `Name`, and `IP address`. For this, click on your device to select it (blue border shall appear), and click on ℹ️ to open the properties dialog. 
 
 <p align="center">
-<img src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/device-properties.PNG" width="500">
+<img src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/device-properties.PNG" width="400">
 </p>
 
+## Registering devices, sensors and actuators
+
+<img align="left" height="100" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/registered-components.PNG">
 Once an IoT environment is modeled and saved, it can automatically be registered with the MBP through the `upper toolbar`. 
-To Register the whole environment, click the button for `Register` ☁️. After registration, basic monitoring information about IoT objects can be already visualized in dashboards, such as network accessibility, CPU usage, and CPU temperature of IoT devices.
+To register the whole environment, click the button for `Register` ☁️.
+Successfully registered components are marked with a yellow circle 🟡.
+
+After registration, basic monitoring information about IoT objects can be already visualized in dashboards, such as network accessibility, CPU usage, and CPU temperature of IoT devices.
+
+## Installing and starting operators
+
+<img align="left" height="70" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/installed-components.PNG">
+<img align="left" height="70" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/started-components.PNG">
+To install extraction and control operators for all sensors and actuators of the entire environment, click the button for `Install`/`Deploy` 🔄 on the upper toolbar. Upon successfull installation, sensors and actuators are marked with a blue circle 🔵. Afterwards, installed operators can be started by clicking the button ▶️. Successfully started sensors and actuators are marked with a green circle 🟢 and received sensor values are shown near the sensor from time to time.
+
+***
 
 # Devices
 The following shows how to model a device.
