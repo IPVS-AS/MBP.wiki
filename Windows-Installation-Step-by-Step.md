@@ -10,7 +10,7 @@
 
 **Once the installation is completed, you will need to open the application, follow the steps in:**
 
-> ### [**How to use the MBP is explained in the following.**](#Header4)
+> ### [**How to use the MBP is explained in the following.**](**How to use the MBP is explained in the following.**)
 
 
 ***
