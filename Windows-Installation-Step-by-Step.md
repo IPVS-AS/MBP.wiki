@@ -2,7 +2,7 @@
 
 **You have 3 ways to install MBP on your Windows PC :sunglasses::**
 
-> ### [1. Install the MBP environment using an Installer](#xxx)
+> ### [1. Install the MBP environment using an Installer](###1.-Install-the-MBP-environment-using-an-Installer)
 
 > ### [2. Install the MBP environment using a Silent installer (A silent install is the installation of a software program that requires no user interaction)](#xxx)
 
@@ -10,12 +10,12 @@
 
 **Once the installation is completed, you will need to open the application, follow the steps in:**
 
-> ### [**How to use the MBP is explained in the following.**](**How to use the MBP is explained in the following.**)
+> ### [**How to use the MBP is explained in the following.**](###How-to-use-the-MBP-is-explained-in-the-following.**)
 
 
 ***
 
-###1. Install the MBP environment using an Installer
+### 1. Install the MBP environment using an Installer
 You can install MBP environment on your PC or Laptop just by running the Installer. 
 
 Following requirement to start the installation: `Java 8`. If you do not have Java 8 installed, the installer can be found [here](https://java.com/en/download/help/download_options.xml).
@@ -62,7 +62,7 @@ Following requirement to start the installation: `Java 8`. If you do not have Ja
 
   * Once the installation is completed, the `MBP `will be available on the URL `http://[MBP-Host]:8080/MBP-0.1`
 
-### **How to use the MBP is explained in the following.**
+### How to use the MBP is explained in the following.
 
 Once the installation is completed, the MBP will be available on the URL `http://[MBP-Host]:8080/MBP`
 
