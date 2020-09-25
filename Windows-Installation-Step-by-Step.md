@@ -2,15 +2,15 @@
 
 **You have 3 ways to install MBP on your Windows PC :sunglasses::**
 
-> ### [1. Install the MBP environment using an Installer](###1.-Install-the-MBP-environment-using-an-Installer)
+> 1. Install the MBP environment using an Installer
 
-> ### [2. Install the MBP environment using a Silent installer (A silent install is the installation of a software program that requires no user interaction)](#xxx)
+> 2. Install the MBP environment using a Silent installer (A silent install is the installation of a software program that requires no user interaction)
 
-> ### [3. Install all environment by yourself (download and install all applicantions)](#xxx) :metal:
+> 3. Install all environment by yourself (download and install all applications) :metal:
 
 **Once the installation is completed, you will need to open the application, follow the steps in:**
 
-> ### [**How to use the MBP is explained in the following.**](###How-to-use-the-MBP-is-explained-in-the-following.**)
+> How to use the MBP is explained in the following
 
 
 ***
@@ -24,7 +24,7 @@ The following software components are used in order to set up the MBP: [Mosquitt
 
 Run the installation script (MBPInstaller.bat), which automatically installs the aforementioned software components (Mosquitto MQTT Broker, mongoDB server, Tomcat8 and MBP code).  Download Installer here.
 
-### [**2. Install the MBP environment using a Silent installer (A silent install is the installation of a software program that requires no user interaction)**](#Header2)
+### 2. Install the MBP environment using a Silent installer (A silent install is the installation of a software program that requires no user interaction)
 
 You can install MBP environment on your PC or Laptop just by running the Silent Installer. :+1: 
 
@@ -36,7 +36,7 @@ The following software components are used in order to set up the MBP: [Mosquitt
 
 Run the installation script (MBPInstallerSilent.bat), which automatically installs the aforementioned software components (Mosquitto MQTT Broker, mongoDB server, Tomcat8 and MBP code). Download Installer here.
 
-### [**3. Install all environment by yourself (download and install all applicantions)**](#Header3) :metal:
+### 3. Install all environment by yourself (download and install all applicantions) :metal:
 
 Following requirement to start the installation: `Java 8`. If you do not have Java 8 installed, the installer can be found [here](https://java.com/en/download/help/download_options.xml).
 
