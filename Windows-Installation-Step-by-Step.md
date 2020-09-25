@@ -10,7 +10,7 @@
 
 **Once the installation is completed, you will need to open the application, follow the steps in:**
 
-> ### How to use the MBP is explained in the following.
+> ### [**How to use the MBP is explained in the following.**](#Header4)
 
 
 ***
@@ -62,7 +62,7 @@ Following requirement to start the installation: `Java 8`. If you do not have Ja
 
   * Once the installation is completed, the `MBP `will be available on the URL `http://[MBP-Host]:8080/MBP-0.1`
 
-### [**How to use the MBP is explained in the following.**](#Header4)
+### **How to use the MBP is explained in the following.**
 
 Once the installation is completed, the MBP will be available on the URL `http://[MBP-Host]:8080/MBP`
 
