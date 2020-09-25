@@ -48,15 +48,15 @@ Following requirement to start the installation: `Java 8`. If you do not have Ja
 
 * Install [Tomcat8](https://tomcat.apache.org/download-80.cgi)
 
-* Download `MBP` - Unzip MBP and save it in C
+* Download `MBP` - `Unzip` MBP and save it in `C`
 
 * Open `MBP`
 
-  *  Open a Command Prompt
+  * Open a Command Prompt
 
-  * Type `cd c:\` and click ENTER
+  * Type `cd c:\MBP-master` and click ENTER
 
-  * Type `mvn clean instal`l and click ENTER (This step creates for you a MBP.war)
+  * Type `mvn clean install` and click ENTER (This step creates for you a MBP.war)
 
   * Open folder `C:\MBP\target` and move the `MBP.war` to the Tomcat webapps folder `C:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps`
 
