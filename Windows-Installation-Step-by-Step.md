@@ -1,6 +1,6 @@
 # UNDER CONSTRUCTION
 
-You have 3 ways to install MBP on your Windows PC:
+**You have 3 ways to install MBP on your Windows PC:**
 
 > ### 1. Install the MBP environment using an Installer
 
@@ -8,32 +8,35 @@ You have 3 ways to install MBP on your Windows PC:
 
 > ### 3. Install all environment by yourself (download and install all applicantions)
 
-Once the installation is completed, you will need to open the application, follow the steps in:
+**Once the installation is completed, you will need to open the application, follow the steps in:**
 
 > ### How to use the MBP is explained in the following.
 
-# [**1. Install the MBP environment using an Installer**](#Header1)  
+
+***
+
+### [**1. Install the MBP environment using an Installer**](#Header1)  
 You can install MBP environment on your PC or Laptop just by running the Installer. 
 
-Following requirement to start the installation: Java 8. If you do not have Java 8 installed, the installer can be found [here](https://java.com/en/download/help/download_options.xml).
+Following requirement to start the installation: `Java 8`. If you do not have Java 8 installed, the installer can be found [here](https://java.com/en/download/help/download_options.xml).
 
 The following software components are used in order to set up the MBP: [Mosquitto MQTT Broker](https://mosquitto.org/download/), [mongoDB server](https://www.mongodb.com/download-center?jmp=nav#community), [Tomcat8](https://tomcat.apache.org/download-80.cgi) and MBP code.
 
 Run the installation script (MBPInstaller.bat), which automatically installs the aforementioned software components (Mosquitto MQTT Broker, mongoDB server, Tomcat8 and MBP code). 
 
-# [**2. Install the MBP environment using a Silent installer (A silent install is the installation of a software program that requires no user interaction)**](#Header2)
+### [**2. Install the MBP environment using a Silent installer (A silent install is the installation of a software program that requires no user interaction)**](#Header2)
 
 You can install MBP environment on your PC or Laptop just by running the Silent Installer. When you run the Silent Installer indicates that you accept all terms and conditions of the End User License Agreement (EULA) for all software components required by MBP. 
 
-Following requirement to start the installation: Java 8. If you do not have Java 8 installed, the installer can be found [here](https://java.com/en/download/help/download_options.xml).
+Following requirement to start the installation: `Java 8`. If you do not have Java 8 installed, the installer can be found [here](https://java.com/en/download/help/download_options.xml).
 
 The following software components are used in order to set up the MBP: [Mosquitto MQTT Broker](https://mosquitto.org/download/), [mongoDB server](https://www.mongodb.com/download-center?jmp=nav#community), [Tomcat8](https://tomcat.apache.org/download-80.cgi) and MBP code.
 
 Run the installation script (MBPInstallerSilent.bat), which automatically installs the aforementioned software components (Mosquitto MQTT Broker, mongoDB server, Tomcat8 and MBP code). 
 
-# [**3. Install all environment by yourself (download and install all applicantions)**](#Header3)
+### [**3. Install all environment by yourself (download and install all applicantions)**](#Header3)
 
-Following requirement to start the installation: Java 8. If you do not have Java 8 installed, the installer can be found here: https://java.com/en/download/help/download_options.xml
+Following requirement to start the installation: `Java 8`. If you do not have Java 8 installed, the installer can be found [here](https://java.com/en/download/help/download_options.xml).
 
 • Install [Mosquitto MQTT Broker](https://mosquitto.org/download/)
 
@@ -43,12 +46,12 @@ Following requirement to start the installation: Java 8. If you do not have Java
 
 • Install [Tomcat8](https://tomcat.apache.org/download-80.cgi)
 
-• Download MBP
+• Download `MBP`
 
-• Open MBP
+• Open `MBP`
 
-# [**How to use the MBP is explained in the following.**](#Header4)
+### [**How to use the MBP is explained in the following.**](#Header4)
 
 Once the installation is completed, the MBP will be available on the URL `http://[MBP-Host]:8080/MBP`
 
-To start using the MBP, please click [here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) to see our Quick Start.
+To start using the `MBP`, please click [here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) to see our Quick Start.
