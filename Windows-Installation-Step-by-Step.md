@@ -40,17 +40,27 @@ Run the installation script (MBPInstallerSilent.bat), which automatically instal
 
 Following requirement to start the installation: `Java 8`. If you do not have Java 8 installed, the installer can be found [here](https://java.com/en/download/help/download_options.xml).
 
-• Install [Mosquitto MQTT Broker](https://mosquitto.org/download/)
+* Install [Mosquitto MQTT Broker](https://mosquitto.org/download/)
 
-• Install [MongoDB server](https://www.mongodb.com/download-center?jmp=nav#community)
+* Install [MongoDB server](https://www.mongodb.com/download-center?jmp=nav#community)
 
-• Install [Maven](https://mkyong.com/maven/how-to-install-maven-in-windows/)
+* Install [Maven](https://mkyong.com/maven/how-to-install-maven-in-windows/)
 
-• Install [Tomcat8](https://tomcat.apache.org/download-80.cgi)
+* Install [Tomcat8](https://tomcat.apache.org/download-80.cgi)
 
-• Download `MBP`
+* Download `MBP` - Unzip MBP and save it in C
 
-• Open `MBP`
+* Open `MBP`
+
+  *  Open a Command Prompt
+
+  * Type `cd c:\` and click ENTER
+
+  * Type `mvn clean instal`l and click ENTER (This step creates for you a MBP.war)
+
+  * Open folder `C:\MBP\target` and move the `MBP.war` to the Tomcat webapps folder `C:\Program Files\Apache Software Foundation\Tomcat 8.5\webapps`
+
+  * Once the installation is completed, the `MBP `will be available on the URL `http://[MBP-Host]:8080/MBP-0.1`
 
 ### [**How to use the MBP is explained in the following.**](#Header4)
 
