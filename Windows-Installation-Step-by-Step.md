@@ -1,12 +1,12 @@
 # UNDER CONSTRUCTION
 
-**You have 3 ways to install MBP on your Windows PC:**
+**You have 3 ways to install MBP on your Windows PC :sunglasses::**
 
 > ### 1. Install the MBP environment using an Installer
 
 > ### 2. Install the MBP environment using a Silent installer (A silent install is the installation of a software program that requires no user interaction)
 
-> ### 3. Install all environment by yourself (download and install all applicantions)
+> ### 3. Install all environment by yourself (download and install all applicantions) :metal:
 
 **Once the installation is completed, you will need to open the application, follow the steps in:**
 
@@ -26,7 +26,9 @@ Run the installation script (MBPInstaller.bat), which automatically installs the
 
 ### [**2. Install the MBP environment using a Silent installer (A silent install is the installation of a software program that requires no user interaction)**](#Header2)
 
-You can install MBP environment on your PC or Laptop just by running the Silent Installer. When you run the Silent Installer indicates that you accept all terms and conditions of the End User License Agreement (EULA) for all software components required by MBP. 
+You can install MBP environment on your PC or Laptop just by running the Silent Installer. :+1: 
+
+:point_right: When you run the Silent Installer indicates that you accept all terms and conditions of the End User License Agreement (EULA) for all software components required by MBP.  
 
 Following requirement to start the installation: `Java 8`. If you do not have Java 8 installed, the installer can be found [here](https://java.com/en/download/help/download_options.xml).
 
@@ -34,7 +36,7 @@ The following software components are used in order to set up the MBP: [Mosquitt
 
 Run the installation script (MBPInstallerSilent.bat), which automatically installs the aforementioned software components (Mosquitto MQTT Broker, mongoDB server, Tomcat8 and MBP code). 
 
-### [**3. Install all environment by yourself (download and install all applicantions)**](#Header3)
+### [**3. Install all environment by yourself (download and install all applicantions)**](#Header3) :metal:
 
 Following requirement to start the installation: `Java 8`. If you do not have Java 8 installed, the installer can be found [here](https://java.com/en/download/help/download_options.xml).
 
