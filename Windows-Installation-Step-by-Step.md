@@ -1,5 +1,3 @@
-# UNDER CONSTRUCTION
-
 **You have 3 ways to install MBP on your Windows PC :sunglasses::**
 
 > 1. Install the MBP environment using an Installer
