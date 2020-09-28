@@ -23,6 +23,7 @@
   - [Register Rule](https://github.com/IPVS-AS/MBP/wiki/Rules)
   - [Create User](https://github.com/IPVS-AS/MBP/wiki/How-to-Create-Users-in-MPB)
   - [Create Test for IoT Application](https://github.com/IPVS-AS/MBP/wiki/How-to-create-a-test-for-IoT-Applications)
+  - [Monitoring Operator](https://github.com/IPVS-AS/MBP/wiki/Monitoring-Operator)
 
 * [Modeling IoT environments](https://github.com/IPVS-AS/MBP/wiki/Modeling-IoT-Environments)
 * Analyzing IoT data
