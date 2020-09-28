@@ -6,7 +6,7 @@ To make the execution of the steps clearer to you, the two Key Pair configuratio
 
 To start the registration it is needed the Public RSA Key and the Private RSA Key. 
 
-* **Public RSA Key:**
+* **Public RSA Key (from Device):**
 
     In MBP Computer command Prompt:
 
@@ -18,7 +18,7 @@ To start the registration it is needed the Public RSA Key and the Private RSA Ke
 
     For details of how to configure your device to enable passwordless SSH access, take a look in the [raspberrypi.org tutorial](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md).
 
-* **Private RSA Key:**
+* **Private RSA Key (from MBP Computer):**
 
     In MBP Computer command Prompt:
 
