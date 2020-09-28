@@ -1,5 +1,3 @@
-# UNDER CONSTRUCTION
-
 As an alternative you can also select a SSH Key Pair. The motivation for using public key authentication over simple passwords is security. Public key authentication provides cryptographic strength that even extremely long passwords can not offer. With SSH, public key authentication improves security considerably as it frees the users from remembering complicated passwords (or worse yet, writing them down).
 
 To make the execution of the steps clearer to you, the two Key Pair configuration ways are shown below.
