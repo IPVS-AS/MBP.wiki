@@ -14,6 +14,7 @@
   - [Register Device](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Device)
     - [IP Address](https://github.com/IPVS-AS/MBP/wiki/How-to-find-out-an-Device-IP-Address)
     - [Device State](https://github.com/IPVS-AS/MBP/wiki/Device-State)
+    - [Key Pairs](https://github.com/IPVS-AS/MBP/wiki/Register-SSH-Key-Pair)
   - [Register Sensor](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Sensor)
     - [Sensor State](https://github.com/IPVS-AS/MBP/wiki/Sensor-or-Actuator-State)
   - [Register Actuator](https://github.com/IPVS-AS/MBP/wiki/How-to-register-an-Actuator)
