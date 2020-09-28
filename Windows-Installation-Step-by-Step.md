@@ -22,7 +22,7 @@ Following requirement to start the installation: `Java 8`. If you do not have Ja
 
 The following software components are used in order to set up the MBP: [Mosquitto MQTT Broker](https://mosquitto.org/download/), [mongoDB server](https://www.mongodb.com/download-center?jmp=nav#community), [Tomcat8](https://tomcat.apache.org/download-80.cgi) and MBP code.
 
-Run the installation script (MBPInstaller.bat), which automatically installs the aforementioned software components (Mosquitto MQTT Broker, mongoDB server, Tomcat8 and MBP code).  Download Installer here.
+Run the installation script (MBPInstaller.bat), which automatically installs the aforementioned software components (Mosquitto MQTT Broker, mongoDB server, Tomcat8 and MBP code).  Download Installer [here](https://github.com/IPVS-AS/MBP/releases/tag/25.09.2020).
 
 ### 2. Install the MBP environment using a Silent installer (A silent install is the installation of a software program that requires no user interaction)
 
@@ -34,7 +34,7 @@ Following requirement to start the installation: `Java 8`. If you do not have Ja
 
 The following software components are used in order to set up the MBP: [Mosquitto MQTT Broker](https://mosquitto.org/download/), [mongoDB server](https://www.mongodb.com/download-center?jmp=nav#community), [Tomcat8](https://tomcat.apache.org/download-80.cgi) and MBP code.
 
-Run the installation script (MBPInstallerSilent.bat), which automatically installs the aforementioned software components (Mosquitto MQTT Broker, mongoDB server, Tomcat8 and MBP code). Download Installer here.
+Run the installation script (MBPInstallerSilent.bat), which automatically installs the aforementioned software components (Mosquitto MQTT Broker, mongoDB server, Tomcat8 and MBP code). Download Installer [here](https://github.com/IPVS-AS/MBP/releases/tag/25.09.2020).
 
 ### 3. Install all environment by yourself (download and install all applicantions) :metal:
 
