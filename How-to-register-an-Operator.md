@@ -20,7 +20,13 @@ How should I proceed if I do not have yet an operator for my sensor/actuator inc
 
 If you choose the first answer, let's start then! 💪
 
-The operator basically is a piece of software/code to extract data from a sensor and to handle the communication between the device connected to sensor and the MBP. In order to facilitate the development of such operators, we provide the [mbp_client](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/mbp_client), a python-based library, which provide functions to connect and communicate to the MBP in a simple manner. To start creating your own operator, we recommend to first learn the basics of Python. Click [here](https://www.python.org/about/gettingstarted/) for a getting started manual. 
+The operator basically is a piece of software/code to extract data from a sensor and to handle the communication between the device connected to sensor and the MBP. In order to facilitate the development of such operators, we provide the [mbp_client](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/mbp_client), a python-based library, which provide functions to connect and communicate to the MBP in a simple manner. 
+
+<p align="center">
+<img src="https://github.com/IPVS-AS/MBP/wiki/images/operators/mbp_client-folder-structure.png" width="400">
+</p>
+
+To start creating your own operator, we recommend to first learn the basics of Python. Click [here](https://www.python.org/about/gettingstarted/) for a getting started manual. 
 
 The MBP enables users to provide their own operators, which can be implemented in any programming language.
 The MBP requires, however, to be provided with specific lifecycle management scripts for the operator (i.e., `install.sh`, `start.sh`, `running.sh`, and `stop.sh`), in order to be able to automate the deployment of the user-defined operators.
@@ -38,6 +44,13 @@ Within the MBP, an operator is a set of Python and Shell scripts code in the fol
  - `stop.sh`: This file stops the execution of the main python script.  
 
 You can find some code examples in the [MBP Operators Repository](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction).
+Note that operators using the `mbp_client` contain symbolic links in their folders to the files in the `mbp_client folder` as shown in the figure below.
+<p align="center">
+<img src="https://github.com/IPVS-AS/MBP/wiki/images/operators/operator-folder-structure.png" width="400">
+</p>
+
+On `Windows OS`, if you cannot access the linked files by clicling on the symbolic links, you can still access the files directly in the `mbp_client folder`. Otherwise, you can also create symbolic links on Windows by executing the following command in the operator folder:
+> mklink install.sh ..\..\mbp_client\install.sh
 
 Basically you can copy [an operator](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/temperature_stub) from the MBP Operator Repository and change the following files:
 * `<sensor-type>_<IoT_device-type>.py`: update name, **main** code to your requirements.
