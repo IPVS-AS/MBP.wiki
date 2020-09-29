@@ -2,41 +2,40 @@ Devices, sensors, and actuators can be modeled and registered to the MBP either 
 For this, the MBP provides a graphical, drag-and-drop tool for the modeling of IoT environments. To use the `MBP environment modeling tool`, go to `Main Navigation > Environment Models > + button`.
 
 <p align="center">
-<img src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/IoTEM-modeling-tool.png" width="400">
-<img src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/modeling-tool_toolbar.png" width="300">
+<img src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/IoTEM-modeling-tool.png" width="600">
 </p>
 
-In this tool, you can provide a name and a description for your IoT environment. Then you can drag elements from `Device types`, `Sensor types`, and `Actuator types` on the left and drop them onto the `modeling area` on the right. Press 💾 to save your current model.
+In the `MBP environment modeling tool`, you can provide a name and a description for your IoT environment. Then you can drag elements from `Device types`, `Sensor types`, and `Actuator types` on the left and drop them onto the `modeling area` on the right. Press 💾 to save your current model.
 
-## Connecting devices to sensors/actuators
-A connection can be created by clicking on the green square 🟩 of a device and draging a line to another sensor, actuator or device.
+<p align="center">
+<img src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/modeling-tool_toolbar.png" width="500">
+</p>
 
-## Editing properties of devices, sensors and actuators
+* **Connecting devices to sensors/actuators in the environment model**: a connection can be created by clicking on the green square 🟩 of a device and draging a line to another sensor, actuator or device.
 
-In order to register your IoT environment, you need to provide the properties describing specific information of your IoT objects, such as `Name`, and `IP address`. For this, click on your device to select it (blue border shall appear), and click on ℹ️ to open the properties dialog. 
+* **Editing properties of devices, sensors and actuators**: before you are enable to register your IoT environment, you need to provide property values describing your IoT objects, such as `Name`, and `IP address` of your device. For this, click on your device to select it (blue border shall appear), and click on ℹ️ (Open properties) to show the `Device settings` dialog. Do the same to edit the property values of your sensors and actuators. 
 
 <p align="center">
 <img src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/device-properties.PNG" width="400">
 </p>
 
-## Registering devices, sensors and actuators
 
-<img align="left" width="200" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/registered-components.PNG">
-Once an IoT environment is modeled and saved, it can automatically be registered with the MBP through the `upper toolbar`. 
-To register the whole environment, click the button for `Register` ☁️.
-Successfully registered components are marked with a yellow circle 🟡.
+* **Registering devices, sensors and actuators of your IoT environment model**: once your IoT environment is modeled and saved, it can automatically be registered with the MBP through the button `Register` ☁️ in the upper toolbar. Successfully registered components are marked with a yellow circle 🟡.
+After registration, basic monitoring information about IoT objects can be already visualized in dashboards, such as network accessibility of IoT devices.
 
-After registration, basic monitoring information about IoT objects can be already visualized in dashboards, such as network accessibility, CPU usage, and CPU temperature of IoT devices.
+<p align="center">
+<img width="200" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/registered-components.PNG">
+</p>
 
-## Installing operators
+* **Installing operators**: to install the operators for your sensors and actuators on the corresponding IoT devices, click the button for `Install` 🔽  on the upper toolbar. Upon successfull installation, sensors and actuators are marked with a blue circle 🔵. 
+<p align="center">
+<img width="200" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/installed-components.PNG">
+</p>
 
-<img align="left" width="200" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/installed-components.PNG">
-To install extraction and control operators for all sensors and actuators of the entire environment, click the button for `Install`/`Deploy` 🔄 on the upper toolbar. Upon successfull installation, sensors and actuators are marked with a blue circle 🔵. 
-
-## Starting operators
-
-<img align="left" width="200" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/started-components.PNG">
-Afterwards, installed operators can be started by clicking the button ▶️. Successfully started sensors and actuators are marked with a green circle 🟢 and received sensor values are shown near the sensor from time to time.
+* **Starting operators**: Finally, installed operators can be started by clicking the button ▶️. Successfully started sensors and actuators are marked with a green circle 🟢 and received sensor values are shown near the sensor from time to time.
+<p align="center">
+<img width="200" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/started-components.PNG">
+</p>
 
 ***
 
