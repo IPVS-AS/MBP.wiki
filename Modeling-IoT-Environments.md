@@ -21,18 +21,22 @@ In order to register your IoT environment, you need to provide the properties de
 
 ## Registering devices, sensors and actuators
 
-<img align="left" height="100" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/registered-components.PNG">
+<img align="left" width="200" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/registered-components.PNG">
 Once an IoT environment is modeled and saved, it can automatically be registered with the MBP through the `upper toolbar`. 
 To register the whole environment, click the button for `Register` ☁️.
 Successfully registered components are marked with a yellow circle 🟡.
 
 After registration, basic monitoring information about IoT objects can be already visualized in dashboards, such as network accessibility, CPU usage, and CPU temperature of IoT devices.
 
-## Installing and starting operators
+## Installing operators
 
-<img align="left" height="70" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/installed-components.PNG">
-<img align="left" height="70" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/started-components.PNG">
-To install extraction and control operators for all sensors and actuators of the entire environment, click the button for `Install`/`Deploy` 🔄 on the upper toolbar. Upon successfull installation, sensors and actuators are marked with a blue circle 🔵. Afterwards, installed operators can be started by clicking the button ▶️. Successfully started sensors and actuators are marked with a green circle 🟢 and received sensor values are shown near the sensor from time to time.
+<img align="left" width="200" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/installed-components.PNG">
+To install extraction and control operators for all sensors and actuators of the entire environment, click the button for `Install`/`Deploy` 🔄 on the upper toolbar. Upon successfull installation, sensors and actuators are marked with a blue circle 🔵. 
+
+## Starting operators
+
+<img align="left" width="200" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/started-components.PNG">
+Afterwards, installed operators can be started by clicking the button ▶️. Successfully started sensors and actuators are marked with a green circle 🟢 and received sensor values are shown near the sensor from time to time.
 
 ***
 
