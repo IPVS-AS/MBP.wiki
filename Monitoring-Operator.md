@@ -1,4 +1,4 @@
-The monitoring operators **monitor the capabilities** (i.e.,resources) of **IoT devices**, such as processing power (CPU), memory (RAM), or storage capacity.
+Monitoring operators **monitor the capabilities** (i.e.,resources) of **IoT devices**, such as processing power (CPU), memory (RAM), or storage capacity.
 
 In MBP add them in `Main Navigation` &rarr; `Monitoring Operators` &rarr; press the `'+' button`. Include the operator data and save it. 
 
