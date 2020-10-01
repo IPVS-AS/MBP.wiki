@@ -6,7 +6,7 @@ You can find two examples of monitoring operators [here](https://github.com/IPVS
 * cpu-temperature_raspberry-pi: operator scripts to read CPU temperature (°C) of Raspberry Pis.
 * cpu-usage_raspberry-pi: operator scripts to read CPU usage (%) of Raspberry Pis.
 
-In MBP them in `Main Navigation` &rarr; `Devices` &rarr; press the device which you want to monitor. Monitoring Operator Status needs to be Ready, then enable the monitoring operator:
+In MBP them in `Main Navigation` &rarr; `Devices` &rarr; press the device which you want to monitor. To enable the monitoring Operator, the status Ready is required:
 
 ![image](https://user-images.githubusercontent.com/44437898/94854096-ab10a900-042c-11eb-8db7-6dc493ce4c86.png)
 
