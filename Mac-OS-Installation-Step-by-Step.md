@@ -24,7 +24,7 @@ Please execute the following steps:
     `$ mvn clean install`  
     
 - Deploy the MBP application on Tomcat by moving the `MBP-0.1.war` from Target folder to the Tomcat `webapps` folder in the path:
-usr/local/Cellar/tomcat/9.0.10/libexec .
+usr/local/Cellar/tomcat/9.0.10/libexec/webapps. Open the Finder and search for /usr.
 - Restart Tomcat:  
 `$ brew services restart tomcat` 
 
