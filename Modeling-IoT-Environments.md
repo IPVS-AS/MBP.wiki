@@ -40,19 +40,14 @@ After registration, basic monitoring information about IoT objects can be alread
 ***
 
 # Devices
-The following shows how to model a device.
-
-[[gifs/device-registration.gif | Modeling and registering a device]] 
+Click [here](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Device) to learn how to model a device.
 
 # Operators
-The following shows how to register an extraction operator.
-[[gifs/extraction-operator-registration.gif | Modeling and registering an extraction operator]] 
+Click [here](https://github.com/IPVS-AS/MBP/wiki/How-to-register-an-Operator) to register an extraction operator.
 
 # Sensors
-The following shows how to model and register a sensor.
-
-[[gifs/sensor-registration-and-deployment.gif | Modeling and registering a sensor]] 
+Click [here](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Sensor) to register a sensor.
 
 # Actuators
-The modeling of actuators is similar to the modeling and registering a sensor.
+The modeling of actuators is similar to modeling and registering a sensor.
 
