@@ -58,6 +58,9 @@ How exactly to create a rule can be found in the linked [How to](https://github.
 <img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/91657957-b1c29e00-eac5-11ea-8732-be38afeb322a.png
 ">
 
+![Screenshot 2020-11-09 at 17 23 54](https://user-images.githubusercontent.com/44437898/98568108-04cc8480-22b1-11eb-84df-89ecde6553ab.png)
+
+
 ## 5. Register the new test
 
 `Main Navigation` &rarr; `Testing-Tool` &rarr; press the `'+' button` at the table.
