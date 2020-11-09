@@ -22,7 +22,6 @@ After registration, the Raspberry Pi should be visible in the list of registered
 
 ## 2. Registration of the extraction operator
 
-[[gifs/extraction-operator-registration.gif | Registering an extraction operator]] 
 ![operator](https://user-images.githubusercontent.com/44437898/98535833-0e40f700-2287-11eb-9930-c1ed951566cd.gif)
 
 
@@ -32,6 +31,8 @@ Examples of such operators can be found in [the MBP Operators Repository](https:
 In the **Main Navigation**, select **Extraction/Control Operators** (2) and press the **'+' button** (3) to add the new operator. Fill the properties (inclusive example operator files) and press **Register** (4). After registration, the new operator should be visible in the list of registered operators.
 
 [[images/add-new-adapter.png | Adding new adapter]]
+
+![Operator](https://user-images.githubusercontent.com/44437898/98536221-b656c000-2287-11eb-8512-6f3c9f81ad38.png)
 
 ## 3. Registration of the temperature sensor
 
