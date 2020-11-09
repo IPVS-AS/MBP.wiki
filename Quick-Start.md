@@ -17,6 +17,8 @@ In the **Main Navigation**, select **Devices** (1), and press the **'+' button**
 After registration, the Raspberry Pi should be visible in the list of registered devices with the **State Available** (1), which means the Raspberry Pi can be found in the network and the MBP can access it with the provided private key.
 
 [[images/add-new-device-list.png | Registered Raspberry Pi]]
+![Device2](https://user-images.githubusercontent.com/44437898/98526032-91f3e700-2279-11eb-81b7-9dd8c72360a4.png)
+
 
 
 ## 2. Registration of the extraction operator
