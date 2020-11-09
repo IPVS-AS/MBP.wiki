@@ -16,17 +16,17 @@ Once you have registered at least a sensor, you can create a rule condition as f
 2. provide a `name` and a `description` for the condition and press `Next`.
 3. To create the condition pattern, choose a data source (i.e., a registed sensor) from the drop-down option `Sensors` on the right. Drag the selected sensor and drop it on the indicated area.
 ![Screenshot 2020-11-09 at 16 46 56](https://user-images.githubusercontent.com/44437898/98563361-612ca580-22ab-11eb-93bd-31f265f3d3b8.png)
-[[images/rule-tool-condition-1.png | Creating a condition pattern (i)]]
+
 
 4. in the box `Conditions & Aggregation` choose `Event` and the available event `event_0`. Click on the `=`sign to change to the desired operator (e.g., `=`,`>`,`<`). Finally, provide the value to be compared and press `next`.
 
 ![Screenshot 2020-11-09 at 16 47 28](https://user-images.githubusercontent.com/44437898/98563368-625dd280-22ab-11eb-8c77-2a572a062d4d.png)
-[[images/rule-tool-condition-2.png | Creating a condition pattern (ii)]]
+
 
 5. in this last step, the generated CEP query, which will be evaluated by the Esper CEP engine. If necessary, you can refine the query as you wish. Press `Finish`.
 
 ![Screenshot 2020-11-09 at 16 47 51](https://user-images.githubusercontent.com/44437898/98563370-64279600-22ab-11eb-8fe5-3c43d9c5b4a4.png)
-[[images/rule-tool-condition-3.png | Creating a condition pattern (iii)]]
+
 
 ## 2. Rule Actions
 
