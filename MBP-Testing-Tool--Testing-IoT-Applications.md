@@ -21,6 +21,9 @@ The management within the table includes starting and stopping the test, the set
 # Test-Details Page
 <img  alt="Test Details Page" src="https://user-images.githubusercontent.com/63781200/91656878-9ef79b80-eabc-11ea-97c8-5e68b17440a9.png">
 
+![Screenshot 2020-11-09 at 17 50 38](https://user-images.githubusercontent.com/44437898/98570808-1c593c80-22b4-11eb-973f-b2199fc62b8e.png)
+
+
 This page offers you a detailed view of the test and the possibility to edit your previous test settings.  As in the administration table, the test can be started, stopped and already generated data can be reused. 
 
 In the upper left window **(1)** the most important information regarding the configuration and status of the test or Sensor Simulator is displayed. Here you have the possibility to edit the test **(2)** and stop it when the test is running. 
@@ -41,7 +44,6 @@ As well as three-dimensional sensors like:
 
 <img  alt="Sensor Simulators" src="https://user-images.githubusercontent.com/63781200/91657066-6ce73900-eabe-11ea-9b1b-9aea876c9d74.png">
 
-![Screenshot 2020-11-09 at 17 50 38](https://user-images.githubusercontent.com/44437898/98570808-1c593c80-22b4-11eb-973f-b2199fc62b8e.png)
 
 These sensor simulators are able to simulate realistic changes of the external environment and to combine it with anomalies. As an anomaly within the sensor data
 * outlier values, which are above or below the maximum rate of change of successive 
