@@ -19,7 +19,6 @@ Once the test has been created, it can be managed either in the table or on the 
 The management within the table includes starting and stopping the test, the setting for reusing already generated data, downloading the last generated test report (if available) and deleting the test.
 
 # Test-Details Page
-<img  alt="Test Details Page" src="https://user-images.githubusercontent.com/63781200/91656878-9ef79b80-eabc-11ea-97c8-5e68b17440a9.png">
 
 ![Screenshot 2020-11-09 at 17 50 38](https://user-images.githubusercontent.com/44437898/98570808-1c593c80-22b4-11eb-973f-b2199fc62b8e.png)
 
