@@ -14,6 +14,8 @@ In the **Main Navigation**, select **Devices** (1), and press the **'+' button**
 
 [[images/add-new-device.png | Registering new Raspberry Pi]]
 
+![device_convert](https://user-images.githubusercontent.com/44437898/98521842-4854cd80-2274-11eb-9ede-43a475599274.gif)
+
 After registration, the Raspberry Pi should be visible in the list of registered devices with the **State Available** (1), which means the Raspberry Pi can be found in the network and the MBP can access it with the provided private key.
 
 [[images/add-new-device-list.png | Registered Raspberry Pi]]
