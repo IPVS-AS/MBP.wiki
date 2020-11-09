@@ -23,6 +23,8 @@ After registration, the Raspberry Pi should be visible in the list of registered
 ## 2. Registration of the extraction operator
 
 [[gifs/extraction-operator-registration.gif | Registering an extraction operator]] 
+![operator](https://user-images.githubusercontent.com/44437898/98535833-0e40f700-2287-11eb-9930-c1ed951566cd.gif)
+
 
 An extraction operator is the required software (e.g., python script) to bind sensors to the MBP.
 Examples of such operators can be found in [the MBP Operators Repository](https://github.com/IPVS-AS/MBP/tree/master/resources/operators). In this example we use the operator provided in [MBP Operators Repository / extraction / LK-temperature_raspberry-pi](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/LK-temperature_raspberry-pi), which contains a python script to read sensor values measured by the [LK temperature sensor](http://www.linkerkit.de/index.php?title=LK-Temp).
