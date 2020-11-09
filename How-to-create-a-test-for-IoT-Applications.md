@@ -27,6 +27,8 @@ Add them in `Main Navigation` &rarr; `Extraction/Control Operators` &rarr; press
 <img align="center" alt="Register Sensor" src="
 https://user-images.githubusercontent.com/63781200/91657814-72478200-eac4-11ea-9237-421d57ac6964.png">
 
+![Screenshot 2020-11-09 at 17 23 47](https://user-images.githubusercontent.com/44437898/98567740-94bdfe80-22b0-11eb-8b65-54a7be2fee49.png)
+
 ## 3. Register the Testing Device, Actuator-Simulator and the necessary Sensor-Simulators 
 Register the Testing Device, Actuator-Simulator and the necessary Sensor-Simulators you need for the test of your IoT-Application within the settings of the Testing-Tool (`Main Navigation` &rarr; `Testing-Tool` &rarr; `Screwdriver` ).
 
