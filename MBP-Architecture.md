@@ -1,5 +1,5 @@
 # High-level overview
-![ArchitectureMBP](https://user-images.githubusercontent.com/44437898/89902630-fc4bab80-dbe6-11ea-880e-dcb6e26445be.png)
+[achitecture mbp tec (1).pptx](https://github.com/IPVS-AS/MBP/files/5511377/achitecture.mbp.tec.1.pptx)
 
 # Device Connectivity
 MPB supports MQTT protocol for device connectivity. 
