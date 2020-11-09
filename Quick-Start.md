@@ -39,6 +39,8 @@ In the **Main Navigation**, select **Extraction/Control Operators** (1) and pres
 In this last step, go to **Main Navigation** and select **Sensors** (1), press the **'+' button** (2) to add a new sensor. Fill the properties, choose the previously created **Operator** (3) and **Device** (4)  and press **Register** (5).
  
 [[images/add-new-sensor.png | Registering new sensor]]
+![Screenshot 2020-11-09 at 15 39 17](https://user-images.githubusercontent.com/44437898/98555062-c085b800-22a1-11eb-8347-566662718a9e.png)
+
 
 After registration, the Sensor should be visible in the list of registered sensor. Selected the **registered sensor** (1), to show the detailed view.
 
