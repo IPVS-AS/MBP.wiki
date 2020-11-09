@@ -41,19 +41,21 @@ In this last step, go to **Main Navigation** and select **Sensors** (1), press t
 ![Screenshot 2020-11-09 at 15 39 17](https://user-images.githubusercontent.com/44437898/98555062-c085b800-22a1-11eb-8347-566662718a9e.png)
 
 
-After registration, the Sensor should be visible in the list of registered sensor. Selected the **registered sensor** (1), to show the detailed view.
+After registration, the Sensor should be visible in the list of registered sensor. Selected the **registered sensor** (6), to show the detailed view.
 
-[[images/add-new-sensor-list.png | Registered new sensor]]
 ![Screenshot 2020-11-09 at 15 42 18](https://user-images.githubusercontent.com/44437898/98555398-2e31e400-22a2-11eb-9005-45064581e639.png)
 
-In the sensor details view, press the **Deploy sensor button** (1). 
+In the sensor details view, press the **Install operator button** (7). 
 
-[[images/sensor-details-view.png | Deploying sensor]]
+![Screenshot 2020-11-09 at 15 45 53](https://user-images.githubusercontent.com/44437898/98555818-ab5d5900-22a2-11eb-84c0-85d761f0b794.png)
 
-Once the deployment is done, the sensor values can be visualized in the diagrams **live values** and **historical values**.
+In the sensor details view, press the **Start operator button** (7). 
 
-[[images/sensor-details-view-deployed.png | Deployed sensor]]
+![Screenshot 2020-11-09 at 15 48 15](https://user-images.githubusercontent.com/44437898/98556256-21fa5680-22a3-11eb-98ec-83b5bf6208dd.png)
 
-[[images/sensor-details-view-live.png | Deployed sensor]]
+Once it is started, the sensor values can be visualized in the diagrams **live values** and **historical values**.
 
-[[images/sensor-details-view-hist.png | Deployed sensor]]
+
+![Screenshot 2020-11-09 at 15 48 38](https://user-images.githubusercontent.com/44437898/98556278-2757a100-22a3-11eb-8aa1-2af211b2dfb4.png)
+
+![Screenshot 2020-11-09 at 15 48 55](https://user-images.githubusercontent.com/44437898/98556287-2a529180-22a3-11eb-9ec7-6ebdb7d50289.png)
