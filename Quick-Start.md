@@ -49,9 +49,9 @@ In the sensor details view, press the **Install operator button** (7).
 
 ![Screenshot 2020-11-09 at 15 45 53](https://user-images.githubusercontent.com/44437898/98555818-ab5d5900-22a2-11eb-84c0-85d761f0b794.png)
 
-In the sensor details view, press the **Start operator button** (7). 
+In the sensor details view, press the **Start operator button** (8). 
 
-![Screenshot 2020-11-09 at 15 48 15](https://user-images.githubusercontent.com/44437898/98556256-21fa5680-22a3-11eb-98ec-83b5bf6208dd.png)
+![Screenshot 2020-11-09 at 15 52 12](https://user-images.githubusercontent.com/44437898/98556692-9b924480-22a3-11eb-9ba6-a7c8ffea73bc.png)
 
 Once it is started, the sensor values can be visualized in the diagrams **live values** and **historical values**.
 
