@@ -24,8 +24,7 @@ Add them in `Main Navigation` &rarr; `Extraction/Control Operators` &rarr; press
 <td> <img src="https://user-images.githubusercontent.com/63781200/91712286-bc456c00-eb87-11ea-8f6e-c3cf92aecf22.png" alt="Drawing" style="width: 250px;"/> </td>
 </tr></table>
 
-<img align="center" alt="Register Sensor" src="
-https://user-images.githubusercontent.com/63781200/91657814-72478200-eac4-11ea-9237-421d57ac6964.png">
+Operators: 
 
 ![Screenshot 2020-11-09 at 17 23 47](https://user-images.githubusercontent.com/44437898/98567740-94bdfe80-22b0-11eb-8b65-54a7be2fee49.png)
 
