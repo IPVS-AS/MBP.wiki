@@ -6,8 +6,6 @@ In this quick start, we show you how to register in the MBP a Raspberry Pi, conn
 
 ## 1. Registration of the Raspberry Pi
 
-[[gifs/device-registration.gif | Registering new IoT device]]  
-
 ![device](https://user-images.githubusercontent.com/44437898/98524392-74258280-2277-11eb-8d8c-2d31efd51d6c.gif)
 
 To enable the MBP to access the Raspberry Pi, it must be configured to be accessed by SSH through a private key or login. Therefore, the private key and/or user credentials need to be provided to the MBP during the registration of the Raspberry Pi.  
