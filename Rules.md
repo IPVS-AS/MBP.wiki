@@ -30,8 +30,6 @@ Once you have registered at least a sensor, you can create a rule condition as f
 
 ## 2. Rule Actions
 
-[[gifs/rule-action-and-definition.gif | Creating a rule action and a rule definition]] 
-
 ![action](https://user-images.githubusercontent.com/44437898/98564996-5b37c400-22ad-11eb-88f1-7c6d05a0cc72.gif)
 
 Currently there are three types of actions available: (i) an actuator action, (ii) an IFTTT webhook, and (iii) a component deployment. Once you have registered at least an acuator, you can create a rule action as follows.
