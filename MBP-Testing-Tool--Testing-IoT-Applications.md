@@ -5,6 +5,11 @@ For this reason, the test platform was developed with different sensor simulator
 # Testing-Tool
 <img  alt="Testing-Tool" src="https://user-images.githubusercontent.com/63781200/91656509-820d9900-eab9-11ea-9726-89d39c800430.png">
 
+
+![Screenshot 2020-11-09 at 17 45 06](https://user-images.githubusercontent.com/44437898/98570094-5413b480-22b3-11eb-927c-c81e5baf6ee4.png)
+
+
+
 The test platform can be found within the MBP under the menu item "Testing-Tool" **(1)**. Here you will find a short introduction to the correct handling of the testing tool **(2)**.
 
 Below this you will find a table in which the tests are managed. You can find out if and which sensor and actuator simulators and the test device have already been registered by clicking on the tool icon in the upper right corner of the table **(3)**. Once the respective operators have been created, one click is enough to automatically register the desired components. 
