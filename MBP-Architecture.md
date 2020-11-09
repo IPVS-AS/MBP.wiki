@@ -1,6 +1,5 @@
 # High-level overview
-11eb-989b-8b2f98933b4e.png)
-![Screenshot 2020-11-09 at 16 03 21](https://user-images.githubusercontent.com/44437898/98558019-3ccdca80-22a5-11eb-8197-b62fcddf8179.png)
+![Screenshot 2020-11-09 at 16 05 25](https://user-images.githubusercontent.com/44437898/98558181-6a1a7880-22a5-11eb-8ea7-9e7118315904.png)
 
 # Device Connectivity
 MPB supports MQTT protocol for device connectivity. 
