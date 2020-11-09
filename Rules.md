@@ -31,6 +31,7 @@ Once you have registered at least a sensor, you can create a rule condition as f
 ## 2. Rule Actions
 
 [[gifs/rule-action-and-definition.gif | Creating a rule action and a rule definition]] 
+![action](https://user-images.githubusercontent.com/44437898/98564755-098f3980-22ad-11eb-8a12-532fd4c7aac1.gif)
 
 Currently there are three types of actions available: (i) an actuator action, (ii) an IFTTT webhook, and (iii) a component deployment. Once you have registered at least an acuator, you can create a rule action as follows.
 
@@ -57,6 +58,9 @@ After creating Rule Conditions and Rule Actions, the Rule Definitions can be def
 
 1. in the `Main Navigation`, select `Rules > Definitions`, and press the `'+' button` to add a new rule action.
 2. fill in the name of the condition, select the condition to be used and one or more actions that should be triggered once the condition evaluates to true. Multi-selection is possible in the drop-down menu.
+
+![Screenshot 2020-11-09 at 17 00 01](https://user-images.githubusercontent.com/44437898/98564756-0ac06680-22ad-11eb-9ad5-5e339e30ca4f.png)
 [[images/rule-tool-definition.png | Creating a rule definition]]
+
 3. Activate the rule by toggling the `Active` button.
 4. Once a rule is triggered, the counter `Runs` is incremented.
