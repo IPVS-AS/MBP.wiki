@@ -71,14 +71,7 @@ To define if the test is successful or not  in the end, you have to choose wheth
 
 ## 6. Start the Test and wait until the simulation is finished.
 Once the test has been created, it can be started either in the table or on the details page, which can be accessed by clicking on the name of the test, by clicking the `start`-Button.
-<p align="center">
-<img src="
-https://user-images.githubusercontent.com/63781200/91710890-45a76f00-eb85-11ea-9eac-f2dfc4ecc630.png" alt="StartTest" style="width: 250px; height: 400px"/>
-</p>
-<img src="https://user-images.githubusercontent.com/63781200/91710892-46d89c00-eb85-11ea-9633-29857113087d.png" alt="Start Test" style="width: 250px; height: 400px"/>
 
-
-<img width="1024" alt="Screenshot 2020-11-09 at 17 31 45" src="https://user-images.githubusercontent.com/44437898/98568538-7d334580-22b1-11eb-9b5a-f768f91286dc.png">
 
 ![Screenshot 2020-11-09 at 17 24 40](https://user-images.githubusercontent.com/44437898/98568533-7ad0eb80-22b1-11eb-8a37-46e989ca6ae9.png)
 
