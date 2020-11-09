@@ -8,6 +8,7 @@ Each rule, which is called `rule definition`, consists of a `rule condition` and
 ## 1. Rule Conditions
 
 [[gifs/rule-condition.gif | Creating a rule condition]] 
+![rules](https://user-images.githubusercontent.com/44437898/98562706-9f759500-22aa-11eb-8eec-b5ac1919a9d2.gif)
 
 Once you have registered at least a sensor, you can create a rule condition as follows.
 
