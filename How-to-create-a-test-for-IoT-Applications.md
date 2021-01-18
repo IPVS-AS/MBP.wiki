@@ -17,28 +17,26 @@ The test was **successful if only the heating is activated by the temperature dr
 
 You can find the extraction/control operators for the [Sensor-](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/simulators) and [Actuator](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/control/simulators/actuator_adapter_testing)-Simulators in the linked links. 
 
-Add them in `Main Navigation` &rarr; `Extraction/Control Operators` &rarr; press the `'+' button`.
+Add them in `Main Navigation` &rarr; `Operators` &rarr; `Extraction/Control Operators` &rarr; press the `'+' button`.
 
-<table><tr>
-<td> <img src="https://user-images.githubusercontent.com/63781200/91712282-b94a7b80-eb87-11ea-969c-f36c2a803f09.png" alt="Drawing" style="width: 250px;"/> </td>
-<td> <img src="https://user-images.githubusercontent.com/63781200/91712286-bc456c00-eb87-11ea-8f6e-c3cf92aecf22.png" alt="Drawing" style="width: 250px;"/> </td>
-</tr></table>
-
-Operators: 
-
-![Screenshot 2020-11-09 at 17 23 47](https://user-images.githubusercontent.com/44437898/98567740-94bdfe80-22b0-11eb-8b65-54a7be2fee49.png)
+<p align="center">
+<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/104938968-1b2d4580-59b0-11eb-83b9-79ccefd9d9db.PNG">
+</p>
+<p align="center">
+<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/104938977-1e283600-59b0-11eb-9541-63fe6cb5f3f8.PNG">
+</p>
 
 ## 3. Register the Testing Device, Actuator-Simulator and the necessary Sensor-Simulators 
-Register the Testing Device, Actuator-Simulator and the necessary Sensor-Simulators you need for the test of your IoT-Application within the settings of the Testing-Tool (`Main Navigation` &rarr; `Testing-Tool` &rarr; `Screwdriver` ).
+Register the Testing Device, Actuator-Simulator and the necessary Sensor-Simulators you need for the test of your IoT-Application within the settings of the Testing-Tool (`Main Navigation` &rarr; `Rules` &rarr; `Testing-Tool` &rarr; `Screwdriver` ).
 
 For the example  the Testing-Device, Testing-Actuator and the Temperature Sensor simulator are required.
 
 If the operators for the the specific component is registered, you just have to click on `Register Simulator` for an automatically registration.
 
-<table><tr>
-<td> <img src="https://user-images.githubusercontent.com/63781200/91657928-6f995c80-eac5-11ea-8701-f8b8de0cc9c9.png" alt="Drawing" style="width: 250px;"/> </td>
-<td> <img src="https://user-images.githubusercontent.com/63781200/91657929-71fbb680-eac5-11ea-8af4-d02fc676927f.png" alt="Drawing" style="width: 250px;"/> </td>
-</tr></table>
+<p align="center">
+<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/104939207-68111c00-59b0-11eb-9a50-076b934b2e4c.gif">
+</p>
+
 
 ## 4. Define the rules that are necessary for the your IoT-Application
 
@@ -55,15 +53,14 @@ If the operators for the the specific component is registered, you just have to 
 
 How exactly to create a rule can be found in the linked [How to](https://github.com/IPVS-AS/MBP/wiki/Rules).
 
-![Screenshot 2020-11-09 at 17 23 54](https://user-images.githubusercontent.com/44437898/98568108-04cc8480-22b1-11eb-84df-89ecde6553ab.png)
-
 
 ## 5. Register the new test
 
-`Main Navigation` &rarr; `Testing-Tool` &rarr; press the `'+' button` at the table.
+`Main Navigation` &rarr; `Rules` &rarr; `Testing-Tool` &rarr; press the `'+' button` at the table.
+
 
 <p align="center">
-<img align="center" alt="Register Test" src="https://user-images.githubusercontent.com/63781200/91658128-ca7f8380-eac6-11ea-8899-8ff4bf6f73c2.png" height="450">
+<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/104939536-d3f38480-59b0-11eb-9e8d-8bd2fa333749.gif">
 </p>
 
 For the Test registration you have to give a unique name, choose the type of simulator of your IoT-Application to be tested and adjust the configurations for the simulation that should be generated. 
