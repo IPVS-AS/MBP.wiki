@@ -21,7 +21,7 @@ The management within the table includes starting and stopping the test, the set
 # Test-Details Page
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/63781200/105175698-957ed680-5b24-11eb-8825-192e52debca1.png" />
+  <img src="https://user-images.githubusercontent.com/63781200/105176168-2c4b9300-5b25-11eb-96c1-98dbe0fcaf10.png" />
 </p>
 
 
