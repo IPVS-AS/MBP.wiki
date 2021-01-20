@@ -4,7 +4,7 @@ For this reason, the test platform was developed with different sensor simulator
 
 # Testing-Tool
 
-![Screenshot 2020-11-09 at 17 45 06](https://user-images.githubusercontent.com/44437898/98570094-5413b480-22b3-11eb-927c-c81e5baf6ee4.png)
+![Testing-Tool Overview](https://user-images.githubusercontent.com/63781200/105164169-1635d680-5b15-11eb-9787-dab4aa232928.png)
 
 
 
