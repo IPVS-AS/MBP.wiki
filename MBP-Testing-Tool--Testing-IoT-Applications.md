@@ -20,7 +20,10 @@ The management within the table includes starting and stopping the test, the set
 
 # Test-Details Page
 
-![Screenshot 2020-11-09 at 17 50 38](https://user-images.githubusercontent.com/44437898/98570808-1c593c80-22b4-11eb-973f-b2199fc62b8e.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/63781200/105175698-957ed680-5b24-11eb-8825-192e52debca1.png" />
+</p>
+
 
 
 This page offers you a detailed view of the test and the possibility to edit your previous test settings.  As in the administration table, the test can be started, stopped and already generated data can be reused. 
