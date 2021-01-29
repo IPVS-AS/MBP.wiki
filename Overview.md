@@ -1,23 +1,22 @@
-# IoT environment and MBP
+Let's understand some MBP concepts so that you can start configuring your IoT environment!  The following figure shows how IoT concepts are used in the MBP:
 
-Smart environments or IoT environments consist of several `Devices`, which are connected through the Internet to a certain software system called `IoT platform`, for example the `MBP`. Consequently, users can monitor, manage and control these `Devices` through an IoT platform.
+<p align="center">
+	<img src="https://github.com/IPVS-AS/MBP/wiki/images/overview-mbp.png" width="750">
+</p>
 
-Let's understand some MBP concepts so that you can start configuring your IoT environment! 
-The diagram below shows how IoT components interrelate with each other in the MBP:
+In the following, we provide a brief description of  IoT concepts used in the MBP:
 
-<img width="776" alt="Overview xxx" src="https://user-images.githubusercontent.com/44437898/91732605-bb710200-eba8-11ea-84c4-cc76282e6a8d.png">
+* `Multi-purpose Binding and Provisioning Platform (MBP)`: an IoT platform developed for the easy installation and management of IoT environments.
+* `IoT environment` (or smart environment): an environment containing physical devices, sensors, and actuators, which are interconnected through a network. An IoT environment is managed by an IoT platform and can be configured to realize tasks automatically (that is, to be smart) through its IoT platform. Examples of IoT environments are smart homes, smart cities or smart factories. 
+* `Device`:  usually a compact computer providing some processing power, for example, Raspberry Pis, personal computers, and smartphones. A device is connected to or contains sensors and actuators.
+* `Sensor`: a physical component that can measure physical characteristics of an environment, for example, light, heat, motion, moisture or pressure.  
+* `Actuator`: a physical component that can change physical characteristics of an environment, for example, by opening a valve or turning on a ventilator.
+* `Extraction operator`: a software that extracts data from a sensor. It is normally installed on the device connected to the sensor. It also handles the communication between the device and the MBP IoT platform. 
+* `Control operator`: a software that controls an actuator. It is normally installed on the device connected to the actuator. It also handles the communication between the device and the MBP. 
+* `Rule`:  an event-condition-action statement, which can be created for an IoT environment. When an event meets the specified condition, the specified action is executed automatically. By defining rules for their environments, users are able to tell their environments how they should react to events (for example, a specific sensor value or environment state) when they occur.
+* `IoT application`: a sofware that uses information gathered by sensors and devices of an IoT environment  to execute tasks automatically. The gathered information gives insights about the current state of the IoT environment, so that an IoT application can decide when to act on the environment by using actuators. An IoT application can be created based on a set of rules or it can be a more sophisticated software. In the MBP, IoT applications can be created based on rules for IoT environments.
 
-In the following, we provide a brief description of each component managed in the MBP:
-
-* The `Multi-purpose Binding and Provisioning Platform (MBP)` is an IoT platform developed for the easy installation and management of IoT environments.
-* A `Device` is usually a compact computer providing some (limited) processing power. A Device is connected to or contains Sensors and Actuators. For example: Raspberry Pis, personal computers, and smartphones.
-* A `Sensor` measures physical characteristics of the environment. For example, light, heat, motion, moisture or pressure.  
-* An `Actuator` can change the physical characteristics of the environment. For example by opening a valve or turning on a ventilator.
-* An `Extraction operator` is a piece of software to extract data from a Sensor and it also handles the communication between the Device connected to the Sensor and the MBP. 
-* A `Control operator` is a piece of software to activate an Actuator and it also handles the communication between the Device connected to the Actuator and the MBP. 
-* A `Rule` is an event-condition-action statement. By defining rules, users are able to specify how to react to pre-defined events based on sensor data that might occur within their IoT environments.
-
-Now, let's start? [Click here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) for the Quick Start.
+Now, let's start? [Click here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start) for the Quick start.
 
 We wish you an amazing experience using the MBP and don't forget to share with us your doubts, wishes and compliments! We look forward to improve the MBP! 
 
