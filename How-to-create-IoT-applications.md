@@ -1,7 +1,7 @@
 The MBP enables the simple realization of IoT applications, such as heating, ventilation, air conditioning (HVAC) systems, by allowing users to create rules for their IoT environments, in a straightforward and event-condition-action fashion.
 By defining rules, users are able to specify how to react to pre-defined events that might occur within their IoT environments. 
 
-Such rules can be defined on the **graphical rule modeling tool** of the MBP. The efficient and timely data processing are assured through underlying complex event processing (CEP) technologies. The following gives an overview on how to create and start evaluing user-defined rules.
+Such rules can be defined on the `graphical rule modeling tool` of the MBP. The following gives an overview on how to create and start evaluating user-defined rules.
 
 Each rule, which is called `rule definition`, consists of a `rule condition` and a set of `rule actions`.
 
