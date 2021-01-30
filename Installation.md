@@ -1,9 +1,4 @@
-The **Multi-purpose Binding and Provisioning Platform (MBP)** is an IoT platform developed for easy binding, provisioning, and management of IoT environments. 
-Furthermore, the MBP enables the simple realization of IoT applications, such as heating, ventilation, air conditioning (HVAC) systems, by allowing users to create rules for the IoT environment, in a straightforward and event-condition-action fashion. 
-The efficient and timely data processing of IoT environments are assured through underlying complex event processing technologies.
-An Android-based smartphone application that connects to the MBP is provided as the GitHub project [MBP2Go](https://github.com/IPVS-AS/MBP2Go).
-
-How to install and use the MBP is explained in the following:
+The MBP can be installed on the following operating systems (OS) or it can be used as a Docker container. Please click on the links for detailed information about the corresponding installation.
 
   - [Windows](https://github.com/IPVS-AS/MBP/wiki/Windows-Installation-Step-by-Step)
   - [Linux](https://github.com/IPVS-AS/MBP/wiki/Linux-Installation-Step-by-Step)
@@ -30,4 +25,4 @@ Make sure that [Cross-Origin Resource Sharing (CORS)](https://developer.mozilla.
 ```
 
 ### Tip: Improving startup time
-After a reboot of the hosting system, in order to decrease the restart time that Tomcat takes to make the MBP application available again, it is helpful to adjust the 'java.security' file of the JRE as suggested [in this post](https://stackoverflow.com/a/26432537). Otherwise it may take up to 30 minutes until the MBP can be accessed again. If you are using Linux, the installation script 'install.sh' takes care of this automatically.
+After a reboot of the hosting system, in order to decrease the restart time that Tomcat takes to make the MBP application available again, it is helpful to adjust the 'java.security' file of the JRE as suggested [in this post](https://stackoverflow.com/a/26432537). Otherwise it may take up to 30 minutes until the MBP can be accessed again. If you are using Linux, the provided [installation](https://github.com/IPVS-AS/MBP/wiki/Linux-Installation-Step-by-Step) takes care of this automatically.
