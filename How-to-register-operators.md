@@ -7,8 +7,8 @@ Go to `Main Navigation > Extraction/Control Operators` and press the `+ button` 
 After registration, the new operator should be visible in the list of registered operators.
 
 <p align="center">
-<img src="https://github.com/IPVS-AS/MBP/wiki/images/add-new-operator-form.PNG" width="300">
-<img src="https://github.com/IPVS-AS/MBP/wiki/images/add-new-operator-form-filled.PNG" width="300">
+<img src="https://github.com/IPVS-AS/MBP/wiki/images/add-new-operator-form.PNG" height="550">
+<img src="https://github.com/IPVS-AS/MBP/wiki/images/add-new-operator-form-filled.PNG" height="550">
 </p>
 
 ***
