@@ -1,7 +1,7 @@
 To manage devices in the MBP, you will need to register them in the MBP and then you will be able to access values of your sensors and actuators in your network.
 
 <p align="center">
-<img src="https://github.com/IPVS-AS/MBP/wiki/images/add-new-device-form.PNG" width="600">
+<img src="https://github.com/IPVS-AS/MBP/wiki/images/add-new-device-form.PNG" width="500">
 </p>
 
 The following properties are required for a device registration:
@@ -16,4 +16,4 @@ The following properties are required for a device registration:
 
 * [**SSH Key Pair**](https://github.com/IPVS-AS/MBP/wiki/Register-SSH-Key-Pair): As an alternative you can also select a SSH Key Pair. You need to define the SSH Key Pair in `Main Navigation > Devices > Key Pairs`. For details of how to configure your device to enable passwordless SSH access, take a look in the [raspberrypi.org tutorial](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md).
 
-For a tutorial of how to register a Raspberry Pi in the MBP as an example, click [here](https://github.com/IPVS-AS/MBP/wiki/Quick-Start).
+For a tutorial of how to register a Raspberry Pi in the MBP, see the [Quick start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start#1-registration-of-the-raspberry-pi).
