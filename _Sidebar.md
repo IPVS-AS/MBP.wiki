@@ -4,8 +4,8 @@
 
 * [Home](https://github.com/IPVS-AS/MBP/wiki)
 * [Overview](https://github.com/IPVS-AS/MBP/wiki/Overview)
-* [Quick start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start)
 * [Install - step by step](https://github.com/IPVS-AS/MBP/wiki/Installation)
+* [Quick start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start)
 * [How to?](https://github.com/IPVS-AS/MBP/wiki/How-to)
   - [Create users](https://github.com/IPVS-AS/MBP/wiki/How-to-create-users)
   - [Register devices](https://github.com/IPVS-AS/MBP/wiki/How-to-register-devices)
@@ -13,8 +13,8 @@
   - [Register actuators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-actuators)
   - [Register operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators)
   - [Create IoT applications](https://github.com/IPVS-AS/MBP/wiki/How-to-create-IoT-applications)
-  - [Create tests for IoT applications :sparkles:](https://github.com/IPVS-AS/MBP/wiki/How-to-create-tests-for-IoT-applications)
+  - [Create tests for IoT applications](https://github.com/IPVS-AS/MBP/wiki/How-to-create-tests-for-IoT-applications) :sparkles:
 * [Modeling IoT environments](https://github.com/IPVS-AS/MBP/wiki/Modeling-IoT-environments)
 * [Monitoring IoT environments](https://github.com/IPVS-AS/MBP/wiki/Monitoring-IoT-environments)
 * :sparkles: [Advanced features](https://github.com/IPVS-AS/MBP/wiki/Advanced-features)
-* :wrench:[For developers](https://github.com/IPVS-AS/MBP/wiki/For-developers)
+* :wrench: [For developers](https://github.com/IPVS-AS/MBP/wiki/For-developers)

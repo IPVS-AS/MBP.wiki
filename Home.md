@@ -1,5 +1,6 @@
-<img src="https://user-images.githubusercontent.com/44437898/91723420-03d5f300-eb9c-11ea-9867-b2cc1d188929.png" width="600" >
-
+<p align="center">
+	<img alt="MBP logo" src="https://github.com/IPVS-AS/MBP/wiki/images/home-mbp.png" width="500">
+</p>
 The Multi-purpose Binding and Provisioning Platform (MBP) is an open-source IoT platform for data collection, processing, visualization, and device management. It is  available as a [GitHub project](https://github.com/IPVS-AS/MBP) and enables users to automatically connect their devices, sensors, and actuators to the MBP through automated software deployment (installation) on IoT devices. 
 
 The MBP has as primary goals the easy deployment, management, and monitoring of IoT environments. To achieve these goals, its main functionalities includes:
@@ -12,7 +13,7 @@ The MBP has as primary goals the easy deployment, management, and monitoring of 
 ## Content
 
 * :eyeglasses: [Overview](https://github.com/IPVS-AS/MBP/wiki/Overview): presents the main IoT and MBP concepts to help you setting up your IoT environment.
-* :wrench: [Installation](https://github.com/IPVS-AS/MBP/wiki/Installation): provides installation instructions for the MBP.
+* :computer: [Installation](https://github.com/IPVS-AS/MBP/wiki/Installation): provides installation instructions for the MBP.
 * :rocket: [Quick start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start): shows how to connect an IoT device (Raspberry Pi) and a temperature sensor to the MBP, in order to visualize temperature values in the MBP dashboard.
 * :chart_with_upwards_trend: [Monitoring IoT environments](https://github.com/IPVS-AS/MBP/wiki/Rules): shows a tutorial of how to create rule-based IoT applications to monitor IoT environments. 
 

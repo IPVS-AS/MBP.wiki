@@ -1,9 +1,12 @@
-  - [Register Device](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Device)
-    - [IP Address](https://github.com/IPVS-AS/MBP/wiki/How-to-find-out-an-Device-IP-Address)
-    - [Device State](https://github.com/IPVS-AS/MBP/wiki/Device-State)
-  - [Register Sensor](https://github.com/IPVS-AS/MBP/wiki/How-to-register-a-Sensor)
-    - [Sensor State](https://github.com/IPVS-AS/MBP/wiki/Sensor-or-Actuator-State)
-  - [Register Actuator](https://github.com/IPVS-AS/MBP/wiki/How-to-register-an-Actuator)
-    - [Actuator State](https://github.com/IPVS-AS/MBP/wiki/Sensor-or-Actuator-State)
-  - [Register Operator](https://github.com/IPVS-AS/MBP/wiki/How-to-register-an-Operator)
-  - [Register Rule](https://github.com/IPVS-AS/MBP/wiki/Rules)
+In the following, we provide several tutorials about how to use the MBP:
+
+- [Create users](https://github.com/IPVS-AS/MBP/wiki/How-to-create-users)
+- [Register devices](https://github.com/IPVS-AS/MBP/wiki/How-to-register-devices)
+- [Register sensors](https://github.com/IPVS-AS/MBP/wiki/How-to-register-sensors)
+- [Register actuators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-actuators)
+- [Register operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators)
+- [Create IoT applications](https://github.com/IPVS-AS/MBP/wiki/How-to-create-IoT-applications)
+
+:sparkles: Advanced tutorials:
+
+- [Create tests for IoT applications](https://github.com/IPVS-AS/MBP/wiki/How-to-create-tests-for-IoT-applications)

@@ -1,9 +1,13 @@
 In this :rocket: quick start, we show how to connect an IoT device (Raspberry Pi) and a temperature sensor to  the MBP, in order to visualize temperature values in the MBP dashboard. The following steps will be executed:
 
 > 1. Registration of the Raspberry Pi
+>
 > 2. Registration of the operator that extracts temperature sensor values and send it to the MBP
+>    
 >    (As an alternative, it is possible to register an operator that simulates the extraction of temperature values)
+>    
 > 3. Registration of the temperature sensor
+>
 > 4. Installation of the operator on the Raspberry Pi to visualize temperature values in the MPB
 
 Hardware setup:
@@ -18,12 +22,16 @@ Hardware setup:
 >
 >   (not required in case a simulation operator is used in step 2)
 
+
 <p align="center">
 <img alt="Raspberry Pi 3" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/raspi-3.png" height="150">
 <img alt="LK base board" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/LK-Base-RB2.jpg" height="150">
 <img alt="LK temperature sensor" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/LK-Temp.png" height="150">
 </p>
+
 ------
+
+
 Once you [installed the MBP](https://github.com/IPVS-AS/MBP/wiki/Installation), please register a new user and log in the MBP (see  [How to create users](https://github.com/IPVS-AS/MBP/wiki/How-to-create-users)).
 
 ## 1. Registration of the Raspberry Pi
