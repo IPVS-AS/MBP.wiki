@@ -48,7 +48,7 @@ In the devices view, press the :heavy_plus_sign: button (2) to add a new device.
 
 ![Device1](https://user-images.githubusercontent.com/44437898/98525225-7d631f00-2278-11eb-83b3-5e39a52efe5b.png)
 
-After registering your device, the Raspberry Pi should be visible in the list of devices with the state `Connected` (4). This means the Raspberry Pi can be found in the network and the MBP can connect to it with the provided private key or credentials. If the device has other state, take a look in the [device states](https://github.com/IPVS-AS/MBP/wiki/Device-State) documentation to find out more about it.
+After registering your device, the Raspberry Pi should be visible in the list of devices with the state `Connected` (4). This means the Raspberry Pi can be found in the network and the MBP can connect to it with the provided private key or credentials. If the device has other state, take a look in the [device states](https://github.com/IPVS-AS/MBP/wiki/How-to-register-devices#device-state) documentation to find out more about it.
 
 ![Device2](https://user-images.githubusercontent.com/44437898/98526032-91f3e700-2279-11eb-81b7-9dd8c72360a4.png)
 

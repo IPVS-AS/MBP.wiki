@@ -12,8 +12,8 @@ After logging in the MBP, press the `Devices`button in the dashboard to go to th
 In the devices view, press the :heavy_plus_sign: button to add a new device. Fill the properties of the IoT device and press `Register`. 
 
 <p align="center">
-<img src="https://github.com/IPVS-AS/MBP/wiki/images/devices/add-device.png" height="550">
-<img src="https://github.com/IPVS-AS/MBP/wiki/images/devices/add-device-filled.png" height="550">
+<img src="https://github.com/IPVS-AS/MBP/wiki/images/devices/add-device.png" height="400">
+<img src="https://github.com/IPVS-AS/MBP/wiki/images/devices/add-device-filled.png" height="400">
 </p>
 
 The following properties are required for a device registration:
@@ -36,7 +36,7 @@ After registering your devices, they should be visible as a list in the devices 
  
 
 <p align="center">
-<img src="https://github.com/IPVS-AS/MBP/wiki/images/devices/devices-view.png" width="500">
+<img src="https://github.com/IPVS-AS/MBP/wiki/images/devices/devices-view.png" width="650">
 </p>
 
 ## Device state
@@ -64,5 +64,5 @@ Monitoring operators can be on the following states:
 * `Unknown`: the state of the monitoring operator is not known, an error might have occurred. Please click on `Unknown` to try again to retrieve the state, otherwise please check the properties values you have provided. 
 
 <p align="center">
-    <img src="https://github.com/IPVS-AS/MBP/wiki/images/devices/devices-view.png" width="500">
+    <img src="https://github.com/IPVS-AS/MBP/wiki/images/devices/device-details-view.png" width="650">
 </p>
