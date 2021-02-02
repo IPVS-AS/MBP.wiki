@@ -2,7 +2,7 @@
   <img alt="MBP logo" src="https://github.com/IPVS-AS/MBP/wiki/images/home-mbp.png" width="500">
 </p>
 
-The Multi-purpose Binding and Provisioning Platform (MBP) is an open-source IoT platform for data collection, processing, visualization, and device management. It is  available as a [GitHub project](https://github.com/IPVS-AS/MBP) and enables users to automatically connect their devices, sensors, and actuators to the MBP through automated software deployment (installation) on IoT devices. 
+The Multi-purpose Binding and Provisioning Platform (MBP) is an open-source IoT platform for data collection, processing, visualization, and device management. It is available as a [GitHub project](https://github.com/IPVS-AS/MBP) and enables users to automatically connect their devices, sensors, and actuators to the MBP through automated software deployment (installation) on IoT devices. 
 
 The MBP has as primary goals the easy deployment, management, and monitoring of IoT environments. To achieve these goals, its main functionalities includes:
 
@@ -19,7 +19,7 @@ The MBP has as primary goals the easy deployment, management, and monitoring of 
 * :chart_with_upwards_trend: [Monitoring IoT environments](https://github.com/IPVS-AS/MBP/wiki/Rules): shows a tutorial of how to create rule-based IoT applications to monitor IoT environments. 
 
 Advanced features:
-* :mag_right: [Testing rules of IoT applications](https://github.com/IPVS-AS/MBP/wiki/MBP-Testing-Tool--Testing-IoT-Applications): shows how to test the rules of  rule-based IoT applications without actual hardware.
+* :mag_right: [Testing rules of IoT applications](https://github.com/IPVS-AS/MBP/wiki/MBP-Testing-Tool--Testing-IoT-Applications): shows how to test the rules of rule-based IoT applications without actual hardware.
 * :arrow_right: [MBP API](https://github.com/IPVS-AS/MBP/wiki/API-Reference): contains the API reference to the MBP REST API,  which reflects the same functionalities provided by the user interface. 
 
 ***
