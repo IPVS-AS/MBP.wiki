@@ -1,7 +1,7 @@
 The MBP enables the simple realization of IoT applications by allowing users to create **rules** for their IoT environments. By defining rules, users are able to specify how their environments should react to pre-defined events that might occur. 
 
 <p align="center">
-	<img alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/ruled-based-IoT-application.png" height="150">
+	<img alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/ruled-based-IoT-application.png" width="550">
 </p>
 
 An example of an IoT application that can be realized with the MBP is a heating, ventilation, air conditioning (HVAC) system, in
@@ -14,7 +14,7 @@ We can create rules to implement this IoT application in the form of event-condi
 * `action`: if the condition is true, send control commands to switch on a cooler fan
 
 <p align="center">
-	<img alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/rule-example.png" height="150">
+	<img alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/rule-example.png" width="550">
 </p>
 
 In this way, a room temperature can be automatically regulated based on user-defined conditions and continuous sensor measurements.
@@ -24,7 +24,7 @@ Such rules can be defined on the `graphical rule modeling tool` of the MBP. The 
 Each `rule`, which is called `rule definition` in the MBP, consists of a `rule condition` and a set of `rule actions`. To create a rule, follow these steps:
 
 > 1. [Create rule condition](#1-rule-conditions)
-> 2. [Create rule action](#2-rule-action)
+> 2. [Create rule action](#2-rule-actions)
 > 3. [Create rule definition](#3-rule-definition)
 
 ---
@@ -58,7 +58,7 @@ Once you have registered at least a sensor, you can create a rule condition as f
 
 Currently there are three types of actions available: 
 
-* an actuator action, 
+* an actuator action, :warning:
 * an IFTTT webhook, and :warning:
 * a component deployment :warning: 
 
@@ -89,7 +89,7 @@ Once you have registered at least an actuator, you can create a rule action of t
 
 After creating `rule conditions` and `rule actions`, the `rule definitions` can be defined, which connect conditions to one or more actions. The rule definitions are created as follows.
 
-1. in the `Main Navigation`, select `Rules > Definitions`, and press the:heavy_plus_sign: `button`.
+1. in the `Main Navigation`, select `Rules > Definitions`, and press the :heavy_plus_sign: `button`.
 
 2. give a name to the rule, select the condition to be used and one or more actions that should be triggered once the condition evaluates to true. Multi-selection is possible in the drop-down menu.
 
