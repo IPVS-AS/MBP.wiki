@@ -54,7 +54,7 @@ Registered devices can be in the following states:
 
 ## Device detail view
 
-To see more details about a device, click on the `name` of a registered device in the devices view. In the `device details view`, these aforementioned device states can be visualized as well. If any monitoring operators were registered for the device type, this will be shown on the right, in the card `Available monitoring operators`. See [Monitoring IoT environments](https://github.com/IPVS-AS/MBP/wiki/Monitoring-IoT-environments) for more details about monitoring operators and how to use them to monitor IoT environments.
+To see more details about a device, click on the `name` of a registered device in the devices view. In the `device details view`, these aforementioned device states can be visualized as well. If any monitoring operators were registered for the device type, this will be shown on the right, in the card `Available monitoring operators`. To activate the monitoring operator for the device, which should be on the state `Ready`, click on the `Enable` switch.  See [How to register monitoring operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators#registering-monitoring-operators)  for more details about monitoring operators and [Monitoring IoT environments](https://github.com/IPVS-AS/MBP/wiki/Monitoring-IoT-environments) to see how to use them to monitor IoT environments.
 
 Monitoring operators can be on the following states:
 

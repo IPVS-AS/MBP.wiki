@@ -1,14 +1,14 @@
 In this :rocket: quick start, we show how to connect an IoT device (Raspberry Pi) and a temperature sensor to  the MBP, in order to visualize temperature values in the MBP dashboard. The following steps will be executed:
 
-> 1. Registration of the Raspberry Pi
+> 1. [Registration of the Raspberry Pi](https://github.com/IPVS-AS/MBP/wiki/Quick-Start#1-registration-of-the-raspberry-pi)
 >
-> 2. Registration of the operator that extracts temperature sensor values and send it to the MBP
+> 2. [Registration of the operator](https://github.com/IPVS-AS/MBP/wiki/Quick-Start#2-registration-of-the-extraction-operator) that extracts temperature sensor values and send it to the MBP
 >    
 >    (As an alternative, it is possible to register an operator that simulates the extraction of temperature values)
 >    
-> 3. Registration of the temperature sensor
+> 3. [Registration of the temperature sensor](https://github.com/IPVS-AS/MBP/wiki/Quick-Start#3-registration-of-the-temperature-sensor)
 >
-> 4. Installation of the operator on the Raspberry Pi to visualize temperature values in the MPB
+> 4. [Installation of the operator on the Raspberry Pi](https://github.com/IPVS-AS/MBP/wiki/Quick-Start#4-installation-of-the-operator-on-the-raspberry-pi) to visualize temperature values in the MPB
 
 Hardware setup:
 
@@ -86,7 +86,7 @@ In the sensors view, press the :heavy_plus_sign: `button` (2) to add a new senso
 
 ![Screenshot 2020-11-09 at 15 39 17](https://user-images.githubusercontent.com/44437898/98555062-c085b800-22a1-11eb-8347-566662718a9e.png)
 
-After registration, the sensor should be visible in the list of registered sensors and have the state `Ready`.If the sensor has other state, take a look in the [sensor states](https://github.com/IPVS-AS/MBP/wiki/Sensor-or-Actuator-State) documentation to find out more about it.
+After registration, the sensor should be visible in the list of registered sensors and have the state `Ready`. If the sensor has other state, take a look in the [sensor states](https://github.com/IPVS-AS/MBP/wiki/Sensor-or-Actuator-State) documentation to find out more about it.
 
 Here a short demonstration video summarizing the above instructions for you:
 ![sensor](https://user-images.githubusercontent.com/44437898/98554063-95e72f80-22a0-11eb-9d6a-791aa395482a.gif)
@@ -106,7 +106,7 @@ To start the operator installed on the Raspberry Pi, in the sensor details view,
 
 ![Screenshot 2020-11-09 at 15 52 12](https://user-images.githubusercontent.com/44437898/98556692-9b924480-22a3-11eb-9ba6-a7c8ffea73bc.png)
 
-Once the operator has started, it will send temperature values to the MBP. The  values can be visualized in the diagrams `live values` and `historical values` in the sensor details view. The MBP also provide some value statistics, for example the average value from all received temperature values.
+Once the operator has started, it will send temperature values to the MBP. The values can be visualized in the diagrams `live values` and `historical values` in the sensor details view. The MBP also provide some value statistics, for example the average value from all received temperature values.
 
 ![Screenshot 2020-11-09 at 15 48 38](https://user-images.githubusercontent.com/44437898/98556278-2757a100-22a3-11eb-8aa1-2af211b2dfb4.png)
 

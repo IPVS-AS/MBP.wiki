@@ -27,15 +27,19 @@ After registration, basic monitoring information about IoT objects can be alread
 <img width="200" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/registered-components.PNG">
 </p>
 
-* **Installing operators**: to install the operators for your sensors and actuators on the corresponding IoT devices, click the button for `Install` 🔽  on the upper toolbar. Upon successfull installation, sensors and actuators are marked with a blue circle 🔵. 
+* **Installing operators**: to install the operators for your sensors and actuators on the corresponding IoT devices, click the button for `Install` 🔽  on the upper toolbar. Upon successful installation, sensors and actuators are marked with a blue circle 🔵. 
 <p align="center">
 <img width="200" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/installed-components.PNG">
 </p>
 
-* **Starting operators**: Finally, installed operators can be started by clicking the button ▶️. Successfully started sensors and actuators are marked with a green circle 🟢 and received sensor values are shown near the sensor from time to time.
+* **Starting operators**: installed operators can be started by clicking the button ▶️. Successfully started sensors and actuators are marked with a green circle 🟢. and received sensor values are shown near the sensor from time to time.
 <p align="center">
 <img width="200" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/started-components.PNG">
 </p>
+* **Visualizing sensor values**: the most recent received value of a sensor (for example 20.5 °C in the above figure) can be visualized in the MBP environment modeling tool, which is updated from time to time to show newer sensor values.
+
+  
+
 
 ***
 
