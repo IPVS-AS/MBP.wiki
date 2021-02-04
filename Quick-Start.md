@@ -66,6 +66,8 @@ In this example we use the [operator provided in the repository](https://github.
 
 :warning: Alternatively, you can register an [operator that simulates](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/temperature_stub) reading temperature values and send these to the MBP. In this case, you will only need to have the Raspberry Pi as hardware.
 
+:warning: The MBP is currently unable to work with operator scripts that use Windows line endings (CRLF) instead of Unix line endings (LF). If you are using Windows and opened/edited the scripts, make sure the scripts are saved with Unix line endings.
+
 In the MBP, go to `Main Navigation > Operators > Extraction/Control Operators` (1).  Then, press the :heavy_plus_sign: `button` (2) to add the new operator. Fill the properties (inclusive example operator files) and press `Register` (3). After registration, the new operator should be visible in the list of registered operators.
 
 ![Operator](https://user-images.githubusercontent.com/44437898/98536221-b656c000-2287-11eb-8512-6f3c9f81ad38.png)
