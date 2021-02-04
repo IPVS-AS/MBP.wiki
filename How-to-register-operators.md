@@ -2,9 +2,9 @@ An `extraction/control operator` is the required software (e.g., python script) 
 
 A `monitoring operator` is a software that is executed on an IoT device, in order to monitor health states and resources of the IoT device, for example its CPU temperature or CPU usage. Examples of ready-to-use monitoring operators can be found in the [MBP Operators Repository](https://github.com/IPVS-AS/MBP/tree/master/resources/operators). 
 
-> [Registering ready-to-use operators](#registering-ready-to-use-operators)
-> [Registering your OWN operators](#registering-your-own-operators)
-> [Registering monitoring operators](#registering-monitoring-operators)
+> [Registering ready-to-use operators](#registering-ready-to-use-operators)  
+> [Registering your OWN operators](#registering-your-own-operators)  
+> [Registering monitoring operators](#registering-monitoring-operators)    
 ---
 
 ## Registering ready-to-use operators
@@ -60,7 +60,7 @@ Basically you can copy [an operator](https://github.com/IPVS-AS/MBP/tree/master/
 
 ## Registering monitoring operators
 
-Go to `Main Navigation > Operators > Monitoring Operators` and press the :heavy_plus_sign: `button` to add the new operator. Fill the properties inclusive operator scripts. Choose one or more `device types`, which are able to execute this operator, for example `Raspberry Pi`and `Computer`.  You can find examples of monitoring operators [here](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/monitoring). Content:
+Go to `Main Navigation > Operators > Monitoring Operators` and press the :heavy_plus_sign: `button` to add the new operator. Fill the properties inclusive operator scripts. Choose one or more `device types`, which are able to execute this operator, for example `Raspberry Pi`and `Computer`.  You can find examples of monitoring operators [here](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/monitoring):
 
 * `cpu-temperature_raspberry-pi`: operator scripts to read CPU temperature (°C) of Raspberry Pis.
 * `cpu-usage_raspberry-pi`: operator scripts to read CPU usage (%) of Raspberry Pis.
@@ -75,7 +75,7 @@ If the operator takes input parameters, press the :heavy_plus_sign: `button` in 
 After registration, the new operator should be visible in the list of registered monitoring operators. 
 
 <p align="center">
-	<img src="https://github.com/IPVS-AS/MBP/wiki/images/operators/monitoring-operators-view.png" width="400">
+	<img src="https://github.com/IPVS-AS/MBP/wiki/images/operators/monitoring-operators-view.png" width="650">
 </p>
 
 For each registered device, it will be automatically shown on its device detail view (`Devices > 'Device Name'`), which monitoring operators are available for the corresponding device type. To activate the monitoring operator for the device, which should be on the state `Ready`, click on the `Enable` switch.  

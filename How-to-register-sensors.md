@@ -1,10 +1,12 @@
 To register a new sensor in MBP, you will need to create before an extraction operator suitable for the sensor, and a device to which the sensor is connected to and where the operator will be executed on. 
 
-In the MBP, press the `Sensors` button in the dashboard to reach the sensors view, press the :heavy_plus_sign: `button`, fill the properties in the shown dialog, choose the previously created `Operator` and `Device`, and press `Register`. 
+In the MBP, press the `Sensors` button in the dashboard to reach the sensors view, press the :heavy_plus_sign: `button`. 
 
 <p align="center">
 <img alt="press sensors in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/select-sensors.png" height="150">
 </p>
+Fill the properties in the shown dialog, choose the previously created `Operator` and `Device`, and press `Register`. 
+
 
 <p align="center">
 <img alt="register new sensor dialog" src="https://github.com/IPVS-AS/MBP/wiki/images/sensors/add-new-sensor.png" width="400">
@@ -29,16 +31,15 @@ After registering your sensors, they should be visible as a list in the sensors 
 
 Sensors can be in the following states:
 
-* **Unavailable**: the Sensor/Actuator cannot be installed (device unavailable, wrong configuration, ...).
-* **Ready**: The Sensor/Actuator is ready for installation, device is available and correctly configured.
-* **Installed**: Sensor/Actuator is already installed, but not running (e.g., stopped).
-* **Running**: Sensor/Actuator is installed and running.
-* **Unknown**: state of the Sensor/Actuator is not known, it was not recognize. Check all data you have inserted. 
+* **Unavailable**: the sensor operator cannot be installed (device unavailable, wrong configuration, ...).
+* **Ready**: the sensor is ready for installation, device is available and correctly configured.
+* **Installed**: the sensor operator is already installed, but not running (that is, stopped).
+* **Running**: the sensor operator is installed and running.
+* **Unknown**: the state of the sensor is not known, it was not recognize. Check all data you have inserted. 
 
 <p align="center">
-	<img alt="sensor states" src="https://github.com/IPVS-AS/MBP/wiki/images/sensors/sensor-states.PNG" width="400">
+	<img alt="sensor states" src="https://github.com/IPVS-AS/MBP/wiki/images/sensors/sensor-states.png" width="400">
 </p>
-
 
 
 ## Sensor detail view
