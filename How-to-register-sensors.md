@@ -1,6 +1,6 @@
-To register a new sensor in MBP, you will need to create before an extraction operator suitable for the sensor, and a device to which the sensor is connected to and where the operator will be executed on. 
+To register a new sensor in MBP, you will need to create before an extraction operator suitable for the sensor, and a device to which the sensor is plugged to and where the operator will be executed to connect to the MBP. 
 
-In the MBP, press the `Sensors` button in the dashboard to reach the sensors view, press the :heavy_plus_sign: `button`. 
+In the MBP, press the `Sensors` button in the dashboard to reach the sensors view, then press the :heavy_plus_sign: `button`. 
 
 <p align="center">
 <img alt="press sensors in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/select-sensors.png" height="150">
@@ -15,9 +15,9 @@ Fill the properties in the shown dialog, choose the previously created `Operator
 The following properties are required for a sensor registration:
 
 * **Name**: Choose a name so that you can easily know which sensor it is and where it is. If you have more of the same type of sensor in your home, it is important to know what exact it measures, for example, `temperature-living-room`. 
-* **Sensor type**: Choose the sensor type from the provided options: Temperature, Motion, Camera, Location, Gas, Sound, Touch, Humidity, Vibration, Gyroscope, Pressure, Proximity, Light.
-* **Extraction operator**: Choose the corresponding operator for your sensor ([LK Temperature](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/LK-temperature_raspberry-pi), [Adafruit Temperature](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/Adafruit_DHT-temperature_raspberry-pi), [Motion](), Camera, Location, Gas, Sound, Touch, Humidity, Vibration, Gyroscope, Pressure, Proximity, [Light](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/LK-light_raspberry-pi))
-* **Device**: Choose which device the sensor is plugged to.
+* **Sensor type**: Choose the sensor type from the provided options: Temperature, Motion, Camera, Location, Gas, Sound, Touch, Humidity, Vibration, Gyroscope, Pressure, Proximity, Light. If your sensor type is not yet provided in the options, you can add a new type in `Main Navigation > Entity Types > Sensor types`.
+* **Extraction operator**: Choose the corresponding operator for your sensor. See already provided [extraction operators](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extractionl).
+* **Device**: Choose the device the sensor is plugged to.
 
 Optional properties:
 
@@ -44,7 +44,7 @@ Sensors can be in the following states:
 
 ## Sensor detail view
 
-To see more details about a sensor, click on the `name` of a registered sensor in the sensors view. In the sensor details view`, these aforementioned states can be visualized as well. 
+To see more details about a sensor, click on the `name` of a registered sensor in the sensors view. In the `sensor detail view`, these aforementioned states can be visualized as well. 
 
 To receive sensor values, we first need to install the corresponding operator in the connected device and start it. 
 
