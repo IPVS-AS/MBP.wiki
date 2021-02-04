@@ -26,7 +26,7 @@ In the `MBP environment modeling tool`, you can provide a name and a description
 * **Connecting devices to sensors/actuators in the environment model**: a connection can be created by clicking on the green square 🟩 of a device and dragging a line to another sensor, actuator or device.
 
   <p align="center">
-  <img width="250" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/connecting-components.PNG">
+  <img width="250" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/connecting-components.png">
   </p>
 
 * **Editing properties of devices, sensors and actuators**: before registering your IoT environment, you need to provide property values, such as `Name` and `IP address` of your device. For this, click on your device to select it (blue border shall appear), and click on :information_source: (Open properties) to show the `Device settings` dialog. Do the same to edit the property values of your sensors and actuators (:warning: operators are required to be already created, see [how to register operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators)). 
