@@ -102,3 +102,22 @@ Monitoring operators can be on the following states:
 - `Unknown`: the state of the monitoring operator is not known, an error might have occurred. Please click on `Unknown` to try again to retrieve the state, otherwise please check the properties values you have provided.
 
 Once the monitoring operator is `running`, it will send values to the MBP, which can be visualized in `live values` and `historical values` charts in the `device details view`.
+
+
+
+<p align="center">
+	<img alt="live chart" src="https://github.com/IPVS-AS/MBP/wiki/images/operators/monitoring-live-chart.png" width="500">
+</p>
+
+
+
+<p align="center">
+	<img alt="historical chart" src="https://github.com/IPVS-AS/MBP/wiki/images/operators/monitoring-historical-chart.png" width="500">
+</p>
+
+
+
+<p align="center">
+	<img alt="monitoring values statistics" src="https://github.com/IPVS-AS/MBP/wiki/images/operators/monitoring-statistics.png" width="500">
+</p>
+

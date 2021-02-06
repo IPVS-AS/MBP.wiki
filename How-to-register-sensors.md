@@ -52,3 +52,12 @@ Press the `Install operator` button. After this, the sensor should have the stat
 
 ![Screenshot 2020-11-09 at 15 48 38](https://user-images.githubusercontent.com/44437898/98556278-2757a100-22a3-11eb-8aa1-2af211b2dfb4.png)
 
+<p align="center">
+	<img alt="live chart" src="https://github.com/IPVS-AS/MBP/wiki/images/sensors/live-chart.png" width="500">
+</p>
+
+Historical data can be also seen in the `historical chart`.
+
+<p align="center">
+	<img alt="historical chart" src="https://github.com/IPVS-AS/MBP/wiki/images/sensors/historical-chart.png" width="500">
+</p>
