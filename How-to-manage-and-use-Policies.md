@@ -56,6 +56,10 @@ Effects allow to alter shared data for privacy reasons.
 
 ## Use Policy
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/IPVS-AS/MBP/images/policies/policy-usage.gif" alt="policy usage" width="1000">
+</p>
+
 1. Create your entity using the + button (e.g., a device)
 2. Fill out the specific form and select the created policy in the drop down menu (selection of multiple policies is possible. Warning: we do not check conflicts between policies)
 3. Now the device is only visible for users specified by the policy
