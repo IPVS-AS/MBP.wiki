@@ -29,6 +29,20 @@ As shown, a Policy can consist of two parts: 1) A policy condition, which define
 
 ### Create Policy effect (optional)
 
+Effects allow to alter shared data for privacy reasons.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/IPVS-AS/MBP/images/policies/policy-effect.gif" alt="policy effect" width="1000">
+</p>
+
+1. Select Effects under the tab Policies
+2. Select + to add a new effect 
+3. Give the effect a name so you can reuse it later (for example if you want to use it in several policies)
+4. Select action type (currently only one type is available) Numeric Accuracy Modification
+5. Set the accuracy, specifying how much the values should differ from the original values by specifying on which factor it should be rounded
+6. Set the precisions, i.e., the number of digits to be shown (data is rounded accordingly)
+7. Select register
+
 ### Create Policy
 
 1. Select Policy Definitions under Policy
