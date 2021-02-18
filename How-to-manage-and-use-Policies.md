@@ -1,4 +1,4 @@
-# How to Policy
+# Policies
 
 Policies offer a way to give access rights to specific users, whereas the access can include the ability to read, write, edit, or delete entities of the MBP (e.g., Sensors, Sensor Data, Devices, Operators, ...). Once created, a policy can be attached to any entity of the MBP, defining for which users they are accessible. Furthermore, altering data is possible to increase privacy using so-called Policy Effects.
 
@@ -11,7 +11,7 @@ To create a new access policy, select "Policies" in the main menu.
 
 As shown, a Policy can consist of two parts: 1) A policy condition, which defines which users are allowed to access an entity of the MBP, and 2) a policy effect, which allows to alter data to be shared to increase privacy. Policy effects are especially useful if someone wants to share their position but only want to share it with a specific accuracy, e.g., 500 meters. Adding a rounding modifier to the data so the specific position is not shown to other users can be achieved by the Policy effects. Policies follow a white list principle, which means you have to specifically give access to your entities, otherwise, only you have access to them.
 
-## How to share entities of the MBP 
+## How to share entities of the MBP using Policies
 
 ### Create conditions
 
