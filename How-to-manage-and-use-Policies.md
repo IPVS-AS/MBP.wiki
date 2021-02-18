@@ -15,6 +15,10 @@ As shown, a Policy can consist of two parts: 1) A policy condition, which define
 
 ### Create conditions
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/IPVS-AS/MBP/images/policies/policy-condition.gif" alt="policy cond" width="1000">
+</p>
+
 1. Select Conditions under the tab Policies
 2. Select + to add a new Condition
 3. Give the condition a name so you can reuse it later (for example if you want to use it in several policies)
