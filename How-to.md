@@ -6,6 +6,7 @@ In the following, we provide several tutorials about how to use the MBP:
 - [Register actuators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-actuators)
 - [Register operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators)
 - [Create IoT applications](https://github.com/IPVS-AS/MBP/wiki/How-to-create-IoT-applications)
+- [Create policies](https://github.com/IPVS-AS/MBP/wiki/How-to-manage-and-use-Policies)
 
 :sparkles: Advanced tutorials:
 
