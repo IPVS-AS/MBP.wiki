@@ -5,7 +5,7 @@ Policies offer a way to give access rights to specific users, whereas the access
 To create a new access policy, select "Policies" in the main menu.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/IPVS-AS/MBP/images/policies/policy-menu.png" alt="https://raw.githubusercontent.com/wiki/IPVS-AS/MBP/images/policies/policy-menu.png" width="500">
+  <img src="https://raw.githubusercontent.com/wiki/IPVS-AS/MBP/images/policies/policy-menu.png" alt="https://raw.githubusercontent.com/wiki/IPVS-AS/MBP/images/policies/policy-menu.png" width="800">
 </p>
 
 
