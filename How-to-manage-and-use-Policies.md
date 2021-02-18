@@ -45,6 +45,10 @@ Effects allow to alter shared data for privacy reasons.
 
 ### Create Policy
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/IPVS-AS/MBP/images/policies/policy-definition.gif" alt="policy definition" width="1000">
+</p>
+
 1. Select Policy Definitions under Policy
 2. Select + to add a new policy
 3. Give it a name, a description, select the previously created condition, the type of access (e.g., read or write), and (if applicable) the effect to alter data
