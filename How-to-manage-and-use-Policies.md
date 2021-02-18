@@ -1,6 +1,6 @@
 # How to Policy
 
-Policies offer a way to give access rights to specific users, whereas the access can include the ability to read, write, edit, or delete entities of the MBP (e.g., Sensors, Sensor Data, Devices, Operators, ...). Once created, a policy can be attached to any entity of the MBP, defining for which users they are visible.
+Policies offer a way to give access rights to specific users, whereas the access can include the ability to read, write, edit, or delete entities of the MBP (e.g., Sensors, Sensor Data, Devices, Operators, ...). Once created, a policy can be attached to any entity of the MBP, defining for which users they are accessible. Furthermore, altering data is possible to increase privacy using so-called Policy Effects.
 
 To create a new access policy, select "Policies" in the main menu.
 
