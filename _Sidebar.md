@@ -14,6 +14,7 @@
   - [Register operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators)
   - [Create IoT applications](https://github.com/IPVS-AS/MBP/wiki/How-to-create-IoT-applications)
   - [Create tests for IoT applications](https://github.com/IPVS-AS/MBP/wiki/How-to-create-tests-for-IoT-applications) :sparkles:
+  - [Create policies](https://github.com/IPVS-AS/MBP/wiki/How-to-manage-and-use-Policies) :sparkles:
 * [Modeling IoT environments](https://github.com/IPVS-AS/MBP/wiki/Modeling-IoT-environments)
 * [Monitoring IoT environments](https://github.com/IPVS-AS/MBP/wiki/Monitoring-IoT-environments)
 * :sparkles: [Advanced features](https://github.com/IPVS-AS/MBP/wiki/Advanced-features)
