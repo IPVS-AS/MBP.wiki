@@ -35,7 +35,7 @@ Sensors can be in the following states:
 * **Ready**: the sensor is ready for installation, device is available and correctly configured.
 * **Installed**: the sensor operator is already installed, but not running (that is, stopped).
 * **Running**: the sensor operator is installed and running.
-* **Unknown**: the state of the sensor is not known, it was not recognize. Check all data you have inserted. 
+* **Unknown**: the state of the sensor is not known, it was not recognize. First, click in refresh in the sensor, if it does not change the state, then check all data you have inserted. 
 
 <p align="center">
 	<img alt="sensor states" src="https://github.com/IPVS-AS/MBP/wiki/images/sensors/sensor-states.png" width="400">
