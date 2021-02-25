@@ -58,9 +58,9 @@ Once you have registered at least a sensor, you can create a rule condition as f
 
 Currently, there are three types of actions available: 
 
-* an actuator action: in case a rule is triggered, a registered actuator execute an action
-* an IFTTT webhook: in case a rule is triggered, the MBP send a message to IFTTT, trigger the webhook (https://ifttt.com/maker_webhooks), and the action specified on the IFTTT platform is executed
-* a component deployment: in case a rule is triggered, an actuator or a sensor defined is installed 
+* an actuator action: in case a rule is triggered, a registered actuator execute an action.
+* an IFTTT webhook: in case a rule is triggered, the MBP send a message to IFTTT, trigger the webhook (https://ifttt.com/maker_webhooks), and the action specified on the IFTTT platform is executed.
+* a component deployment: in case a rule is triggered, an actuator or a sensor defined is installed.
 
 Once you have registered at least an actuator, you can create a rule action of type `actuator action` as follows.
 
@@ -92,8 +92,6 @@ After creating `rule conditions` and `rule actions`, the `rule definitions` can 
    <p align="center">
    	<img alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/rule-definition-dialog.png" width="500">
    </p>
-
-
 
 
 3. Activate the rule by toggling the `Active` button.
