@@ -2,7 +2,7 @@ It is possible to create new Entity Types when it is needed in the MBP platform.
 
 Go to `Main Navigation > Entity Types` and press the :heavy_plus_sign: ​`button` to add the new Entity Type. Fill in the name and entity image.
 
-
+INCLUDE VIDEO
 
 UNDER CONSTRUCTION 
 
