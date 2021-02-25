@@ -56,15 +56,11 @@ Once you have registered at least a sensor, you can create a rule condition as f
 
 ![action](https://user-images.githubusercontent.com/44437898/98564996-5b37c400-22ad-11eb-88f1-7c6d05a0cc72.gif)
 
-Currently there are three types of actions available: 
+Currently, there are three types of actions available: 
 
-* an actuator action, :warning:
-* an IFTTT webhook, and :warning:
-* a component deployment :warning: 
-
-(:warning: documentation in construction) 
-
-
+* an actuator action: in case a rule is triggered, a registered actuator execute an action
+* an IFTTT webhook: in case a rule is triggered, the MBP send a message to IFTTT, trigger the webhook (https://ifttt.com/maker_webhooks), and the action specified on the IFTTT platform is executed
+* a component deployment: in case a rule is triggered, an actuator or a sensor defined is installed 
 
 Once you have registered at least an actuator, you can create a rule action of type `actuator action` as follows.
 
