@@ -35,4 +35,4 @@ Please execute the following steps:
   $ brew services restart tomcat
   ```
 
-Once the installation is completed, the MBP will be available on the URL `http://[MBP-Host]:8080/MBP-0.1`.
+Once the installation is completed, the MBP will be available on the URL `http://[MBP-Host]:8080/MBP-1.0`.
