@@ -5,7 +5,7 @@ The MBP works with the following is a list of web browsers:
 * Vivaldi
 * Safari 
 
-**To access the MBP login page, the browser can request username and password. In this case, use login "admin" and password "12345". **
+:warning: To access the MBP login page, the browser can request username and password. In this case, use login "admin" and password "12345".
 
 ## Google Chrome
 
