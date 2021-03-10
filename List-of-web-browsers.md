@@ -7,4 +7,5 @@ The MBP works with the following is a list of web browsers:
 
 ## Google Chrome
 
-Note: To access the MBP login page, Google Chrome can request username and password. It should be used login "admin and password "12345". If it does not work, open in Chrome the "Developer Tools", then select the tab "Application, go to "Storage" and click in "Clear site data" which resets all the storage information. After this, open you browser again and insert the login data.
+### Password and login request
+To access the MBP login page, Google Chrome can request username and password. It should be used login "admin and password "12345". If it does not work, open in Chrome the "Developer Tools", then select the tab "Application, go to "Storage" and click in "Clear site data" which resets all the storage information. After this, open your browser again and insert the login data.
