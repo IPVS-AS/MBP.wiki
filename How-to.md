@@ -11,3 +11,6 @@ In the following, we provide several tutorials about how to use the MBP:
 
 - [Create tests for IoT applications](https://github.com/IPVS-AS/MBP/wiki/How-to-create-tests-for-IoT-applications)
 - [Create policies](https://github.com/IPVS-AS/MBP/wiki/How-to-manage-and-use-Policies)
+
+Web Browsers:
+- [Browsers](https://github.com/IPVS-AS/MBP/wiki/List-of-web-browsers)
