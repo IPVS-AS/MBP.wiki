@@ -2,7 +2,7 @@
   <img alt="MBP logo" src="https://github.com/IPVS-AS/MBP/wiki/images/home-mbp.png" width="500">
 </p>
 
-xxxThe Multi-purpose Binding and Provisioning Platform (MBP) is an open-source IoT platform for data collection, processing, visualization, and device management. It is available as a [GitHub project](https://github.com/IPVS-AS/MBP) and enables users to automatically connect their devices, sensors, and actuators to the MBP through automated software deployment (installation) on IoT devices. 
+The Multi-purpose Binding and Provisioning Platform (MBP) is an open-source IoT platform for data collection, processing, visualization, and device management. It is available as a [GitHub project](https://github.com/IPVS-AS/MBP) and enables users to automatically connect their devices, sensors, and actuators to the MBP through automated software deployment (installation) on IoT devices. 
 
 The MBP has as primary goals the easy deployment, management, and monitoring of IoT environments. To achieve these goals, its main functionalities includes:
 
