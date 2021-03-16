@@ -78,9 +78,6 @@ KexAlgorithms +diffie-hellman-group1-sha1
 
 
 
-<img width="669" alt="Screenshot 2020-11-09 at 17 55 05" src="https://user-images.githubusercontent.com/44437898/98571349-c042e800-22b4-11eb-9f2f-d80240be2312.png">
-
-
 14. In the MBP, add device using the hyper-v VM IP address
 
 <img src="https://github.com/IPVS-AS/MBP/wiki/images/vm-as-device/mbp-add-hyper-v-device.png" width="600">
