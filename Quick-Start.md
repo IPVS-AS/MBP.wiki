@@ -41,8 +41,10 @@ Once you [installed the MBP](https://github.com/IPVS-AS/MBP/wiki/Installation), 
 After logging in the MBP, press the `Devices`button in the dashboard to go the devices view. Alternatively, you can reach the devices view also through the navigation on the left: `Main Navigation > IoT Hardware > Devices`.  
 
 <p align="center">
-<img alt="press devices in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/select-device.png" height="150">
+<img alt="press devices in the dashboard" src="" height="150">
 </p>
+
+![device](https://github.com/IPVS-AS/MBP/wiki/images/quick-start/select-device.png)
 
 In the devices view, press the :heavy_plus_sign: button (2) to add a new device. Fill the properties (inclusive private key or credentials) of the Raspberry Pi and press `Register`(3).
 
