@@ -90,17 +90,20 @@ For more details, please see [How to register operators](https://github.com/IPVS
 In the MBP, press the `Sensors` button in the dashboard to reach the sensors view. Alternatively, you can reach the sensors view through: `Main Navigation > IoT Hardware > Sensors`.
 
 <p align="center">
-<img alt="press devices in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/select-sensor2.png" height="150">
+<img alt="press sensor in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/select-sensor2.png" height="150">
 </p>
 
 In the sensors view, press the :heavy_plus_sign: `button` (2) to add a new sensor. Fill the properties, choose the previously created `Operator` (3) and `Device` (4), and press `Register`(5).
 
-![Screenshot 2020-11-09 at 15 39 17](https://user-images.githubusercontent.com/44437898/98555062-c085b800-22a1-11eb-8347-566662718a9e.png)
+<p align="center">
+<img alt="Sensor Register" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/sensor-register.png" height="500">
+</p>
 
 After registration, the sensor should be visible in the list of registered sensors and have the state `Ready`. If the sensor has other state, take a look in the [sensor states](https://github.com/IPVS-AS/MBP/wiki/Sensor-or-Actuator-State) documentation to find out more about it.
 
 Here a short demonstration video summarizing the above instructions for you:
-![sensor](https://user-images.githubusercontent.com/44437898/98554063-95e72f80-22a0-11eb-9d6a-791aa395482a.gif)
+
+![device](https://github.com/IPVS-AS/MBP/wiki/gifs/sensor-register.gif)
 
 For more details, please see [How to register sensors](https://github.com/IPVS-AS/MBP/wiki/How-to-register-sensors).
 
