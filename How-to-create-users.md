@@ -1,12 +1,10 @@
-# IN PROGRESS
-
 The MBP is a multi-user system, which means that more than one user can interact with the same system at the same time. As an administrator, you have the responsibility to manage the MBP’s users by creating and removing users and changing systems configurations.
 
 # Admin User
 ## Accessing as Admin
 By default Admin user is created
 * User Name: Admin
-* Password: Admin
+* Password: 12345
 
 # User
 ## Creating New User
