@@ -42,8 +42,9 @@ Once you have registered at least a sensor, you can create a rule condition as f
 ![Screenshot 2020-11-09 at 16 46 56](https://user-images.githubusercontent.com/44437898/98563361-612ca580-22ab-11eb-93bd-31f265f3d3b8.png)
 
 <p align="center">
-	<img alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/Rule3.png" width="550">
+	<img width="669" alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/Rule3.png" width="550">
 </p>
+
 
 
 4. in the box `Conditions & Aggregation`, choose `Event` and the available event `event_0`. Click on the `=` sign to change to the desired operator (e.g., `=`,`>`,`<`). Finally, provide the value to be compared and press `next`.
