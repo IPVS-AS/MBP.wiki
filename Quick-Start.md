@@ -44,7 +44,7 @@ After logging in the MBP, press the `Devices`button in the dashboard to go the d
 <img alt="press devices in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/select-device.png" height="150">
 </p>
 
-In the devices view, press the :heavy_plus_sign: button (2) to add a new device. Fill the properties (inclusive private key or credentials) of the Raspberry Pi and press `Register`(3). 
+In the devices view, press the :heavy_plus_sign: button (2) to add a new device. Fill the properties (inclusive private key or credentials) of the Raspberry Pi and press `Register`(3).
 
 ![Device1](https://user-images.githubusercontent.com/44437898/98525225-7d631f00-2278-11eb-83b3-5e39a52efe5b.png)
 
@@ -56,11 +56,15 @@ Here a short demonstration video summarizing the above instructions for you:
 
 ![device](https://user-images.githubusercontent.com/44437898/98524392-74258280-2277-11eb-8d8c-2d31efd51d6c.gif)
 
+teste
+![device](/Users/tatianegava/github/MBP.wiki/gifs/device-registration.gif)
+
+
 For more details, please see [How to register devices](https://github.com/IPVS-AS/MBP/wiki/How-to-register-devices).
 
 ## 2. Registration of the extraction operator
 
-An extraction operator is the required software (for example, python scripts) to bind sensors to the MBP. Ready-to-use examples of such operators can be found in the [MBP Operators Repository](https://github.com/IPVS-AS/MBP/tree/master/resources/operators). 
+An extraction operator is the required software (for example, python scripts) to bind sensors to the MBP. Ready-to-use examples of such operators can be found in the [MBP Operators Repository](https://github.com/IPVS-AS/MBP/tree/master/resources/operators).
 
 In this example we use the [operator provided in the repository](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/LK-temperature_raspberry-pi), which contains the software to read sensor values measured by the [LK temperature sensor](http://www.linkerkit.de/index.php?title=LK-Temp) and to send these values to the MBP.
 
@@ -78,13 +82,13 @@ Here a short demonstration video summarizing the above instructions for you:
 For more details, please see [How to register operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators).
 
 ## 3. Registration of the temperature sensor
-In the MBP, press the `Sensors` button in the dashboard to reach the sensors view. Alternatively, you can reach the sensors view through: `Main Navigation > IoT Hardware > Sensors`. 
+In the MBP, press the `Sensors` button in the dashboard to reach the sensors view. Alternatively, you can reach the sensors view through: `Main Navigation > IoT Hardware > Sensors`.
 
 <p align="center">
 <img alt="press sensors in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/select-sensors.png" height="150">
 </p>
 
-In the sensors view, press the :heavy_plus_sign: `button` (2) to add a new sensor. Fill the properties, choose the previously created `Operator` (3) and `Device` (4), and press `Register`(5). 
+In the sensors view, press the :heavy_plus_sign: `button` (2) to add a new sensor. Fill the properties, choose the previously created `Operator` (3) and `Device` (4), and press `Register`(5).
 
 ![Screenshot 2020-11-09 at 15 39 17](https://user-images.githubusercontent.com/44437898/98555062-c085b800-22a1-11eb-8347-566662718a9e.png)
 
@@ -95,8 +99,8 @@ Here a short demonstration video summarizing the above instructions for you:
 
 For more details, please see [How to register sensors](https://github.com/IPVS-AS/MBP/wiki/How-to-register-sensors).
 
-## 4. Installation of the operator on the Raspberry Pi 
-We are almost done :muscle: ! In this step we install the operator on device and start it, in order to receive temperature values in the MBP and visualize them. 
+## 4. Installation of the operator on the Raspberry Pi
+We are almost done :muscle: ! In this step we install the operator on device and start it, in order to receive temperature values in the MBP and visualize them.
 
 In the sensors view, click on the `registered sensor` (6), to go to the sensor detailed view. Then, press the `Install operator button` (7). After this, the sensor should have the state `Installed`. If the sensor has other state, take a look in the [sensor states](https://github.com/IPVS-AS/MBP/wiki/Device-State) documentation to find out more about it.
 
@@ -104,7 +108,7 @@ In the sensors view, click on the `registered sensor` (6), to go to the sensor d
 
 ![Screenshot 2020-11-09 at 15 45 53](https://user-images.githubusercontent.com/44437898/98555818-ab5d5900-22a2-11eb-84c0-85d761f0b794.png)
 
-To start the operator installed on the Raspberry Pi, in the sensor details view, press the `Start operator button` (8). 
+To start the operator installed on the Raspberry Pi, in the sensor details view, press the `Start operator button` (8).
 
 ![Screenshot 2020-11-09 at 15 52 12](https://user-images.githubusercontent.com/44437898/98556692-9b924480-22a3-11eb-9ba6-a7c8ffea73bc.png)
 
