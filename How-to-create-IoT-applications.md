@@ -39,7 +39,6 @@ Once you have registered at least a sensor, you can create a rule condition as f
 1. in the `Main Navigation`, select `Rules > Conditions`, and press the :heavy_plus_sign: `button` to add a new rule condition.
 2. provide a `name` and a `description` for the condition and press `Next`.
 3. choose a registered sensor from the drop-down option `Sensors` on the right. Drag the sensor and drop it on the area `Please drop events here`.
-![Screenshot 2020-11-09 at 16 46 56](https://user-images.githubusercontent.com/44437898/98563361-612ca580-22ab-11eb-93bd-31f265f3d3b8.png)
 
 <p align="center">
 	<img width="669" alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/Rule3.png" width="550">
@@ -49,19 +48,15 @@ Once you have registered at least a sensor, you can create a rule condition as f
 
 4. in the box `Conditions & Aggregation`, choose `Event` and the available event `event_0`. Click on the `=` sign to change to the desired operator (e.g., `=`,`>`,`<`). Finally, provide the value to be compared and press `next`.
 
-![Screenshot 2020-11-09 at 16 47 28](https://user-images.githubusercontent.com/44437898/98563368-625dd280-22ab-11eb-8c77-2a572a062d4d.png)
-
 <p align="center">
-	<img alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/Rule4.png" width="550">
+	<img width="669" alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/Rule4.png" width="550">
 </p>
 
 
 5. in `Refinement`, the generated CEP query is shown, which will be evaluated by the Esper CEP engine. If necessary, you can refine the query as you wish. Press `Finish`.
 
-![Screenshot 2020-11-09 at 16 47 51](https://user-images.githubusercontent.com/44437898/98563370-64279600-22ab-11eb-8fe5-3c43d9c5b4a4.png)
-
 <p align="center">
-	<img alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/Rule5.png" width="550">
+	<img width="669" alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/Rule5.png" width="550">
 </p>
 
 
