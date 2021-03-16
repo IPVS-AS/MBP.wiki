@@ -3,7 +3,7 @@ To register a new sensor in MBP, you will need to create before an extraction op
 In the MBP, press the `Sensors` button in the dashboard to reach the sensors view, then press the :heavy_plus_sign: `button`.
 
 <p align="center">
-<img alt="press sensors in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/select-sensors2.png" height="150">
+<img alt="press sensors in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/select-sensor2.png" height="150">
 </p>
 Fill the properties in the shown dialog, choose the previously created `Operator` and `Device`, and press `Register`.
 
@@ -51,7 +51,7 @@ To receive sensor values, we first need to install the corresponding operator in
 Press the `Install operator` button. After this, the sensor should have the state `Installed`. Then, press `Start Operator`. If everything went fine, the sensor will be in the `Running` state and sensor values can be visualized in the `Live chart`. Some statistics will be also shown, for example the average value from all received sensor values.
 
 <p align="center">
-<img alt="press sensors in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/result1.png" height="150">
+<img alt="press sensors in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/result1.png" height="500">
 </p>
 
 <p align="center">
