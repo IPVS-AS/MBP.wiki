@@ -1,11 +1,11 @@
-To register a new sensor in MBP, you will need to create before an extraction operator suitable for the sensor, and a device to which the sensor is plugged to and where the operator will be executed to connect to the MBP. 
+To register a new sensor in MBP, you will need to create before an extraction operator suitable for the sensor, and a device to which the sensor is plugged to and where the operator will be executed to connect to the MBP.
 
-In the MBP, press the `Sensors` button in the dashboard to reach the sensors view, then press the :heavy_plus_sign: `button`. 
+In the MBP, press the `Sensors` button in the dashboard to reach the sensors view, then press the :heavy_plus_sign: `button`.
 
 <p align="center">
-<img alt="press sensors in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/select-sensors.png" height="150">
+<img alt="press sensors in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/select-sensors2.png" height="150">
 </p>
-Fill the properties in the shown dialog, choose the previously created `Operator` and `Device`, and press `Register`. 
+Fill the properties in the shown dialog, choose the previously created `Operator` and `Device`, and press `Register`.
 
 
 <p align="center">
@@ -14,7 +14,7 @@ Fill the properties in the shown dialog, choose the previously created `Operator
 
 The following properties are required for a sensor registration:
 
-* **Name**: Choose a name so that you can easily know which sensor it is and where it is. If you have more of the same type of sensor in your home, it is important to know what exact it measures, for example, `temperature-living-room`. 
+* **Name**: Choose a name so that you can easily know which sensor it is and where it is. If you have more of the same type of sensor in your home, it is important to know what exact it measures, for example, `temperature-living-room`.
 * **Sensor type**: Choose the sensor type from the provided options: Temperature, Motion, Camera, Location, Gas, Sound, Touch, Humidity, Vibration, Gyroscope, Pressure, Proximity, Light. If your sensor type is not yet provided in the options, you can add a new type in `Main Navigation > Entity Types > Sensor types`.
 * **Extraction operator**: Choose the corresponding operator for your sensor. See already provided [extraction operators](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extractionl).
 * **Device**: Choose the device the sensor is plugged to.
@@ -35,7 +35,7 @@ Sensors can be in the following states:
 * **Ready**: the sensor is ready for installation, device is available and correctly configured.
 * **Installed**: the sensor operator is already installed, but not running (that is, stopped).
 * **Running**: the sensor operator is installed and running.
-* **Unknown**: the state of the sensor is not known, it was not recognize. First, click in refresh in the sensor, if it does not change the state, then check all data you have inserted. 
+* **Unknown**: the state of the sensor is not known, it was not recognize. First, click in refresh in the sensor, if it does not change the state, then check all data you have inserted.
 
 <p align="center">
 	<img alt="sensor states" src="https://github.com/IPVS-AS/MBP/wiki/images/sensors/sensor-states.png" width="400">
@@ -44,13 +44,15 @@ Sensors can be in the following states:
 
 ## Sensor detail view
 
-To see more details about a sensor, click on the `name` of a registered sensor in the sensors view. In the `sensor detail view`, these aforementioned states can be visualized as well. 
+To see more details about a sensor, click on the `name` of a registered sensor in the sensors view. In the `sensor detail view`, these aforementioned states can be visualized as well.
 
-To receive sensor values, we first need to install the corresponding operator in the connected device and start it. 
+To receive sensor values, we first need to install the corresponding operator in the connected device and start it.
 
 Press the `Install operator` button. After this, the sensor should have the state `Installed`. Then, press `Start Operator`. If everything went fine, the sensor will be in the `Running` state and sensor values can be visualized in the `Live chart`. Some statistics will be also shown, for example the average value from all received sensor values.
 
-![Screenshot 2020-11-09 at 15 48 38](https://user-images.githubusercontent.com/44437898/98556278-2757a100-22a3-11eb-8aa1-2af211b2dfb4.png)
+<p align="center">
+<img alt="press sensors in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/result1.png" height="150">
+</p>
 
 <p align="center">
 	<img alt="live chart" src="https://github.com/IPVS-AS/MBP/wiki/images/sensors/live-chart.png" width="500">
