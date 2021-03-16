@@ -112,18 +112,28 @@ We are almost done :muscle: ! In this step we install the operator on device and
 
 In the sensors view, click on the `registered sensor` (6), to go to the sensor detailed view. Then, press the `Install operator button` (7). After this, the sensor should have the state `Installed`. If the sensor has other state, take a look in the [sensor states](https://github.com/IPVS-AS/MBP/wiki/Device-State) documentation to find out more about it.
 
-![Screenshot 2020-11-09 at 15 42 18](https://user-images.githubusercontent.com/44437898/98555398-2e31e400-22a2-11eb-9005-45064581e639.png)
+<p align="center">
+<img alt="Sensor State" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/sensor-state.png" height="500">
+</p>
 
-![Screenshot 2020-11-09 at 15 45 53](https://user-images.githubusercontent.com/44437898/98555818-ab5d5900-22a2-11eb-84c0-85d761f0b794.png)
+<p align="center">
+<img alt="Sensor Install" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/sensor-install.png" height="500">
+</p>
 
 To start the operator installed on the Raspberry Pi, in the sensor details view, press the `Start operator button` (8).
 
-![Screenshot 2020-11-09 at 15 52 12](https://user-images.githubusercontent.com/44437898/98556692-9b924480-22a3-11eb-9ba6-a7c8ffea73bc.png)
+<p align="center">
+<img alt="Operator Start" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/operator-start.png" height="500">
+</p>
 
 Once the operator has started, it will send temperature values to the MBP. The values can be visualized in the diagrams `live values` and `historical values` in the sensor details view. The MBP also provide some value statistics, for example the average value from all received temperature values.
 
-![Screenshot 2020-11-09 at 15 48 38](https://user-images.githubusercontent.com/44437898/98556278-2757a100-22a3-11eb-8aa1-2af211b2dfb4.png)
+<p align="center">
+<img alt="Operator Start" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/result1.png" height="500">
+</p>
 
-![Screenshot 2020-11-09 at 15 48 55](https://user-images.githubusercontent.com/44437898/98556287-2a529180-22a3-11eb-9ec7-6ebdb7d50289.png)
+<p align="center">
+<img alt="Operator Start" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/result2.png" height="500">
+</p>
 
 :tada: That's it!
