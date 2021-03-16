@@ -56,9 +56,7 @@ Here a short demonstration video summarizing the above instructions for you:
 
 ![device](https://user-images.githubusercontent.com/44437898/98524392-74258280-2277-11eb-8d8c-2d31efd51d6c.gif)
 
-teste
-![device](/Users/tatianegava/github/MBP.wiki/gifs/device-registration.gif)
-
+![device](https://github.com/IPVS-AS/MBP/wiki/images/device-registration.gif)
 
 For more details, please see [How to register devices](https://github.com/IPVS-AS/MBP/wiki/How-to-register-devices).
 
