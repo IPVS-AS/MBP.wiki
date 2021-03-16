@@ -7,7 +7,7 @@ Requirements:
 
 # Steps
 1. Activate Hyper-V `Windows feature` and restart your PC
-> Go to "Systemsteuerung\Programme\Programme und Features" 
+> Go to "Systemsteuerung\Programme\Programme und Features"
 
 <img src="https://github.com/IPVS-AS/MBP/wiki/images/vm-as-device/hyper-v-activate.png" width="600">
 
@@ -28,7 +28,7 @@ Requirements:
 <img src="https://github.com/IPVS-AS/MBP/wiki/images/vm-as-device/hyper-v-net-adapter-ip.png" width="600">
 
 5. In `Hyper-V-Manager`, create a VM and indicate the created switch and downloaded .iso image
- 
+
 <img src="https://github.com/IPVS-AS/MBP/wiki/images/vm-as-device/hyper-v-create-vm.png" width="600">
 
 <img src="https://github.com/IPVS-AS/MBP/wiki/images/vm-as-device/hyper-v-create-vm-properties.png" width="600">
@@ -46,12 +46,12 @@ Requirements:
 ```
 sudo apt-get update
 sudo apt install openssh-server
-``` 
-10. Enable `key login` in the VM 
+```
+10. Enable `key login` in the VM
 
 * Edit file `/etc/ssh/sshd_config`
 
-* Add `public key` to `/.ssh/authorized_keys` 
+* Add `public key` to `/.ssh/authorized_keys`
 
 * Make sure the VM normal user is the owner of this file
 > `ls -la`
@@ -67,11 +67,12 @@ sudo apt install openssh-server
 * Add at the end of file `/etc/ssh/sshd_config`:
 ```
 #Legacy changes  
-KexAlgorithms +diffie-hellman-group1-sha1 
+KexAlgorithms +diffie-hellman-group1-sha1
 ```
 
 13. In the MBP, configure remote broker with IP address configured in step 4.
 
+https://github.com/IPVS-AS/MBP/wiki/images/vm-as-device/brokerIP.png
 
 <img width="669" alt="Screenshot 2020-11-09 at 17 55 05" src="https://user-images.githubusercontent.com/44437898/98571349-c042e800-22b4-11eb-9f2f-d80240be2312.png">
 
@@ -81,7 +82,7 @@ KexAlgorithms +diffie-hellman-group1-sha1
 <img src="https://github.com/IPVS-AS/MBP/wiki/images/vm-as-device/mbp-add-hyper-v-device.png" width="600">
 
 15. Create a sensor and connect it to this device. If installation of the operator is successful but starting is not, probably the windows firewall is blocking the port 1883. You can desactive the windows firewall or add to the windows firewall the mosquitto.exe as allowed application.
- 
+
 # Helpful Links
 - [legacy key exchange algorithms](https://unix.stackexchange.com/questions/340844/how-to-enable-diffie-hellman-group1-sha1-key-exchange-on-debian-8-0)
 - [getting host PC and guest Hyper-V VM connected](https://www.brentozar.com/archive/2017/06/hyper-v-getting-host-guest-connected/)
