@@ -113,7 +113,7 @@ We are almost done :muscle: ! In this step we install the operator on device and
 In the sensors view, click on the `registered sensor` (6), to go to the sensor detailed view. Then, press the `Install operator button` (7). After this, the sensor should have the state `Installed`. If the sensor has other state, take a look in the [sensor states](https://github.com/IPVS-AS/MBP/wiki/Device-State) documentation to find out more about it.
 
 <p align="center">
-<img alt="Sensor State" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/sensor-state.png" height="500">
+<img alt="Sensor State" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/sensor-state2.png" height="500">
 </p>
 
 <p align="center">
