@@ -62,8 +62,6 @@ Once you have registered at least a sensor, you can create a rule condition as f
 
 ## 2. Rule Actions
 
-![action](https://user-images.githubusercontent.com/44437898/98564996-5b37c400-22ad-11eb-88f1-7c6d05a0cc72.gif)
-
 ![rules](https://github.com/IPVS-AS/MBP/wiki/gifs/RuleAction.gif)
 
 Currently, there are three types of actions available:
