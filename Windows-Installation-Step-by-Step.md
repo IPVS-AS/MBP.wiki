@@ -25,7 +25,7 @@ Once you downloaded the installer, run the installation script  `MBPInstaller.ba
 
 A silent install is the installation of a software program that requires no user interaction.
 
-You can install MBP environment on your PC or Laptop just by running the silent installer. Download Installer [here](https://github.com/IPVS-AS/MBP/releases/tag/25.09.2020).
+You can install MBP environment on your PC or Laptop just by running the silent installer. Download Installer [here](https://github.com/IPVS-AS/MBP/releases).
 
 :point_right: When you run the silent installer, you automatically **accept all terms and conditions** of the End User License Agreement (EULA) for all software components required by MBP.  
 
