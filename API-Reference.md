@@ -40,11 +40,10 @@ This response contains a cookie with name `user_session` which carries the sessi
 
 
 **Step 2:**\
-This cookie can now be used to authenticate the subsequent HTTP requests. In the following, this is exemplarily demonstrated for a `GET` request which intends to retrieve all currently registered devices of the user:
+This cookie can now be used to authenticate the subsequent HTTP requests. In the following, this is exemplarily demonstrated for a `GET` request which intends to retrieve all currently registered devices of the user. Make also sure to include the required [access policy information](https://github.com/IPVS-AS/MBP/wiki/How-to-manage-and-use-Policies) into the HTTP headers of all requests.
 ```
 curl -H "X-MBP-Access-Request: requesting-entity-firstname=admin;;requesting-entity-lastname=admin;;requesting-entity
--username=admin" --cookie "user_session=60c229bf2924b101415a0001" http://localhost:8080/MBP/api/
-devices
+-username=admin" --cookie "user_session=60c229bf2924b101415a0001" http://localhost:8080/MBP/api/devices
 ```
 Response:
 ```
