@@ -47,5 +47,5 @@ curl -H "X-MBP-Access-Request: requesting-entity-firstname=admin;;requesting-ent
 ```
 Response:
 ```
-{"_embedded":{"devices":[{"defaultEntity":false,"accessControlPolicyIds":[],"created":1620876612940,"lastModified":1620876612940,"id":"609c9d449672bb5e7177f218","name":"TESTING_Device","componentType":"Computer","ipAddress":"192.168.221.167","date":null,"username":"ubuntu","entityType":"REQUESTED_ENTITY","usesPassword":true,"usesRSAKey":false,"wasModelled":false,"ownerName":null,"_links":{"self":{"href":"http://localhost:8080/MBP/609c9d449672bb5e7177f218"}}},"_links":{"self":{"href":"http://localhost:8080/MBP/api/devices"}},"page":{"size":2000,"totalElements":4,"totalPages":1,"number":0}}
+{"_embedded":{"devices":[{"defaultEntity":false,"accessControlPolicyIds":[],"created":1620876612940,"lastModified":1620876612940,"id":"609c9d449672bb5e7177f218","name":"TESTING_Device","componentType":"Computer","ipAddress":"192.168.221.167","date":null,"username":"ubuntu","entityType":"REQUESTED_ENTITY","usesPassword":true,"usesRSAKey":false,"wasModelled":false,"ownerName":null,"_links":{"self":{"href":"http://localhost:8080/MBP/609c9d449672bb5e7177f218"}}}],"_links":{"self":{"href":"http://localhost:8080/MBP/api/devices"}},"page":{"size":2000,"totalElements":4,"totalPages":1,"number":0}}}
 ```
