@@ -20,10 +20,10 @@ The MBP supports multiple simultaneously active sessions of the same user and au
 
 In order to authenticate your HTTP requests against the REST API of the MBP, please follow the subsequently listed steps:
 
-**Step 0:**
+**Step 0:**\
 Create a new user account that is supposed to be used for the authentication. This can be done either via the REST API or the web interface of the MBP.
 
-**Step 1:**
+**Step 1:**\
 Perform a login request by providing the username and the password of the previously created user and check out the returned cookie information.
 Request:
 ```
