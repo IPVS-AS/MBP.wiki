@@ -14,8 +14,10 @@ As the `admin` user, it is also possible to access them through `Main Navigation
 
 # Authentication
 
-Most endpoints of the API are restricted to authenticated users and cannot be used anonymously. Formerly, authentication was possible by extending the HTTP headers of all requests with fields related to basic HTTP authentication, i.e. username and password of a user as base64-encoded string. Since [Pull Request #588](https://github.com/IPVS-AS/MBP/pull/588) however, authentication is only possible via cookies carrying valid session IDs.
-In order to authenticate yourself as a registered user onthe MBP via the REST API, please follow the subsequently listed steps:
+Most endpoints of the API are restricted to authenticated users and cannot be used anonymously. The only exceptions are those endpoints that are necessary for the registration of new users and their authentication.
+Formerly, users could authenticate themselves at the MBP by adding their credentials (username and password) as base64-encoded strings to the HTTP headers of all requests, as it is intended by the [basic access authentication](https://en.wikipedia.org/wiki/Basic_access_authentication) method of HTTP. However, through [Pull Request #588](https://github.com/IPVS-AS/MBP/pull/588), the user system of the MBP changed: Now the MBP explicitly keeps track of user session by applying the database session pattern, leading to a stateless application. When a user logs into the MBP, a session ID with limited lifetime is generated for this user and stored in the database. In order to authenticate itself against the MBP, the user needs to wrap this session ID into a HTTP cookie and embedd it into every subsequent HTTP request that is performed against the REST API of the MBP. On the basis of this cookie, the MBP is able to look up the pertained user and authenticate its HTTP requests.
+
+In order to authenticate your HTTP requests against the REST API of the MBP, please follow the subsequently listed steps:
 
 1. Execute the login request by providing the username and the password of the registered user that is supposed to be authenticated:
 ```curl 'http://.../MBP/api/users/login' \
