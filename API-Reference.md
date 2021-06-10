@@ -18,7 +18,7 @@ Most endpoints of the API are restricted to authenticated users and cannot be us
 In order to authenticate yourself as a registered user onthe MBP via the REST API, please follow the subsequently listed steps:
 
 1. Execute the login request by providing the username and the password of the registered user that is supposed to be authenticated:
-`curl 'http://192.168.221.230:8888/deploy/user_sessions/api/users/login' \
-  --data-raw '{"username":"admin","password":"12345"}'`
+```curl 'http://192.168.221.230:8888/deploy/user_sessions/api/users/login' \
+  --data-raw '{"username":"admin","password":"12345"}'```
 
 
