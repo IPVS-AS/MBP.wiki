@@ -24,8 +24,7 @@ In order to authenticate your HTTP requests against the REST API of the MBP, ple
 Create a new user account that is supposed to be used for the authentication. This can be done either via the REST API or the web interface of the MBP.
 
 **Step 1:**\
-Perform a login request by providing the username and the password of the previously created user and check out the returned cookie information.
-Request:
+Perform a login request by providing the username and the password of the previously created user and check out the returned cookie information:
 ```
 curl --cookie-jar - -d '{"username":"admin", "password":"12345"}' -H "Content-Type: application/json" -X POST http://localhost:8080/MBP/api/users/login
 ```
@@ -41,8 +40,7 @@ This response contains a cookie with name `user_session` which carries the sessi
 
 
 **Step 2:**\
-This cookie can now be used to authenticate the subsequent HTTP requests. In the following, this is exemplarily demonstrated for a `GET` request which intends to retrieve all currently registered devices of the user.
-Request:
+This cookie can now be used to authenticate the subsequent HTTP requests. In the following, this is exemplarily demonstrated for a `GET` request which intends to retrieve all currently registered devices of the user:
 ```
 curl -H "X-MBP-Access-Request: requesting-entity-firstname=admin;;requesting-entity-lastname=admin;;requesting-entity
 -username=admin" --cookie "user_session=60c229bf2924b101415a0001" http://localhost:8080/MBP/api/
