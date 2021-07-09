@@ -35,7 +35,7 @@ How exactly to create a rule can be found in the linked [How to](https://github.
 
 
 <p align="center">
-<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/104939536-d3f38480-59b0-11eb-9e8d-8bd2fa333749.gif">
+<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/125055660-bec9f980-e0a7-11eb-82ff-8e3994b49ba8.gif">
 </p>
 
 For the Test registration you have to give a unique name, choose the type of simulator of your IoT-Application to be tested and adjust the configurations for the simulation that should be generated. 
@@ -45,7 +45,7 @@ To define if the test is successful or not  in the end, you have to choose wheth
 Once the test has been created, it can be started either in the table or on the details page, which can be accessed by clicking on the name of the test, by clicking the `start`-Button.
 
 <p align="center">
-<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/104941646-9e03cf80-59b3-11eb-800f-206aa5d628ab.gif">
+<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/125055894-fa64c380-e0a7-11eb-844a-bf903ebd077c.gif">
 </p>
 
 ## 5. Open the test report to find out the result of the test.
