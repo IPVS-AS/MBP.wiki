@@ -42,7 +42,7 @@ For the Test registration you have to give a unique name, choose the type of sim
 To define if the test is successful or not  in the end, you have to choose whether all the rules that should or should not be triggered through the test.
 
 ## 4. Start the Test and wait until the simulation is finished.
-Once the test has been created, it can be started either in the table or on the details page, which can be accessed by clicking on the name of the test, by clicking the `start`-Button.
+Once the test has been created, it can be started on the test details page, which can be accessed by clicking on the name of the test in the table.
 
 <p align="center">
 <img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/125055894-fa64c380-e0a7-11eb-844a-bf903ebd077c.gif">
@@ -57,9 +57,8 @@ In this case the IoT application does not work as expected. Only the rule Temp<2
 
 In the case that a test wasn't successful or an error occurred during the test, helpful next steps are listed in the bottom section of the report that can help to correct the behaviour.
 
-<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/105153016-37dc9100-5b08-11eb-8aec-bb1b44d49def.png">
-<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/105153019-390dbe00-5b08-11eb-80b8-a8f2c2defe51.png">
-<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/105153023-39a65480-5b08-11eb-93e5-6c6d2ef6c693.png">
+<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/125589832-5b61a7bc-ee56-4ab1-83b3-6f5f768d189c.png">
+<img align="center" alt="Test case" src="https://user-images.githubusercontent.com/63781200/125589837-7649c871-cbb5-498c-bb09-379a6cb39376.png">
 
 ## 6. Repeate a specific test to check if the rule adjustment was successful 
 If a test is to be repeated with the same generated sensor data, for example to find out whether the rule adjustment was successful, proceed as follows:
