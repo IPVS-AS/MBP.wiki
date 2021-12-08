@@ -69,9 +69,9 @@ Data models describe the structure of data a registered sensor is expected to se
 
 To simplify this step for existing operator scripts, like in this example, a `dataModel.json` file exists in the directory of the operator scripts. This file contains a JSON object being the data model information for the sensor we want to bind. The following gif shows how to create a new data model with the help of this definition file:
 
-![device](../gifs/data_model_creation_quick.gif)
+![device](https://github.com/IPVS-AS/MBP/wiki/gifs/data_model_creation_quick.gif)
 
-For more information concerning data models have a look at [How to register data models](../How-to-register-data-models).
+For more information concerning data models have a look at [How to register data models](https://github.com/IPVS-AS/MBP/wiki/How-to-register-data-models).
 
 ## 3. Registration of the extraction operator
 
@@ -86,12 +86,12 @@ In this example we use the [operator provided in the repository](https://github.
 In the MBP, go to `Main Navigation > Operators > Extraction/Control Operators` (1).  Then, press the :heavy_plus_sign: `button` (2) to add the new operator. Fill the properties (inclusive example operator files) and press `Register` (3). After registration, the new operator should be visible in the list of registered operators.
 
 <p align="center">
-<img alt="register operator" src="../images/quick-start/operator-register.png" height="500">
+<img alt="register operator" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/operator-register.png" height="500">
 </p>
 
 Here a short demonstration video summarizing the above instructions for you:
 
-![device](../gifs/register-operator.gif)
+![device](https://github.com/IPVS-AS/MBP/wiki/gifs/register-operator.gif)
 
 
 For more details, please see [How to register operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators).
@@ -113,7 +113,7 @@ After registration, the sensor should be visible in the list of registered senso
 
 Here a short demonstration video summarizing the above instructions for you:
 
-![device](../gifs/sensor-register.gif)
+![device](https://github.com/IPVS-AS/MBP/wiki/gifs/sensor-register.gif)
 
 For more details, please see [How to register sensors](https://github.com/IPVS-AS/MBP/wiki/How-to-register-sensors).
 
@@ -127,27 +127,27 @@ In the sensors view, click on the `registered sensor` (6), to go to the sensor d
 </p>
 
 <p align="center">
-<img alt="Sensor Install" src="../images/quick-start/sensor-install.png" height="500">
+<img alt="Sensor Install" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/sensor-install.png" height="500">
 </p>
 
 To start the operator installed on the Raspberry Pi, in the sensor details view, press the `Start operator button` (8).
 
 <p align="center">
-<img alt="Operator Start" src="../images/quick-start/operator-start.png" height="500">
+<img alt="Operator Start" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/operator-start.png" height="500">
 </p>
 
 Once the operator has started, it will send temperature values to the MBP. The values can be visualized by adding for example a Line chart. For each added chart a live diagram view and a historical diagram view is provided. The MBP also provide some value statistics, for example the amount of received values and the first and last received sensor value of this sensor.
 
 <p align="center">
-<img alt="Operator Start" src="../images/quick-start/result1.png" height="500">
+<img alt="Operator Start" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/result1.png" height="500">
 </p>
 
 <p align="center">
-<img alt="Operator Start" src="../images/quick-start/result2.png" height="500">
+<img alt="Operator Start" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/result2.png" height="500">
 </p>
 
 <p align="center">
-<img alt="Operator Start" src="../images/quick-start/result3.png" height="500">
+<img alt="Operator Start" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/result3.png" height="500">
 </p>
 
 :tada: That's it!
