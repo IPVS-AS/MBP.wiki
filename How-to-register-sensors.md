@@ -51,7 +51,7 @@ To receive sensor values, we first need to install the corresponding operator in
 Press the `Install operator` button. After this, the sensor should have the state `Installed`. Then, press `Start Operator`. If everything went fine, the sensor will be in the `Running` state and sensor values can be visualized using the chart options. Some statistics will be also shown, for example the last and first received sensor value.
 
 <p align="center">
-<img alt="press sensors in the dashboard" src="./images/quick-start/result1.png" width="570">
+<img alt="press sensors in the dashboard" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/result1.png" width="570">
 </p>
 
 Depending on the sensor data model various charts are available for visualizing the sensor data. Currently a line chart and a world map 
@@ -60,29 +60,29 @@ should be visualized in the chart press the settings button in the right top
 corner of one visualization module and specify the data fields.
 
 <p align="center">
-	<img alt="live chart" src="./images/sensors/add_chart.png" width="500">
+	<img alt="live chart" src="https://github.com/IPVS-AS/MBP/wiki/images/sensors/add_chart.png" width="500">
 </p>
 
 
 Example of a line chart displaying temperature data: 
 
 <p align="center">
-	<img alt="live chart" src="./images/quick-start/result2.png" width="500">
+	<img alt="live chart" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/result2.png" width="500">
 </p>
 
 Historical data can be also seen in the `historical chart` tab:
 
 <p align="center">
-	<img alt="historical chart" src="./images/quick-start/result3.png" width="500">
+	<img alt="historical chart" src="https://github.com/IPVS-AS/MBP/wiki/images/quick-start/result3.png" width="500">
 </p>
 
 Example of a map chart:
 
 <p align="center">
-	<img alt="live chart" src="./images/sensors/map_result.png" width="500">
+	<img alt="live chart" src="https://github.com/IPVS-AS/MBP/wiki/images/sensors/map_result.png" width="500">
 </p>
 
 In the settings of the map chart different sensor value fields can be selected to decide which data should be how visualized:
 <p align="center">
-	<img alt="live chart" src="./images/sensors/configure_map_chart.png" width="500">
+	<img alt="live chart" src="https://github.com/IPVS-AS/MBP/wiki/images/sensors/configure_map_chart.png" width="500">
 </p>
