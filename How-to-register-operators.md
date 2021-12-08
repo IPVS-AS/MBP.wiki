@@ -18,7 +18,7 @@ If the operator takes input parameters, such as in [this example](https://github
 Operators need a registered data model to describe the sensor data which will be sent to the
 MBP via the scripts of the operator.
 If you don't have yet registered a [data model](./How-to-create-data-models) for the operator you
-can create it by using the [data model creation tool](./How-to-create-data-models). For ready-to-use operators a `dataModel.json` file is provided in the respective resource folder which is the definition of a data model fitting the implementation of the ready-to-use operator scripts. How to use this file for the creation of new data models can be read [here](./How-to-create-data-models.md#Add-data-models-from-an-existing-.json-definition-file).
+can create it by using the [data model creation tool](./How-to-register-data-models). For ready-to-use operators a `dataModel.json` file is provided in the respective resource folder which is the definition of a data model fitting the implementation of the ready-to-use operator scripts. How to use this file for the creation of new data models can be read [here](./How-to-register-data-models.md#Add-data-models-from-an-existing-.json-definition-file).
 
 Finally, press `Register`. 
 After registration, the new operator should be visible in the list of registered operators.
