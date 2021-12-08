@@ -99,7 +99,7 @@ by using the *MQTT message example* functioality of the data model menu. The pop
 
 ## Add data models from an existing .json definition file
 
-For [Ready-to-use operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators.md#Registering-ready-to-use-operators) 
+For [Ready-to-use operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators#Registering-ready-to-use-operators) 
 a predefined data model definition is provided in the respective resource folder in the form of a `.json` file. The following screenshot shows this file for an examplary ready-to-use extraction operator
 in the MBP's resource directory:
 
