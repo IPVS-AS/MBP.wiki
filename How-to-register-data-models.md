@@ -7,7 +7,7 @@ proper way.
 * Sensor
 * Actuator
 
-Therefore, before registering operators for those components (see [How to register operators](./How-to-register-operators)), it is **necessary to have
+Therefore, before registering operators for those components (see [How to register operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators)), it is **necessary to have
 data model** instances registered which describe the data format which is expected
 to be sent to the MBP.
 
@@ -50,7 +50,7 @@ be sent to the MBP:
 A data model describes the JSON structure of the sensor data to be sent as a n-ary tree structure. For the above data example the data model is a n-ary tree looking like this (bold is the node type, beneath the respective key value):
 
  <p align="center">
-   	<img alt="Example data model tree" src="./images/data-model/data-model-tree.png" width="400">
+   	<img alt="Example data model tree" src="https://github.com/IPVS-AS/MBP/wiki/images/data-model/data-model-tree.png" width="400">
 </p>
 
 An important characteristic of this data model definition is that arrays are defined as one parent array element with a certain size followed by **exactly one** child node representing the data type of the arrays elements. This restrictions leads to the circumstance that no sensor JSON object data can be defined which uses mixed typed elements for their arrays.
@@ -58,13 +58,13 @@ An important characteristic of this data model definition is that arrays are def
 This data model can be then registered to the MBP in the corresponding data model menu in the MBP frontend (see the image below).
 
  <p align="center">
-   	<img alt="Data model menu" src="./images/data-model/data-model-frontend.png" width="550">
+   	<img alt="Data model menu" src="https://github.com/IPVS-AS/MBP/wiki/images/data-model/data-model-frontend.png" width="550">
 </p>
 
 After clicking on the ```+``` a modal appears with a graphical data model creation tool. With the help of this tool it is possible to create data model trees like the one showed in the example before.
 
  <p align="center">
-   	<img alt="Modal for the data model creation" src="./images/data-model/dm_creation_modal.png" width="500">
+   	<img alt="Modal for the data model creation" src="https://github.com/IPVS-AS/MBP/wiki/images/data-model/dm_creation_modal.png" width="500">
 </p>
 
 The data model creation tool works with the following operators:
@@ -94,30 +94,30 @@ Once the data model was successfully created recheck your defined data model
 by using the *MQTT message example* functioality of the data model menu. The popup shows an example how sensor data can look like that can be sent to the MBP using the respective data model.
 
  <p align="center">
-   	<img alt="MQTT message example of a data model" src="./images/data-model/dm_json_example.png" width="550">
+   	<img alt="MQTT message example of a data model" src="https://github.com/IPVS-AS/MBP/wiki/images/data-model/dm_json_example.png" width="550">
 </p>
 
 ## Add data models from an existing .json definition file
 
-For [Ready-to-use operators](./How-to-register-operators.md#Registering-ready-to-use-operators) 
+For [Ready-to-use operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators.md#Registering-ready-to-use-operators) 
 a predefined data model definition is provided in the respective resource folder in the form of a `.json` file. The following screenshot shows this file for an examplary ready-to-use extraction operator
 in the MBP's resource directory:
 
  <p align="center">
-   	<img alt="MQTT message example of a data model" src="./images/data-model/data_model_json_file_strucuture.png" width="400">
+   	<img alt="MQTT message example of a data model" src="https://github.com/IPVS-AS/MBP/wiki/images/data-model/data_model_json_file_strucuture.png" width="400">
 </p>
 
 The content of this file is a JSON object defining a data model tree which can be used to register it to the MBP by using the REST API. However **for the graphical data model tree creation tool only the JSON Array with the key `treeNodes` is relevant** and can be copied into the input
 box which appears after clicking on the *Show JSON definition* button.
 
  <p align="center">
-   	<img alt="MQTT message example of a data model" src="./images/data-model/dm_json_definition.png" width="400">
+   	<img alt="MQTT message example of a data model" src="https://github.com/IPVS-AS/MBP/wiki/images/data-model/dm_json_definition.png" width="400">
 </p>
 
 After pasting the node array to the input box you just have to give the data model a name and then click on *Create* to create the data model.
 ## Default data model for monitoring operators
 
-Monitoring scripts executed by [Monitoring Operators](./How-to-register-operators#registering-monitoring-operators) are meant to send only 
+Monitoring scripts executed by [Monitoring Operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators#registering-monitoring-operators) are meant to send only 
 single floating point numbers instead of an arbitrary JSON object like shown
 in the following example MQTT payload example:
 
