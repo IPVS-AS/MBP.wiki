@@ -13,12 +13,19 @@ Go to `Main Navigation > Operators > Extraction/Control Operators` and press the
 
 :warning: The MBP is currently unable to work with operator scripts that use Windows line endings (CRLF) instead of Unix line endings (LF). If you are using Windows and opened/edited the scripts, make sure the scripts are saved with Unix line endings.
 
-If the operator takes input parameters, such as in [this example](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/temperature_stub_param), press the `+ button` in the `Parameters area`, and fill out the name, type, unit and if it is a mandatory parameter. Finally, press `Register`. 
+If the operator takes input parameters, such as in [this example](https://github.com/IPVS-AS/MBP/tree/master/resources/operators/extraction/temperature_stub_param), press the `+ button` in the `Parameters area`, and fill out the name, type, unit and if it is a mandatory parameter. 
+
+Operators need a registered data model to describe the sensor data which will be sent to the
+MBP via the scripts of the operator.
+If you don't have yet registered a [data model](./How-to-create-data-models) for the operator you
+can create it by using the [data model creation tool](./How-to-create-data-models). For ready-to-use operators a `dataModel.json` file is provided in the respective resource folder which is the definition of a data model fitting the implementation of the ready-to-use operator scripts. How to use this file for the creation of new data models can be read [here](./How-to-create-data-models.md#Add-data-models-from-an-existing-.json-definition-file).
+
+Finally, press `Register`. 
 After registration, the new operator should be visible in the list of registered operators.
 
 <p align="center">
-<img src="https://github.com/IPVS-AS/MBP/wiki/images/add-new-operator-form.PNG" height="550">
-<img src="https://github.com/IPVS-AS/MBP/wiki/images/add-new-operator-form-filled.PNG" height="550">
+<img src="./images/add-new-operator-form.PNG" height="550">
+<img src="./images/add-new-operator-form-filled.PNG" height="550">
 </p>
 
 ***
@@ -43,7 +50,7 @@ Operators can be implemented in any programming language, however, the MBP requi
 
 Within the MBP, an operator is a set of Python and Shell scripts code in the following structure:
 
- - `mbp_client.py`: This python script contains the logic to connect and to communicate with the MBP. It abstracts a MQTT client and further configuration steps.  
+ - `mbp_client.py`: This python script contains the logic to connect and to communicate with the MBP. It abstracts a MQTT client and further configuration steps. **Be aware that all data you want to send to the MBP must be conform to a standardized JSON object structure (see [here](./How-to-create-data-models)) and that the sensor data must be conform with a pre-registered [data model](./How-to-create-data-models).**
  - `entry-file-name`: This file contains solely the name of your **main python script** including its extension.  
  - `<sensor-type>_<IoT_device-type>.py`: This is your **main python script**, which contains the logic for your own sensor/actuator and uses the `mbp_client` to send these data to the MBP.  
  - `install.sh`: This file installs the necessary libraries to run the `mbp_client` and the main python script.  

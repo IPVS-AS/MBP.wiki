@@ -31,7 +31,7 @@ Each `rule`, which is called `rule definition` in the MBP, consists of a `rule c
 
 ## 1. Rule Conditions
 
-![rules](https://github.com/IPVS-AS/MBP/wiki/gifs/RuleCondition.gif)
+![rules](./gifs/RuleCondition.gif)
 
 
 Once you have registered at least a sensor, you can create a rule condition as follows.
@@ -46,17 +46,18 @@ Once you have registered at least a sensor, you can create a rule condition as f
 
 
 
-4. in the box `Conditions & Aggregation`, choose `Event` and the available event `event_0`. Click on the `=` sign to change to the desired operator (e.g., `=`,`>`,`<`). Finally, provide the value to be compared and press `next`.
+4. in the box `Conditions & Aggregation`, choose `Event` and the available event `event_0`. Click on the `=` sign to change to the desired operator (e.g., `=`,`>`,`<`). Then choose the name of the data field of the sensors value which should be used for this condition.
+Finally, provide the value to be compared and press `next`.
 
 <p align="center">
-	<img width="669" alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/Rule4.png" width="550">
+	<img width="669" alt="ruled-based IoT application data flow" src="./images/ruled-based-IoT-application/Rule4.png" width="550">
 </p>
 
 
 5. in `Refinement`, the generated CEP query is shown, which will be evaluated by the Esper CEP engine. If necessary, you can refine the query as you wish. Press `Finish`.
 
 <p align="center">
-	<img width="669" alt="ruled-based IoT application data flow" src="https://github.com/IPVS-AS/MBP/wiki/images/ruled-based-IoT-application/Rule5.png" width="550">
+	<img width="669" alt="ruled-based IoT application data flow" src="./images/ruled-based-IoT-application/Rule5.png" width="550">
 </p>
 
 

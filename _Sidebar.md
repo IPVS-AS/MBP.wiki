@@ -9,6 +9,7 @@
 * [How to?](https://github.com/IPVS-AS/MBP/wiki/How-to)
   - [Create users](https://github.com/IPVS-AS/MBP/wiki/How-to-create-users)
   - [Register devices](https://github.com/IPVS-AS/MBP/wiki/How-to-register-devices)
+  - [Create data models](./How-to-create-data-models)
   - [Register sensors](https://github.com/IPVS-AS/MBP/wiki/How-to-register-sensors)
   - [Register actuators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-actuators)
   - [Register operators](https://github.com/IPVS-AS/MBP/wiki/How-to-register-operators)

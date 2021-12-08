@@ -53,7 +53,7 @@ After registration, basic monitoring information about IoT objects can be alread
 
 * **Starting operators**: installed operators can be started by clicking the button ▶️. Successfully started sensors and actuators are marked with a green circle 🟢. 
 <p align="center">
-<img width="280" src="https://github.com/IPVS-AS/MBP/wiki/images/environment-modeling-tool/started-components.PNG">
+<img width="280" src="./images/environment-modeling-tool/started-components.png">
 </p>
 
 * **Visualizing sensor values**: the most recent received value of a sensor (for example 20.5 °C in the above figure) can be visualized in the MBP environment modeling tool, which is updated from time to time to show newer sensor values.
