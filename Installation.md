@@ -1,4 +1,4 @@
-The MBP can be installed on the following operating systems (OS) or it can be used as a Docker container. Please click on the links for detailed information about the corresponding installation.
+The MBP can be installed on the following operating systems (OS) or it can be used within a Docker container. Please click on the links for detailed information about the corresponding installation.
 
   - [Windows](https://github.com/IPVS-AS/MBP/wiki/Windows-Installation-Step-by-Step)
   - [Linux](https://github.com/IPVS-AS/MBP/wiki/Linux-Installation-Step-by-Step)
