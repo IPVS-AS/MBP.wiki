@@ -1,4 +1,4 @@
-The MBP can either be installed manually on the desired target platform (Windows, Linux, MacOS) or deployed with [docker compose](https://docs.docker.com/compose). This page describes the manual installation process. For the docker setup, please refer to the [Docker guide](https://github.com/IPVS-AS/MBP/wiki/Docker-Installation-Step-by-Step).
+The MBP can either be installed manually on the desired target platform (Windows, Linux, MacOS) or deployed with [docker compose](https://docs.docker.com/compose). This page describes the manual installation process. For the docker setup, please refer to the [Docker guide](https://github.com/IPVS-AS/MBP/wiki/Docker-compose-setup).
 
 ## Manual installation
 
@@ -13,7 +13,7 @@ In order to be able to install and run the MBP, the following software component
 To install and run the MBP, please follow the subsequently described steps.
 1. Clone the master branch of the MBP repository, e.g. by executing `git clone https://github.com/IPVS-AS/MBP` on the command line.
 2. Build the project using maven, e.g. by executing 'mvn clean install' within the root directory of the project.
-3. As a result of the previous step, a `target` directory was created, which contains a JAR file of the MBP. Switch into this directory, e.g. by executing `cd target'.
+3. As a result of the previous step, a `target` directory was created, which contains a JAR file of the MBP. Switch into this directory, e.g. by executing `cd target`.
 4. Finally, run the JAR file, e.g. by executing `java -jar MBP.jar`.
 
 ### Accessing the frontend
