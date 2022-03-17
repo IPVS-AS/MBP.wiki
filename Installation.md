@@ -18,9 +18,9 @@ To install and run the MBP, please follow the subsequently described steps.
 
 ### Accessing the frontend
 If the installation was successful, the frontend of the MBP should now be accessible in your browser under the address [http://localhost:8080/mbp](http://localhost:8080/mbp).
-As part of the installation process, a default administrator account was created. You can log in to it with the following credentials:
-**User name**: `admin`
-**Password**: `12345`
+As part of the installation process, a default administrator account was created. It can be used with the following credentials:
+> **User name**: `admin`
+> **Password**: `12345`
 
 :warning: ​**Important:** Do not forget to change the password of the administator account in the [user management](http://localhost:8080/mbp/view/users) page.
 
