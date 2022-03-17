@@ -12,7 +12,7 @@ In order to be able to install and run the MBP, the following software component
 ### Installation
 To install and run the MBP, please follow the subsequently described steps.
 1. Clone the master branch of the MBP repository, e.g. by executing `git clone https://github.com/IPVS-AS/MBP` on the command line.
-2. Build the project using maven, e.g. by executing 'mvn clean install' within the root directory of the project.
+2. Build the project using maven, e.g. by executing `mvn clean install` within the root directory of the project.
 3. As a result of the previous step, a `target` directory was created, which contains a JAR file of the MBP. Switch into this directory, e.g. by executing `cd target`.
 4. Finally, run the JAR file, e.g. by executing `java -jar MBP.jar`.
 
