@@ -1,4 +1,4 @@
-The MBP can either be installed manually on the desired target platform (Windows, Linux, MacOS) or operated with (docker compose)[https://docs.docker.com/compose]. This page describes the manual installation process. For the docker setup, please refer to the [Docker guide](https://github.com/IPVS-AS/MBP/wiki/Docker-Installation-Step-by-Step).
+The MBP can either be installed manually on the desired target platform (Windows, Linux, MacOS) or deployed with [docker compose](https://docs.docker.com/compose). This page describes the manual installation process. For the docker setup, please refer to the [Docker guide](https://github.com/IPVS-AS/MBP/wiki/Docker-Installation-Step-by-Step).
 
 ## Manual installation
 TODO
