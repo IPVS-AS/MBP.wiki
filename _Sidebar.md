@@ -4,7 +4,7 @@
 
 * [Home](https://github.com/IPVS-AS/MBP/wiki)
 * [Overview](https://github.com/IPVS-AS/MBP/wiki/Overview)
-* [Install - step by step](https://github.com/IPVS-AS/MBP/wiki/Installation)
+* [Installation guide](https://github.com/IPVS-AS/MBP/wiki/Installation)
 * [Quick start](https://github.com/IPVS-AS/MBP/wiki/Quick-Start)
 * [How to?](https://github.com/IPVS-AS/MBP/wiki/How-to)
   - [Create users](https://github.com/IPVS-AS/MBP/wiki/How-to-create-users)
